@@ -7,13 +7,24 @@
     <description></description>
     <language>en-us</language>
     <copyright>Copyright 2026 The New York Times Company</copyright>
-    <lastBuildDate>Sun, 29 Nov 2026 11:28:01 +0000</lastBuildDate>
-    <pubDate>Sun, 29 Nov 2026 11:04:19 +0000</pubDate>
+    <lastBuildDate>Sun, 29 Nov 2026 19:27:07 +0000</lastBuildDate>
+    <pubDate>Sun, 29 Nov 2026 19:24:23 +0000</pubDate>
     <image>
       <title>NYT &gt; World News</title>
       <url>https://static01.nyt.com/images/misc/NYT_logo_rss_250x40.png</url>
       <link>https://www.nytimes.com/section/world</link>
     </image>
+    <item>
+      <title>Live Updates: Polls Close After High Turnout in Spanish Elections</title>
+      <link>https://www.nytimes.com/live/2026/11/29/world/spain-election-results</link>
+      <guid isPermaLink="true">https://www.nytimes.com/live/2026/11/29/world/spain-election-results</guid>
+      <atom:link href="https://www.nytimes.com/live/2026/11/29/world/spain-election-results" rel="standout"></atom:link>
+      <description>The Sunday elections could unseat Prime Minister Pedro Sánchez and bring far-right ministers into government for the first time since Spain’s dictatorship ended in the 1970s.</description>
+      <dc:creator>The New York Times</dc:creator>
+      <pubDate>Sun, 29 Nov 2026 19:24:23 +0000</pubDate>
+      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/11/29/multimedia/29live-spainelection-fmjq-promo/29live-spainelection-fmjq-mediumSquareAt3X-v2.jpg" width="1800"></media:content>
+      <media:credit>Pablo Blazquez Dominguez/Getty Images</media:credit>
+    </item>
     <item>
       <title>Record Gold Prices Are Fueling Deadly Disease Outbreaks</title>
       <link>https://www.nytimes.com/2026/11/29/world/asia/gold-prices-mining-disease-tuberculosis-malaria-ebola.html</link>
@@ -21,7 +32,7 @@
       <atom:link href="https://www.nytimes.com/2026/11/29/world/asia/gold-prices-mining-disease-tuberculosis-malaria-ebola.html" rel="standout"></atom:link>
       <description>Illegal mining has boomed to meet a record-breaking demand for the precious metal. The mines have become incubators of some of the world’s deadliest diseases.</description>
       <dc:creator>Justin Scheck, Lynsey Addario, Arlette Bashizi, Adam Ferguson and Federico Rios</dc:creator>
-      <pubDate>Sun, 29 Nov 2026 11:04:19 +0000</pubDate>
+      <pubDate>Sun, 29 Nov 2026 19:23:38 +0000</pubDate>
       <category domain="http://www.nytimes.com/namespaces/keywords/des">Tuberculosis</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/des">Gold</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/des">Disease Rates</category>
@@ -44,64 +55,61 @@
       <atom:link href="https://www.nytimes.com/2026/11/29/world/europe/spain-election-what-to-know.html" rel="standout"></atom:link>
       <description>After eight years in power, Pedro Sánchez, Spain’s left-wing prime minister, faces a strong challenge from a conservative and far-right bloc.</description>
       <dc:creator>Carlos Barragán</dc:creator>
-      <pubDate>Sun, 29 Nov 2026 10:30:36 +0000</pubDate>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Spain</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Europe</category>
+      <pubDate>Sun, 29 Nov 2026 18:18:40 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Elections</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Politics and Government</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Legislatures and Parliaments</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Right-Wing Extremism and Alt-Right</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Affordable Housing</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Immigration and Emigration</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Sanchez Perez-Castejon, Pedro (1972- )</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Abascal, Santiago</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Feijoo, Alberto Nunez</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Sanchez Perez-Castejon, Pedro (1972- )</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Vox (Spanish Political Party)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Legislatures and Parliaments</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Elections</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Popular Party (Spain)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Spanish Socialist Workers&#39; Party</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Spain</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Europe</category>
       <media:content height="1801" medium="image" url="https://static01.nyt.com/images/2026/11/29/multimedia/29int-spain-election-wtk-1-cmfz/29int-spain-election-wtk-1-cmfz-mediumSquareAt3X.jpg" width="1800"></media:content>
       <media:credit>Susana Vera/Reuters</media:credit>
       <media:description>An election poster for Spain’s far-right leader, Santiago Abascal. The election could make him Spain’s most influential leader in decades.</media:description>
     </item>
     <item>
-      <title>Afrikaners Cry Foul Over White Supremacy Accusations</title>
-      <link>https://www.nytimes.com/2026/11/29/world/africa/trump-south-africa-refugees.html</link>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/11/29/world/africa/trump-south-africa-refugees.html</guid>
-      <atom:link href="https://www.nytimes.com/2026/11/29/world/africa/trump-south-africa-refugees.html" rel="standout"></atom:link>
-      <description>Some white South Africans say they were rejected from President Trump’s special refugee program after being unfairly evaluated as extremists.</description>
-      <dc:creator>John Eligon</dc:creator>
-      <pubDate>Sun, 29 Nov 2026 05:01:14 +0000</pubDate>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Trump, Donald J</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">South Africa</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Charlottesville (Va)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Germany</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Citizenship and Immigration Services (US)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Whites</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Discrimination</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Refugees and Displaced Persons</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Race and Ethnicity</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Minorities</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Nationalism (Theory and Philosophy)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Fringe Groups and Movements</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Hate Crimes</category>
-      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/11/29/multimedia/29int-safrica-afrikaners-hbfw/29int-safrica-afrikaners-hbfw-mediumSquareAt3X.jpg" width="1800"></media:content>
-      <media:credit>Julia Demaree Nikhinson/Associated Press</media:credit>
-      <media:description>Deputy Secretary of State Christopher Landau greeted Afrikaner refugees from South Africa last year at Dulles International Airport near Washington.</media:description>
+      <title>New Restrictions on War Coverage Stir Press Freedom Concerns in Ukraine</title>
+      <link>https://www.nytimes.com/2026/11/29/world/europe/ukraine-press-freedom.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/11/29/world/europe/ukraine-press-freedom.html</guid>
+      <atom:link href="https://www.nytimes.com/2026/11/29/world/europe/ukraine-press-freedom.html" rel="standout"></atom:link>
+      <description>Kyiv will bar journalists from reporting details of Russian strikes against critical infrastructure.</description>
+      <dc:creator>Constant Méheut</dc:creator>
+      <pubDate>Sun, 29 Nov 2026 13:00:55 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Russian Invasion of Ukraine (2022)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Freedom of the Press</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Politics and Government</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Freedom of Speech and Expression</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Zelensky, Volodymyr</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Ukraine</category>
+      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/11/29/multimedia/29int-ukraine-media-zctw/29int-ukraine-media-zctw-mediumSquareAt3X.jpg" width="1800"></media:content>
+      <media:credit>Valentyn Ogirenko/Reuters</media:credit>
+      <media:description>President Volodymyr Zelensky of Ukraine signed a decree directing the government to “take urgent measures to prohibit the media from covering information about the consequences of destruction and the timelines for restoring critical infrastructure facilities.”</media:description>
     </item>
     <item>
-      <title>It Took Her Years to Land a Government Job in India. Then It Got Canceled.</title>
-      <link>https://www.nytimes.com/2026/11/29/world/asia/india-youth-jobs-exams-protests-jharkhand.html</link>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/11/29/world/asia/india-youth-jobs-exams-protests-jharkhand.html</guid>
-      <atom:link href="https://www.nytimes.com/2026/11/29/world/asia/india-youth-jobs-exams-protests-jharkhand.html" rel="standout"></atom:link>
-      <description>Shivani Tirkey was among 3,000 people whose future was thrown into uncertainty in one Indian state after protests over irregularities in tests taken by applicants.</description>
-      <dc:creator>Suhasini Raj, Mujib Mashal and Atul Loke</dc:creator>
-      <pubDate>Sun, 29 Nov 2026 06:06:16 +0000</pubDate>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Youth</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Government Employees</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Tests and Examinations</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Hiring and Promotion</category>
+      <title>No Sign of Unity Deal in Israel as Netanyahu-Eisenkot Talks End</title>
+      <link>https://www.nytimes.com/2026/11/29/world/middleeast/unity-government-talks-netanyahu-eisenkot.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/11/29/world/middleeast/unity-government-talks-netanyahu-eisenkot.html</guid>
+      <atom:link href="https://www.nytimes.com/2026/11/29/world/middleeast/unity-government-talks-netanyahu-eisenkot.html" rel="standout"></atom:link>
+      <description>Prime Minister Benjamin Netanyahu had said he would be open to sharing power with Gadi Eisenkot, his main rival. But no further talks between them have been announced.</description>
+      <dc:creator>Isabel Kershner</dc:creator>
+      <pubDate>Sun, 29 Nov 2026 18:03:31 +0000</pubDate>
       <category domain="http://www.nytimes.com/namespaces/keywords/des">Politics and Government</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Demonstrations, Protests and Riots</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Jharkhand (India)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Ranchi (India)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">India</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Aiyar, Yamini</category>
-      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/11/29/multimedia/29int-india-exams-01-gchj/29int-india-exams-01-gchj-mediumSquareAt3X.jpg" width="1800"></media:content>
-      <media:description>Shivani Tirkey spent years trying to get a job with the state government in Ranchi, India.</media:description>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Likud Party (Israel)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Netanyahu, Benjamin</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Eisenkot, Gadi</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Israel</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Israel-Gaza War (2023- )</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Legislatures and Parliaments</category>
+      <media:content height="1801" medium="image" url="https://static01.nyt.com/images/2026/12/20/multimedia/20int-israel-coalition-ktpq/20int-israel-coalition-ktpq-mediumSquareAt3X.jpg" width="1800"></media:content>
+      <media:credit>Ilia Yefimovich/Agence France-Presse — Getty Images</media:credit>
+      <media:description>Prime Minister Benjamin Netanyahu of Israel arriving at the Parliament in Jerusalem on Wednesday.</media:description>
     </item>
     <item>
       <title>Who Is Alberto Núñez Feijóo, Spain’s Conservative Opposition Leader?</title>
@@ -110,7 +118,7 @@
       <atom:link href="https://www.nytimes.com/2026/11/29/world/europe/alberto-nunez-feijoo-spain.html" rel="standout"></atom:link>
       <description>Polls project that Spain’s right-wing opposition is likely to win a national election on Sunday. That makes Mr. Feijóo, a mainstream conservative, the favorite to lead the next government.</description>
       <dc:creator>Jason Horowitz and Carlos Barragán</dc:creator>
-      <pubDate>Sun, 29 Nov 2026 08:49:35 +0000</pubDate>
+      <pubDate>Sun, 29 Nov 2026 08:49:36 +0000</pubDate>
       <category domain="http://www.nytimes.com/namespaces/keywords/des">Elections</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Popular Party (Spain)</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Spanish Socialist Workers&#39; Party</category>
@@ -123,25 +131,70 @@
       <media:description>Alberto Núñez Feijóo during a campaign closing rally on Friday in Seville, Spain.</media:description>
     </item>
     <item>
-      <title>Netanyahu, Under Pressure, Offers Rival Lead in Unity Government</title>
-      <link>https://www.nytimes.com/2026/11/28/world/middleeast/israel-netanyahu-eisenkot-unity-government.html</link>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/11/28/world/middleeast/israel-netanyahu-eisenkot-unity-government.html</guid>
-      <atom:link href="https://www.nytimes.com/2026/11/28/world/middleeast/israel-netanyahu-eisenkot-unity-government.html" rel="standout"></atom:link>
-      <description>Prime Minister Benjamin Netanyahu of Israel said he would give Gadi Eisenkot, the man trying to oust him, a first turn as prime minister if they formed a government together.</description>
-      <dc:creator>Aaron Boxerman</dc:creator>
-      <pubDate>Sat, 28 Nov 2026 23:27:14 +0000</pubDate>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Israel</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Elections</category>
+      <title>Pakistan Sends Troops to Saudi Arabia for Defense Amid War With Houthis</title>
+      <link>https://www.nytimes.com/2026/11/29/world/middleeast/pakistan-defending-saudi-arabia-houthis.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/11/29/world/middleeast/pakistan-defending-saudi-arabia-houthis.html</guid>
+      <atom:link href="https://www.nytimes.com/2026/11/29/world/middleeast/pakistan-defending-saudi-arabia-houthis.html" rel="standout"></atom:link>
+      <description>The kingdom has sought support from several allies in its intensifying renewed fight with the Yemeni militia, which Iran backs.</description>
+      <dc:creator>Zia ur-Rehman and Vivian Nereim</dc:creator>
+      <pubDate>Sun, 29 Nov 2026 12:02:03 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">War and Armed Conflicts</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Houthis</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Pakistan</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Saudi Arabia</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">International Relations</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/des">Politics and Government</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Eisenkot, Gadi</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Netanyahu, Benjamin</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Abbas, Mansour</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Hamas</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Likud Party (Israel)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Raam Party (Israel)</category>
-      <media:content height="1552" medium="image" url="https://static01.nyt.com/images/2026/11/28/multimedia/28ISRAEL-ARAB-PARTY-bpcj/28ISRAEL-ARAB-PARTY-bpcj-mediumSquareAt3X.jpg" width="1551"></media:content>
-      <media:credit>Ohad Zwigenberg/Associated Press</media:credit>
-      <media:description>The Israeli politician Gadi Eisenkot, left, and his rival, Prime Minister Benjamin Netanyahu, after the swearing-in ceremony for Israeli lawmakers in Parliament this month.</media:description>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Defense and Military Forces</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Treaties</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Yemen</category>
+      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/11/29/multimedia/29int-pakistan-military-chzf/29int-pakistan-military-chzf-mediumSquareAt3X.jpg" width="1800"></media:content>
+      <media:credit>Associated Press</media:credit>
+      <media:description>Pakistani troops during a parade in Islamabad in 2024. The country’s Parliament declined some aid to Saudi Arabia in a previous intervention in Yemen.</media:description>
+    </item>
+    <item>
+      <title>Trump’s Chosen Refugees Say They’re Being Mistaken for White Nationalists</title>
+      <link>https://www.nytimes.com/2026/11/29/world/africa/trump-south-africa-refugees.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/11/29/world/africa/trump-south-africa-refugees.html</guid>
+      <atom:link href="https://www.nytimes.com/2026/11/29/world/africa/trump-south-africa-refugees.html" rel="standout"></atom:link>
+      <description>Some white South Africans say they were rejected from President Trump’s special refugee program after being unfairly evaluated as extremists.</description>
+      <dc:creator>John Eligon</dc:creator>
+      <pubDate>Sun, 29 Nov 2026 17:40:32 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Refugees and Displaced Persons</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Immigration and Emigration</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Whites</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Right-Wing Extremism and Alt-Right</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Nationalism (Theory and Philosophy)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Race and Ethnicity</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Minorities</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">United States Politics and Government</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Trump, Donald J</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">South Africa</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Citizenship and Immigration Services (US)</category>
+      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/11/29/multimedia/29int-safrica-afrikaners-hbfw/29int-safrica-afrikaners-hbfw-mediumSquareAt3X.jpg" width="1800"></media:content>
+      <media:credit>Julia Demaree Nikhinson/Associated Press</media:credit>
+      <media:description>Deputy Secretary of State Christopher Landau greeted Afrikaner refugees from South Africa last year at Dulles International Airport near Washington.</media:description>
+    </item>
+    <item>
+      <title>It Took Her Years to Land a Government Job in India. Then It Got Canceled.</title>
+      <link>https://www.nytimes.com/2026/11/29/world/asia/india-youth-jobs-exams-protests-jharkhand.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/11/29/world/asia/india-youth-jobs-exams-protests-jharkhand.html</guid>
+      <atom:link href="https://www.nytimes.com/2026/11/29/world/asia/india-youth-jobs-exams-protests-jharkhand.html" rel="standout"></atom:link>
+      <description>Shivani Tirkey was among 3,000 people whose future was thrown into uncertainty in one Indian state after protests over irregularities in tests taken by applicants.</description>
+      <dc:creator>Suhasini Raj, Mujib Mashal and Atul Loke</dc:creator>
+      <pubDate>Sun, 29 Nov 2026 06:06:17 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Youth</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Government Employees</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Layoffs and Job Reductions</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Tests and Examinations</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Hiring and Promotion</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Politics and Government</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Demonstrations, Protests and Riots</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Economic Conditions and Trends</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Jharkhand (India)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Ranchi (India)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">India</category>
+      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/11/29/multimedia/29int-india-exams-01-gchj/29int-india-exams-01-gchj-mediumSquareAt3X.jpg" width="1800"></media:content>
+      <media:description>Shivani Tirkey spent years trying to get a job with the state government in Ranchi, India.</media:description>
     </item>
     <item>
       <title>Freed From a Notorious Syrian Prison, but Still Trapped by Its Terror</title>
@@ -208,16 +261,14 @@
       <description>Canada relies on Inuit and First Nations Rangers’ traditional knowledge of the land to protect its most inhospitable corners. But that knowledge is disappearing.</description>
       <dc:creator>Norimitsu Onishi and Renaud Philippe</dc:creator>
       <pubDate>Sat, 28 Nov 2026 10:00:44 +0000</pubDate>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Canada</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Quebec Province (Canada)</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Umiujaq (Quebec)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Indigenous People</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Arctic Regions</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Indigenous People</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Canada</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/des">Defense and Military Forces</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Carney, Mark J</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">United States Politics and Government</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">United States International Relations</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Iqaluit (Nunavut)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Quebec Province (Canada)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">United States International Relations</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/des">vis-photo</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/des">International Relations</category>
       <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/11/28/multimedia/28int-Canada-rangers-01-kzlq-copy-promo/28int-Canada-rangers-01-kzlq-mediumSquareAt3X.jpg" width="1800"></media:content>
@@ -246,68 +297,13 @@
       <media:description>Argentine visitors looking at ammunition cases from the 1982 war scattered on the slopes of Mount Tumbledown in the Falkland Islands in March.</media:description>
     </item>
     <item>
-      <title>Violent Protests in Albania: What to Know</title>
-      <link>https://www.nytimes.com/2026/10/17/world/europe/albania-protests-what-to-know.html</link>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/10/17/world/europe/albania-protests-what-to-know.html</guid>
-      <atom:link href="https://www.nytimes.com/2026/10/17/world/europe/albania-protests-what-to-know.html" rel="standout"></atom:link>
-      <description>Thousands have marched in student demonstrations over education, the cost of living, and a project linked to Jared Kushner, President Trump’s son-in-law.</description>
-      <dc:creator>Lynsey Chutel and Fatjona Mejdini</dc:creator>
-      <pubDate>Sat, 28 Nov 2026 16:10:23 +0000</pubDate>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Albania</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Demonstrations, Protests and Riots</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Politics and Government</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Police</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Education (K-12)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Kushner, Jared</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Building (Construction)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Hotels and Travel Lodgings</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Environment</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Rama, Edi</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Sazan (Albania)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Tirana (Albania)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">United States International Relations</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Trump, Donald J</category>
-      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/10/24/multimedia/24int-albania-protests-wtk-fhbj/24int-albania-protests-wtk-fhbj-mediumSquareAt3X.jpg" width="1800"></media:content>
-      <media:credit>Armend Nimani/Agence France-Presse — Getty Images</media:credit>
-      <media:description>Protesters clashed with police officers on Saturday in central Tirana, Albania.</media:description>
-    </item>
-    <item>
-      <title>FIFA May Scrap the Peace Prize It Gave to Trump</title>
-      <link>https://www.nytimes.com/2026/11/28/world/europe/fifa-peace-prize-trump-infantino.html</link>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/11/28/world/europe/fifa-peace-prize-trump-infantino.html</guid>
-      <atom:link href="https://www.nytimes.com/2026/11/28/world/europe/fifa-peace-prize-trump-infantino.html" rel="standout"></atom:link>
-      <description>Gianni Infantino, the global soccer body’s leader, has stirred concern over his ties to President Trump. Now FIFA is rethinking the award he gave Mr. Trump last year.</description>
-      <dc:creator>Tariq Panja</dc:creator>
-      <pubDate>Sat, 28 Nov 2026 05:01:05 +0000</pubDate>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Awards, Decorations and Honors</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Football</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Boards of Directors</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">World Cup 2026 (Soccer)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">House of Representatives</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">International Federation of Association Football (FIFA)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Infantino, Gianni</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Trump, Donald J</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Kushner, Jared</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">United States</category>
-      <media:content height="1801" medium="image" url="https://static01.nyt.com/images/2026/11/28/multimedia/28int-trump-fifa-prize-zjpm/28int-trump-fifa-prize-zjpm-mediumSquareAt3X.jpg" width="1800"></media:content>
-      <media:credit>Tierney L. Cross/The New York Times</media:credit>
-      <media:description>President Trump receiving FIFA’s peace prize in Washington last year. Over the past year, the prize has become one symbol of Gianni Infantino’s rocky tenure at the top of global soccer.</media:description>
-    </item>
-    <item>
-      <title>Far-Right Vigilantes Have Inflamed France’s Unrest, Officials Say</title>
-      <link>https://www.nytimes.com/2026/11/28/world/europe/france-right-gangs-unrest.html</link>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/11/28/world/europe/france-right-gangs-unrest.html</guid>
-      <atom:link href="https://www.nytimes.com/2026/11/28/world/europe/france-right-gangs-unrest.html" rel="standout"></atom:link>
-      <description>Through weeks of antigovernment unrest, hard-right activists have fought with left-wing counterparts in at least 10 towns, according to national and regional leaders.</description>
-      <dc:creator>Ségolène Le Stradic</dc:creator>
-      <pubDate>Sat, 28 Nov 2026 20:59:35 +0000</pubDate>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">France</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Demonstrations, Protests and Riots</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Right-Wing Extremism and Alt-Right</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Fringe Groups and Movements</category>
-      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/11/28/multimedia/28int-france-gangs-1-wzvb/28int-france-gangs-1-wzvb-mediumSquareAt3X.jpg" width="1800"></media:content>
-      <media:credit>Philippe Lopez/Agence France-Presse — Getty Images</media:credit>
-      <media:description>Riot police officers in Bordeaux this month. Officials say the unrest across France has been spurred by extreme-right activists, as well as by the far left.</media:description>
+      <title>Here’s the latest.</title>
+      <link>https://www.nytimes.com/live/2026/11/29/world/spain-election-results/heres-the-latest</link>
+      <guid isPermaLink="true">https://www.nytimes.com/live/2026/11/29/world/spain-election-results/heres-the-latest</guid>
+      <atom:link href="https://www.nytimes.com/live/2026/11/29/world/spain-election-results/heres-the-latest" rel="standout"></atom:link>
+      <description></description>
+      <dc:creator>Jason Horowitz and Carlos Barragán</dc:creator>
+      <pubDate>Sun, 29 Nov 2026 19:19:55 +0000</pubDate>
     </item>
     <item>
       <title>How Demand for Gold Is Fueling Tuberculosis</title>
@@ -316,11 +312,33 @@
       <atom:link href="https://www.nytimes.com/video/world/africa/100000011274986/how-demand-for-gold-is-fueling-tuberculosis.html" rel="standout"></atom:link>
       <description>Rising demand for gold is fueling a boom in illegal and informal mines in Madagascar. Our reporter Justin Scheck investigates how conditions in those mines are contributing to a surge in tuberculosis among miners.</description>
       <dc:creator>Justin Scheck, Lynsey Addario, Nour Idriss and Joey Sendaydiego</dc:creator>
-      <pubDate>Sun, 29 Nov 2026 10:00:33 +0000</pubDate>
+      <pubDate>Sun, 29 Nov 2026 15:05:41 +0000</pubDate>
       <category domain="http://www.nytimes.com/namespaces/keywords/des">Mines and Mining</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/des">Gold</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/des">Tuberculosis</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Madagascar</category>
+    </item>
+    <item>
+      <title>Netanyahu, Under Pressure, Offers Rival Lead in Unity Government</title>
+      <link>https://www.nytimes.com/2026/11/28/world/middleeast/israel-netanyahu-eisenkot-unity-government.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/11/28/world/middleeast/israel-netanyahu-eisenkot-unity-government.html</guid>
+      <atom:link href="https://www.nytimes.com/2026/11/28/world/middleeast/israel-netanyahu-eisenkot-unity-government.html" rel="standout"></atom:link>
+      <description>Prime Minister Benjamin Netanyahu of Israel said he would give Gadi Eisenkot, the man trying to oust him, a first turn as prime minister if they formed a government together.</description>
+      <dc:creator>Aaron Boxerman</dc:creator>
+      <pubDate>Sun, 29 Nov 2026 13:33:07 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Politics and Government</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Legislatures and Parliaments</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Elections</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Eisenkot, Gadi</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Netanyahu, Benjamin</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Abbas, Mansour</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Israel</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Hamas</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Likud Party (Israel)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Raam Party (Israel)</category>
+      <media:content height="1552" medium="image" url="https://static01.nyt.com/images/2026/11/28/multimedia/28ISRAEL-ARAB-PARTY-bpcj/28ISRAEL-ARAB-PARTY-bpcj-mediumSquareAt3X.jpg" width="1551"></media:content>
+      <media:credit>Ohad Zwigenberg/Associated Press</media:credit>
+      <media:description>The Israeli politician Gadi Eisenkot, left, and his rival, Prime Minister Benjamin Netanyahu, after the swearing-in ceremony for Israeli lawmakers in Parliament this month.</media:description>
     </item>
     <item>
       <title>Israeli Strike Kills 2 Workers at Gaza Clinic, Doctors Without Borders Says</title>
@@ -389,13 +407,29 @@
       <media:description>A warehouse in Montreal run by Welcome Collective, a nonprofit that offers clothes and household items, as well as programs and services, to newcomers.</media:description>
     </item>
     <item>
+      <title>Far-Right Vigilantes Have Inflamed France’s Unrest, Officials Say</title>
+      <link>https://www.nytimes.com/2026/11/28/world/europe/france-right-gangs-unrest.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/11/28/world/europe/france-right-gangs-unrest.html</guid>
+      <atom:link href="https://www.nytimes.com/2026/11/28/world/europe/france-right-gangs-unrest.html" rel="standout"></atom:link>
+      <description>Through weeks of antigovernment unrest, hard-right activists have fought with left-wing counterparts in at least 10 towns, according to national and regional leaders.</description>
+      <dc:creator>Ségolène Le Stradic</dc:creator>
+      <pubDate>Sat, 28 Nov 2026 20:59:35 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">France</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Demonstrations, Protests and Riots</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Right-Wing Extremism and Alt-Right</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Fringe Groups and Movements</category>
+      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/11/28/multimedia/28int-france-gangs-1-wzvb/28int-france-gangs-1-wzvb-mediumSquareAt3X.jpg" width="1800"></media:content>
+      <media:credit>Philippe Lopez/Agence France-Presse — Getty Images</media:credit>
+      <media:description>Riot police officers in Bordeaux this month. Officials say the unrest across France has been spurred by extreme-right activists, as well as by the far left.</media:description>
+    </item>
+    <item>
       <title>Spain’s Election Could Oust Sánchez, a Left-Wing Hero Abroad</title>
       <link>https://www.nytimes.com/2026/11/28/world/europe/spain-pedro-sanchez-conservatives-election.html</link>
       <guid isPermaLink="true">https://www.nytimes.com/2026/11/28/world/europe/spain-pedro-sanchez-conservatives-election.html</guid>
       <atom:link href="https://www.nytimes.com/2026/11/28/world/europe/spain-pedro-sanchez-conservatives-election.html" rel="standout"></atom:link>
       <description>Prime Minister Pedro Sánchez, a staunch critic of President Trump, faces an uphill task to overcome a right-wing challenge in the national election on Sunday.</description>
       <dc:creator>Jason Horowitz</dc:creator>
-      <pubDate>Sat, 28 Nov 2026 05:01:10 +0000</pubDate>
+      <pubDate>Sun, 29 Nov 2026 18:41:42 +0000</pubDate>
       <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Spain</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/des">Elections</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/des">Politics and Government</category>
@@ -412,6 +446,28 @@
       <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/11/28/multimedia/28int-spain-election-zhfc/28int-spain-election-zhfc-mediumSquareAt3X.jpg" width="1800"></media:content>
       <media:credit>Oscar Del Pozo/Agence France-Presse — Getty Images</media:credit>
       <media:description>Prime Minister Pedro Sánchez of Spain this month at a rally near Madrid. He has taken to waving the Spanish flag, long a symbol of conservatives, at his campaign events.</media:description>
+    </item>
+    <item>
+      <title>FIFA May Scrap the Peace Prize It Gave to Trump</title>
+      <link>https://www.nytimes.com/2026/11/28/world/europe/fifa-peace-prize-trump-infantino.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/11/28/world/europe/fifa-peace-prize-trump-infantino.html</guid>
+      <atom:link href="https://www.nytimes.com/2026/11/28/world/europe/fifa-peace-prize-trump-infantino.html" rel="standout"></atom:link>
+      <description>Gianni Infantino, the global soccer body’s leader, has stirred concern over his ties to President Trump. Now FIFA is rethinking the award he gave Mr. Trump last year.</description>
+      <dc:creator>Tariq Panja</dc:creator>
+      <pubDate>Sat, 28 Nov 2026 05:01:05 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Awards, Decorations and Honors</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Football</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Boards of Directors</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">World Cup 2026 (Soccer)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">House of Representatives</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">International Federation of Association Football (FIFA)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Infantino, Gianni</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Trump, Donald J</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Kushner, Jared</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">United States</category>
+      <media:content height="1801" medium="image" url="https://static01.nyt.com/images/2026/11/28/multimedia/28int-trump-fifa-prize-zjpm/28int-trump-fifa-prize-zjpm-mediumSquareAt3X.jpg" width="1800"></media:content>
+      <media:credit>Tierney L. Cross/The New York Times</media:credit>
+      <media:description>President Trump receiving FIFA’s peace prize in Washington last year. Over the past year, the prize has become one symbol of Gianni Infantino’s rocky tenure at the top of global soccer.</media:description>
     </item>
     <item>
       <title>Police Link Release of Substance at Don Toliver Concert to Robbery Attempts</title>
@@ -1120,82 +1176,6 @@
       <media:content height="1801" medium="image" url="https://static01.nyt.com/images/2026/11/25/multimedia/25int-africa-ebola-cdc-gklf/25int-africa-ebola-cdc-gklf-mediumSquareAt3X.jpg" width="1800"></media:content>
       <media:credit>Finbarr O&#39;Reilly for The New York Times</media:credit>
       <media:description>Dr. Jean Kaseya in Kinshasa, Democratic Republic of Congo, earlier this year.</media:description>
-    </item>
-    <item>
-      <title>Gordon Ramsay to Host Revival of BBC’s ‘Top Gear’</title>
-      <link>https://www.nytimes.com/2026/11/25/arts/television/gordon-ramsay-top-gear-revival.html</link>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/11/25/arts/television/gordon-ramsay-top-gear-revival.html</guid>
-      <atom:link href="https://www.nytimes.com/2026/11/25/arts/television/gordon-ramsay-top-gear-revival.html" rel="standout"></atom:link>
-      <description>The British car show “Top Gear” paused production three years ago and is returning with a new host in 2028, the BBC said.</description>
-      <dc:creator>Amanda Holpuch</dc:creator>
-      <pubDate>Wed, 25 Nov 2026 22:23:18 +0000</pubDate>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Television</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Cooking and Cookbooks</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Automobiles</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Restaurants</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">British Broadcasting Corp</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Clarkson, Jeremy (1960- )</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Ramsay, Gordon</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Surrey (England)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">England</category>
-      <media:content height="1688" medium="image" url="https://static01.nyt.com/images/2026/11/25/multimedia/25xp-top-gear/25xp-top-gear-mediumSquareAt3X-v2.jpg" width="1688"></media:content>
-      <media:credit>Top Gear</media:credit>
-      <media:description>Gordon Ramsay, standing on the left of The Stig, will be the new host for a revived ‘Top Gear’ on BBC.</media:description>
-    </item>
-    <item>
-      <title>Road Fire Near Cairo Kills Dozens After Petroleum-Laden Truck Crashes</title>
-      <link>https://www.nytimes.com/2026/11/25/world/middleeast/road-fire-near-cairo-kills-dozens-after-petroleum-laden-truck-crashes.html</link>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/11/25/world/middleeast/road-fire-near-cairo-kills-dozens-after-petroleum-laden-truck-crashes.html</guid>
-      <atom:link href="https://www.nytimes.com/2026/11/25/world/middleeast/road-fire-near-cairo-kills-dozens-after-petroleum-laden-truck-crashes.html" rel="standout"></atom:link>
-      <description>The blaze killed at least 31 and injured at least 21 near Giza, beside the Nile River, officials said.</description>
-      <dc:creator>Zane Irwin</dc:creator>
-      <pubDate>Wed, 25 Nov 2026 21:37:07 +0000</pubDate>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Deaths (Fatalities)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Traffic Accidents and Safety</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Accidents and Safety</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">International Federation of Red Cross and Red Crescent Societies</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Cairo (Egypt)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Egypt</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Giza (Egypt)</category>
-      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/11/25/multimedia/25int-egypt-fire-hjpk/25int-egypt-fire-hjpk-mediumSquareAt3X.jpg" width="1800"></media:content>
-      <media:credit>Mohammed Salah/Associated Press</media:credit>
-      <media:description>The crash of a tanker truck started a deadly blaze on the Ring Road around the Cairo metropolitan area, in Al-Warraq, Giza governate, Egypt, on Wednesday.</media:description>
-    </item>
-    <item>
-      <title>Study Hard, Get Ahead?</title>
-      <link>https://www.nytimes.com/2026/11/25/world/youth-protests-education-tariffs-thanksgiving.html</link>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/11/25/world/youth-protests-education-tariffs-thanksgiving.html</guid>
-      <atom:link href="https://www.nytimes.com/2026/11/25/world/youth-protests-education-tariffs-thanksgiving.html" rel="standout"></atom:link>
-      <description>The broken promise of upward mobility through education is sparking youth protests around the world.</description>
-      <dc:creator>Katrin Bennhold</dc:creator>
-      <pubDate>Thu, 26 Nov 2026 06:38:37 +0000</pubDate>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">internal-open-access-from-nl</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Graduate Schools and Students</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Education</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Colleges and Universities</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Demonstrations, Protests and Riots</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Cockroach Janta Party (India)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">France</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Thanksgiving Day</category>
-      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/11/26/multimedia/26int-theworld-students-02-hlqk-promo/26int-theworld-students-02-hlqk-promo-mediumSquareAt3X.jpg" width="1800"></media:content>
-      <media:credit>Juliette Pavy for The New York Times</media:credit>
-      <media:description>Philosophy exams in Paris in June.</media:description>
-    </item>
-    <item>
-      <title>Judges in Israel Suggest Dropping Key Corruption Case Against Netanyahu</title>
-      <link>https://www.nytimes.com/2026/11/25/world/middleeast/judges-israel-corruption-case-netanyahu.html</link>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/11/25/world/middleeast/judges-israel-corruption-case-netanyahu.html</guid>
-      <atom:link href="https://www.nytimes.com/2026/11/25/world/middleeast/judges-israel-corruption-case-netanyahu.html" rel="standout"></atom:link>
-      <description>Prime Minister Benjamin Netanyahu is accused of bribery, fraud and breach of trust in a long-running trial that has divided the country. He denies all wrongdoing.</description>
-      <dc:creator>Isabel Kershner</dc:creator>
-      <pubDate>Thu, 26 Nov 2026 21:23:06 +0000</pubDate>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Ethics and Official Misconduct</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Baharav-Miara, Gali</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Netanyahu, Benjamin</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Israel</category>
-      <media:content height="1801" medium="image" url="https://static01.nyt.com/images/2026/11/25/multimedia/25int-Israel-Courts-vkbc/25int-Israel-Courts-vkbc-mediumSquareAt3X.jpg" width="1800"></media:content>
-      <media:credit>Ilia Yefimovich/Agence France-Presse — Getty Images</media:credit>
-      <media:description>Benjamin Netanyahu arrives at Israel’s Parliament, the Knesset, in Jerusalem on Wednesday.</media:description>
     </item>
   </channel>
 </rss>
