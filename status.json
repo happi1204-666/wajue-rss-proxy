@@ -1,11 +1,11 @@
 {
-  "updated": "2026-11-29T02:49:01Z",
+  "updated": "2026-11-29T11:29:20Z",
   "status": {
     "gl.nhk": {
-      "ok": false,
+      "ok": true,
       "name": "NHK World (日本国际台·英文)",
-      "src": null,
-      "error": "HTTPError: HTTP Error 503: Service Unavailable",
+      "src": "https://news.google.com/rss/search?q=NHK%20World&hl=en-US&gl=US&ceid=US:en",
+      "error": null,
       "tried": [
         {
           "url": "https://www3.nhk.or.jp/nhkworld/en/news/rss/news.xml",
@@ -34,8 +34,8 @@
         },
         {
           "url": "https://news.google.com/rss/search?q=NHK%20World&hl=en-US&gl=US&ceid=US:en",
-          "ok": false,
-          "err": "HTTPError: HTTP Error 503: Service Unavailable"
+          "ok": true,
+          "err": null
         }
       ],
       "tags": [
@@ -202,10 +202,10 @@
       ]
     },
     "gl.thehindu": {
-      "ok": false,
+      "ok": true,
       "name": "The Hindu (印度英文大报)",
-      "src": null,
-      "error": "HTTPError: HTTP Error 503: Service Unavailable",
+      "src": "https://news.google.com/rss/search?q=site:thehindu.com&hl=en-IN&gl=IN&ceid=IN:en",
+      "error": null,
       "tried": [
         {
           "url": "https://www.thehindu.com/news/national/feeds/",
@@ -239,8 +239,8 @@
         },
         {
           "url": "https://news.google.com/rss/search?q=site:thehindu.com&hl=en-IN&gl=IN&ceid=IN:en",
-          "ok": false,
-          "err": "HTTPError: HTTP Error 503: Service Unavailable"
+          "ok": true,
+          "err": null
         }
       ],
       "tags": [
@@ -388,10 +388,10 @@
       ]
     },
     "mp.bloomberg": {
-      "ok": false,
+      "ok": true,
       "name": "Bloomberg (arc RSS)",
-      "src": null,
-      "error": "HTTPError: HTTP Error 503: Service Unavailable",
+      "src": "https://news.google.com/rss/search?q=bloomberg&hl=en-US&gl=US&ceid=US:en",
+      "error": null,
       "tried": [
         {
           "url": "https://www.bloomberg.com/arc/outboundfeeds/rss/",
@@ -405,8 +405,8 @@
         },
         {
           "url": "https://news.google.com/rss/search?q=bloomberg&hl=en-US&gl=US&ceid=US:en",
-          "ok": false,
-          "err": "HTTPError: HTTP Error 503: Service Unavailable"
+          "ok": true,
+          "err": null
         }
       ],
       "tags": [
@@ -450,20 +450,15 @@
       ]
     },
     "gn.reuters": {
-      "ok": false,
+      "ok": true,
       "name": "Reuters (Google News 聚合兜底)",
-      "src": null,
-      "error": "HTTPError: HTTP Error 503: Service Unavailable",
+      "src": "https://news.google.com/rss/search?q=site:reuters.com&hl=en-US&gl=US&ceid=US:en",
+      "error": null,
       "tried": [
         {
           "url": "https://news.google.com/rss/search?q=site:reuters.com&hl=en-US&gl=US&ceid=US:en",
-          "ok": false,
-          "err": "HTTPError: HTTP Error 503: Service Unavailable"
-        },
-        {
-          "url": "https://news.google.com/rss/search?q=Reuters&hl=en-US&gl=US&ceid=US:en",
-          "ok": false,
-          "err": "HTTPError: HTTP Error 503: Service Unavailable"
+          "ok": true,
+          "err": null
         }
       ],
       "tags": [
@@ -474,20 +469,15 @@
       ]
     },
     "gn.ft": {
-      "ok": false,
+      "ok": true,
       "name": "Financial Times (Google News 聚合兜底)",
-      "src": null,
-      "error": "HTTPError: HTTP Error 503: Service Unavailable",
+      "src": "https://news.google.com/rss/search?q=site:ft.com&hl=en-US&gl=US&ceid=US:en",
+      "error": null,
       "tried": [
         {
           "url": "https://news.google.com/rss/search?q=site:ft.com&hl=en-US&gl=US&ceid=US:en",
-          "ok": false,
-          "err": "HTTPError: HTTP Error 503: Service Unavailable"
-        },
-        {
-          "url": "https://news.google.com/rss/search?q=Financial%20Times&hl=en-US&gl=US&ceid=US:en",
-          "ok": false,
-          "err": "HTTPError: HTTP Error 503: Service Unavailable"
+          "ok": true,
+          "err": null
         }
       ],
       "tags": [
@@ -498,20 +488,15 @@
       ]
     },
     "gn.apnews": {
-      "ok": false,
+      "ok": true,
       "name": "Associated Press (Google News 聚合兜底)",
-      "src": null,
-      "error": "HTTPError: HTTP Error 503: Service Unavailable",
+      "src": "https://news.google.com/rss/search?q=site:apnews.com&hl=en-US&gl=US&ceid=US:en",
+      "error": null,
       "tried": [
         {
           "url": "https://news.google.com/rss/search?q=site:apnews.com&hl=en-US&gl=US&ceid=US:en",
-          "ok": false,
-          "err": "HTTPError: HTTP Error 503: Service Unavailable"
-        },
-        {
-          "url": "https://news.google.com/rss/search?q=Associated%20Press&hl=en-US&gl=US&ceid=US:en",
-          "ok": false,
-          "err": "HTTPError: HTTP Error 503: Service Unavailable"
+          "ok": true,
+          "err": null
         }
       ],
       "tags": [
