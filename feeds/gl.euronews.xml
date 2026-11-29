@@ -6,8 +6,8 @@
   <language>en</language>
   <description>Latest news from Euronews</description>
   <copyright>Euronews 2026</copyright>
-  <lastBuildDate>Sat, 28 Nov 2026 20:59:13 +0100</lastBuildDate>
-  <pubDate>Sat, 28 Nov 2026 20:59:13 +0100</pubDate>
+  <lastBuildDate>Sat, 28 Nov 2026 23:00:04 +0100</lastBuildDate>
+  <pubDate>Sat, 28 Nov 2026 23:00:04 +0100</pubDate>
   <ttl>30</ttl>
   <atom:link href="https://www.euronews.com/rss" rel="self" type="application/rss+xml"/>
   <image>
@@ -15,6 +15,13 @@
    <title>Latest News From Euronews | Euronews RSS</title>
    <link>https://www.euronews.com</link>
   </image>
+  <item>
+   <title>Floods hit Peru and Ecuador as powerful El Niño brings torrential rain</title>
+   <link>https://www.euronews.com/2026/11/28/floods-hit-peru-and-ecuador-as-powerful-el-nino-brings-torrential-rain</link>
+   <guid>https://www.euronews.com/2026/11/28/floods-hit-peru-and-ecuador-as-powerful-el-nino-brings-torrential-rain</guid>
+   <pubDate>Sat, 28 Nov 2026 22:42:17 +0100</pubDate>
+   <description>Overflowing rivers have forced hundreds of people from their homes, damaged roads and disrupted preparations for Ecuador’s local elections, with forecasters warning of further heavy rainfall.</description>
+  </item>
   <item>
    <title>Demonstrators in Austria, France and Italy rally to end violence against women</title>
    <link>https://www.euronews.com/2026/11/28/demonstrators-in-austria-france-and-italy-rally-to-end-violence-against-women</link>
@@ -357,13 +364,6 @@
    <guid>https://www.euronews.com/2026/11/27/russian-drone-strikes-hit-ukraines-energy-rail-and-civilian-infrastructure-causing-deaths</guid>
    <pubDate>Fri, 27 Nov 2026 16:16:17 +0100</pubDate>
    <description>After a series of Russian strikes and with the onset of winter cold, Ukraine was forced to halt all electricity exports, while imports reached their highest level since mid-June.</description>
-  </item>
-  <item>
-   <title>Social worker in Italy's 'family in the woods' case suspended for 70 days</title>
-   <link>https://www.euronews.com/2026/11/27/social-worker-in-italys-family-in-the-woods-case-suspended-for-70-days</link>
-   <guid>https://www.euronews.com/2026/11/27/social-worker-in-italys-family-in-the-woods-case-suspended-for-70-days</guid>
-   <pubDate>Fri, 27 Nov 2026 16:04:33 +0100</pubDate>
-   <description>The disciplinary council of Abruzzo's Order of Social Workers has sanctioned Veruska D'Angelo over her handling of the case involving the family living off-grid in Italy.</description>
   </item>
  </channel>
 </rss>
