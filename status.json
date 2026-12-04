@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03T16:45:34Z",
+  "updated": "2026-12-04T09:05:58Z",
   "status": {
     "gl.nhk": {
       "ok": true,
@@ -452,16 +452,11 @@
     "gn.reuters": {
       "ok": true,
       "name": "Reuters (Google News 聚合兜底)",
-      "src": "https://news.google.com/rss/search?q=Reuters&hl=en-US&gl=US&ceid=US:en",
+      "src": "https://news.google.com/rss/search?q=site:reuters.com&hl=en-US&gl=US&ceid=US:en",
       "error": null,
       "tried": [
         {
           "url": "https://news.google.com/rss/search?q=site:reuters.com&hl=en-US&gl=US&ceid=US:en",
-          "ok": false,
-          "err": "HTTPError: HTTP Error 429: Too Many Requests"
-        },
-        {
-          "url": "https://news.google.com/rss/search?q=Reuters&hl=en-US&gl=US&ceid=US:en",
           "ok": true,
           "err": null
         }
