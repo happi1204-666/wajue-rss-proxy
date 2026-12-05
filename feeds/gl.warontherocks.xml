@@ -15,7 +15,7 @@ xmlns:rawvoice="https://blubrry.com/developer/rawvoice-rss/"
 	<atom:link href="https://warontherocks.com/feed/" rel="self" type="application/rss+xml" />
 	<link>https://warontherocks.com/</link>
 	<description></description>
-	<lastBuildDate>Thu, 03 Dec 2026 20:31:08 +0000</lastBuildDate>
+	<lastBuildDate>Fri, 04 Dec 2026 19:58:45 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -39,6 +39,23 @@ xmlns:rawvoice="https://blubrry.com/developer/rawvoice-rss/"
 	<podcast:podping usesPodping="true" />
 	<rawvoice:subscribe feed="https://warontherocks.com/feed/" itunes="https://itunes.apple.com/us/podcast/war-on-the-rocks/id682478916?mt=2#"></rawvoice:subscribe>
 	<item>
+		<title>Bridges, Blockades, and (Political) Banishment</title>
+		<link>https://warontherocks.com/bridges-blockades-and-political-banishment/</link>
+		
+		<dc:creator><![CDATA[WOTR Staff]]></dc:creator>
+		<pubDate>Fri, 04 Dec 2026 20:00:38 +0000</pubDate>
+				<category><![CDATA[Members]]></category>
+		<category><![CDATA[The Adversarial]]></category>
+		<guid isPermaLink="false">https://warontherocks.com/?p=48915</guid>
+
+					<description><![CDATA[<p>Welcome to The Adversarial.&#160;Every other week, we&#8217;ll provide you with expert analysis on America&#8217;s greatest challengers: China, Russia, Iran, North Korea, and jihadists. Read more below.***IranAs the United States tries to squeeze Iran economically, Iran has been escalating in the Strait of Hormuz, increasing attacks on shipping and strikes against targets in Bahrain and Kuwait. Oil shipments are getting through the strait with U.S. military assistance but at a high cost. Iran is trying to demonstrate that it will not accept an indefinite period of &#8220;no war, no peace&#8221; and economic strangulation, but it has been careful so far not</p>
+<p>The post <a href="https://warontherocks.com/bridges-blockades-and-political-banishment/">Bridges, Blockades, and (Political) Banishment</a> appeared first on <a href="https://warontherocks.com">War on the Rocks</a>.</p>
+]]></description>
+		
+		
+		
+			</item>
+		<item>
 		<title>The Missing Evidence Behind Hegseth’s War College Reforms</title>
 		<link>https://warontherocks.com/the-missing-evidence-behind-hegseths-war-college-reforms/</link>
 		
@@ -1940,24 +1957,5 @@ xmlns:rawvoice="https://blubrry.com/developer/rawvoice-rss/"
 <dc:creator><![CDATA[Kerry Boyd Anderson]]></dc:creator>
 <dc:creator><![CDATA[Matthew Savill]]></dc:creator>
 	</item>
-		<item>
-		<title>The Navy&#8217;s Missing Welders Are Stocking Shelves</title>
-		<link>https://warontherocks.com/cogs-of-war/the-navys-missing-welders-are-stocking-shelves/</link>
-		
-		<dc:creator><![CDATA[Michael Gilroy]]></dc:creator>
-		<pubDate>Wed, 07 Oct 2026 08:00:02 +0000</pubDate>
-				<category><![CDATA[Cogs of War]]></category>
-		<category><![CDATA[Industrial Policy]]></category>
-		<category><![CDATA[Navy]]></category>
-		<category><![CDATA[Shipbuilding]]></category>
-		<guid isPermaLink="false">https://warontherocks.com/?p=47919</guid>
-
-					<description><![CDATA[<p>The U.S. Navy&#8217;s May 2026 shipbuilding plan, signed by Acting Secretary of the Navy Hung Cao, uses the word &#8220;innovative&#8221; eight times. The plan applies that word, among other things, to the Columbia-class submarine, an acquisition strategy for the medium landing ship, and new approaches to running the public shipyards. Elsewhere, the shipbuilding plan notes that recent increases in wages at Electric Boat and Newport News Shipbuilding got both yards to their required 2025 hiring rate and cut attrition by two to five percent.While added funding is a welcome salve to the Navy&#8217;s well-known problem of shipyard worker shortages, it</p>
-<p>The post <a href="https://warontherocks.com/cogs-of-war/the-navys-missing-welders-are-stocking-shelves/">The Navy&#8217;s Missing Welders Are Stocking Shelves</a> appeared first on <a href="https://warontherocks.com">War on the Rocks</a>.</p>
-]]></description>
-		
-		
-		
-			</item>
 	</channel>
 </rss>

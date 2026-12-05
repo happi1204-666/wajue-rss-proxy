@@ -7,8 +7,8 @@
     <description></description>
     <language>en-us</language>
     <copyright>Copyright 2026 The New York Times Company</copyright>
-    <lastBuildDate>Fri, 04 Dec 2026 18:13:42 +0000</lastBuildDate>
-    <pubDate>Fri, 04 Dec 2026 17:50:21 +0000</pubDate>
+    <lastBuildDate>Sat, 05 Dec 2026 01:10:26 +0000</lastBuildDate>
+    <pubDate>Sat, 05 Dec 2026 01:02:57 +0000</pubDate>
     <image>
       <title>NYT &gt; World News</title>
       <url>https://static01.nyt.com/images/misc/NYT_logo_rss_250x40.png</url>
@@ -83,13 +83,13 @@
       <media:description>President Emmanuel Macron of France, left, shakes hands with Prime Minister Andy Burnham of Britain during a meeting at 10 Downing Street in London in September.</media:description>
     </item>
     <item>
-      <title>Small Plane Drops Leaflets Calling for Overthrow of Cuba’s Government in Havana, Stoking Tensions</title>
+      <title>Small Plane Drops Leaflets Calling for Overthrow of Cuba’s Government in Havana</title>
       <link>https://www.nytimes.com/2026/12/04/world/americas/cuba-government-overthrow-leaflets-havana.html</link>
       <guid isPermaLink="true">https://www.nytimes.com/2026/12/04/world/americas/cuba-government-overthrow-leaflets-havana.html</guid>
       <atom:link href="https://www.nytimes.com/2026/12/04/world/americas/cuba-government-overthrow-leaflets-havana.html" rel="standout"></atom:link>
-      <description>A small plane dropped papers over the Cuban capital calling for the fall of the government, just as the Trump administration has sought to topple the country&#39;s leadership.</description>
-      <dc:creator>Jack Nicas and Diana Karla Hernández</dc:creator>
-      <pubDate>Fri, 04 Dec 2026 17:37:19 +0000</pubDate>
+      <description>A Canadian pilot dropped leaflets over the Cuban capital, hoping to aid the fall of a government already under intense pressure from Washington. He also carried supplies like satellite phones and beef jerky he planned to drop on the island.</description>
+      <dc:creator>Jack Nicas, David Ovalle and Diana Karla Hernández</dc:creator>
+      <pubDate>Sat, 05 Dec 2026 00:49:20 +0000</pubDate>
       <category domain="http://www.nytimes.com/namespaces/keywords/des">United States International Relations</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Diaz-Canel Bermudez, Miguel</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Cuba</category>
@@ -97,7 +97,7 @@
       <category domain="http://www.nytimes.com/namespaces/keywords/des">Politics and Government</category>
       <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/04/multimedia/04int-cuba-leaflets-ctkb/04int-cuba-leaflets-ctkb-mediumSquareAt3X.jpg" width="1800"></media:content>
       <media:credit>Yamil Lage/Agence France-Presse — Getty Images</media:credit>
-      <media:description>A local resident reading a leaflet calling for the “independence” of the Cuban people. It was dropped on Friday over Havana by an unidentified light aircraft.</media:description>
+      <media:description>A local resident reading a leaflet calling for the “independence” of the Cuban people. It was dropped on Friday over Havana by a small aircraft.</media:description>
     </item>
     <item>
       <title>Israel Says It Killed Armed Militants in Southern Syria</title>
@@ -153,7 +153,6 @@
       <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Charles III, King of the United Kingdom</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Anthropic AI LLC</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">National Security Agency</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">NVIDIA Corporation</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">OpenAI Labs</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Amodei, Dario</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Gates, Bill</category>
@@ -192,7 +191,7 @@
       <atom:link href="https://www.nytimes.com/2026/12/04/world/europe/russia-sarov-nuclear.html" rel="standout"></atom:link>
       <description>The authorities said that the situation was under control.</description>
       <dc:creator>Polina Ivanova</dc:creator>
-      <pubDate>Fri, 04 Dec 2026 17:24:43 +0000</pubDate>
+      <pubDate>Fri, 04 Dec 2026 18:14:41 +0000</pubDate>
       <category domain="http://www.nytimes.com/namespaces/keywords/des">Fires and Firefighters</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/des">Nuclear Weapons</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Rosatom</category>
@@ -214,6 +213,7 @@
       <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Himalayas</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Nepal</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Tibet</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">internal-eafs</category>
       <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/04/multimedia/04xp-nepal-deaths-ktwv/04xp-nepal-deaths-ktwv-mediumSquareAt3X.jpg" width="1800"></media:content>
       <media:credit>Atul Loke for The New York Times</media:credit>
       <media:description>Workers buried victims in mass graves as an emergency measure following the deadly floods in Nepal, in August.</media:description>
@@ -299,9 +299,64 @@
       <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Lapid, Yair</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/des">Elections</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/des">Politics and Government</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Legislatures and Parliaments</category>
       <media:content height="999" medium="image" url="https://static01.nyt.com/images/2026/12/03/world/03int-israel-goverment-0001/03int-israel-goverment-0001-mediumSquareAt3X-v3.jpg" width="999"></media:content>
       <media:credit>Ronen Zvulun/Reuters</media:credit>
       <media:description>Gadi Eisenkot, a former military chief and the main rival to Prime Minister Benjamin Netanyahu, in Israel’s Parliament on Wednesday.</media:description>
+    </item>
+    <item>
+      <title>Insurgents in Pakistan Attack Vast Mining Project, Taking Hostages, Authorities Say</title>
+      <link>https://www.nytimes.com/2026/12/04/world/asia/insurgents-pakistan-balochistan-attack-mine.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/12/04/world/asia/insurgents-pakistan-balochistan-attack-mine.html</guid>
+      <atom:link href="https://www.nytimes.com/2026/12/04/world/asia/insurgents-pakistan-balochistan-attack-mine.html" rel="standout"></atom:link>
+      <description>Security services in Balochistan province launched a rescue operation after the assault, which underscored the security challenges facing companies operating in the mineral-rich province.</description>
+      <dc:creator>Zia ur-Rehman</dc:creator>
+      <pubDate>Sat, 05 Dec 2026 00:28:50 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Foreign Investments</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Secession and Independence Movements</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Rescues</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Gold</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Mines and Mining</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Baluchistan (Pakistan)</category>
+      <category domain="">Balochistan</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Barrick Gold Corporation</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Barrick Mining Corporation</category>
+      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/06/multimedia/06int-pakistan-zwth/06int-pakistan-zwth-mediumSquareAt3X.jpg" width="1800"></media:content>
+      <media:credit>Business Wire</media:credit>
+      <media:description>The Reko Diq copper and gold project in Balochistan, Pakistan.</media:description>
+    </item>
+    <item>
+      <title>Forensics Student Obsessed With ‘Dexter’ Gets 25-Year Sentence for Murder</title>
+      <link>https://www.nytimes.com/2026/12/04/world/europe/uk-college-student-murder-sentencing-dexter.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/12/04/world/europe/uk-college-student-murder-sentencing-dexter.html</guid>
+      <atom:link href="https://www.nytimes.com/2026/12/04/world/europe/uk-college-student-murder-sentencing-dexter.html" rel="standout"></atom:link>
+      <description>The student, Benjamin Day, who was fixated with the television series about a serial killer, lured a woman to “a Dexter-style ‘kill room’” in England in 2025, a judge said.</description>
+      <dc:creator>Michael Levenson</dc:creator>
+      <pubDate>Fri, 04 Dec 2026 22:26:34 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Decisions and Verdicts</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Assaults</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Prostitution</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Murders, Attempted Murders and Homicides</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Sentences (Criminal)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">England</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_ttl">Dexter (TV Program)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Forensic Science</category>
+      <media:content height="1080" medium="image" url="https://static01.nyt.com/images/2026/12/04/multimedia/04xp-sentencing/04xp-sentencing-mediumSquareAt3X.jpg" width="1080"></media:content>
+      <media:credit>Press Association via AP Images</media:credit>
+      <media:description>Justice Simon Bryan of Wolverhampton Crown Court at the sentencing of Benjamin Day on Friday. Mr. Day pleaded guilty to the murder of 24-year-old Maria Saceanu in a copycat killing inspired by the television drama “Dexter.”</media:description>
+    </item>
+    <item>
+      <title>He Saved a Man Lying on the Train Tracks, Then Realized It Was an Old Friend</title>
+      <link>https://www.nytimes.com/2026/12/04/world/asia/vietnam-motorcyclist-train-tracks-friends.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/12/04/world/asia/vietnam-motorcyclist-train-tracks-friends.html</guid>
+      <atom:link href="https://www.nytimes.com/2026/12/04/world/asia/vietnam-motorcyclist-train-tracks-friends.html" rel="standout"></atom:link>
+      <description>Than Nhon pulled a man from the tracks just before a train passed. Only after rescuing him did he realize it was his friend Nguyen Dinh Dinh.</description>
+      <dc:creator>Tung Ngo and Karla Adam</dc:creator>
+      <pubDate>Fri, 04 Dec 2026 20:17:51 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Rescues</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Railroads</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Vietnam</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">internal-eafs</category>
     </item>
     <item>
       <title>El Niño Drives Peru’s Anchovies Out of Reach</title>
@@ -500,12 +555,13 @@
       <description>“It Gets Worse,” the British comedian’s six-episode series on Paramount+, is about three 20-somethings who — despite what they feel — are totally fine.</description>
       <dc:creator>Claire Moses</dc:creator>
       <pubDate>Fri, 04 Dec 2026 09:25:30 +0000</pubDate>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Television</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Generation Z</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Comedy and Humor</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Reich, Leo (Comedian)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Dunham, Lena</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Comedy and Humor</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Television</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_ttl">It Gets Worse (TV Program)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Generation Z</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Great Britain</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Content Type: Personal Profile</category>
       <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/02/03cul-leo-reich-kfvz-cover/03cul-leo-reich-kfvz-cover-mediumSquareAt3X-v2.jpg" width="1800"></media:content>
       <media:credit>Tom Jamieson for The New York Times</media:credit>
     </item>
@@ -518,8 +574,9 @@
       <dc:creator>David Belcher</dc:creator>
       <pubDate>Thu, 03 Dec 2026 15:18:17 +0000</pubDate>
       <category domain="http://www.nytimes.com/namespaces/keywords/des">Opera</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Korea National Opera</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_ttl">Don Carlos (Opera)</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Verdi, Giuseppe</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Chung, Myung-Whun</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Seoul (South Korea)</category>
       <media:content height="1801" medium="image" url="https://static01.nyt.com/images/2026/12/03/multimedia/03int-skorea-opera-01-fmcj/03int-skorea-opera-01-fmcj-mediumSquareAt3X.jpg" width="1800"></media:content>
       <media:credit>Woohae Cho for The New York Times</media:credit>
@@ -783,7 +840,7 @@
       <atom:link href="https://www.nytimes.com/2026/12/02/world/africa/senegal-sonko-imf-debt-faye-interview.html" rel="standout"></atom:link>
       <description>In an interview with The Times, a confident Ousmane Sonko, the populist parliamentary leader in Senegal, sounded like an all-but-declared presidential candidate.</description>
       <dc:creator>Ruth Maclean</dc:creator>
-      <pubDate>Wed, 02 Dec 2026 20:58:12 +0000</pubDate>
+      <pubDate>Fri, 04 Dec 2026 21:54:20 +0000</pubDate>
       <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Senegal</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Sonko, Ousmane</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Faye, Bassirou Diomaye</category>
@@ -801,7 +858,7 @@
       <atom:link href="https://www.nytimes.com/2026/12/02/world/canada/autos-tariffs-stellantis-trade-trump.html" rel="standout"></atom:link>
       <description>Canada, the province of Ontario and a union are in talks with the car-maker Stellantis on reversing the plant sale and resuming production.</description>
       <dc:creator>Ian Austen</dc:creator>
-      <pubDate>Wed, 02 Dec 2026 16:28:19 +0000</pubDate>
+      <pubDate>Wed, 02 Dec 2026 16:28:20 +0000</pubDate>
       <category domain="http://www.nytimes.com/namespaces/keywords/des">Automobiles</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/des">Factories and Manufacturing</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/des">International Trade and World Market</category>
@@ -1054,105 +1111,6 @@
       <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/01/multimedia/01cli-newsletter-Dems-01-sub-zhcb/01cli-newsletter-Dems-01-sub-zhcb-mediumSquareAt3X.jpg" width="1800"></media:content>
       <media:credit>Kenny Holston/The New York Times</media:credit>
       <media:description>House Minority Leader Hakeem Jeffries speaking to reporters at the Capitol last month.</media:description>
-    </item>
-    <item>
-      <title>Plan to Transform India’s Parliament Passes Its First Test</title>
-      <link>https://www.nytimes.com/2026/12/01/world/asia/modi-india-parliament-womens-quota-delimitation.html</link>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/12/01/world/asia/modi-india-parliament-womens-quota-delimitation.html</guid>
-      <atom:link href="https://www.nytimes.com/2026/12/01/world/asia/modi-india-parliament-womens-quota-delimitation.html" rel="standout"></atom:link>
-      <description>The bill, the biggest overhaul in half a century, would enlarge the lower house of the legislature and allocate one-third of seats to women.</description>
-      <dc:creator>Jeremy W. Peters and Hari Kumar</dc:creator>
-      <pubDate>Wed, 02 Dec 2026 03:08:55 +0000</pubDate>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Legislatures and Parliaments</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Politics and Government</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Law and Legislation</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Women and Girls</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Constitutions</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">India</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Modi, Narendra</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Shah, Amit (1964- )</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Bharatiya Janata Party</category>
-      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/01/multimedia/01int-india-vote-SWAP-01-htzm/01int-india-vote-SWAP-01-htzm-mediumSquareAt3X.jpg" width="1800"></media:content>
-      <media:credit>Manish Swarup/Associated Press</media:credit>
-      <media:description>Supporters of Prime Minister Narendra Modi’s Bharatiya Janata Party celebrate in New Delhi, India, on Tuesday.</media:description>
-    </item>
-    <item>
-      <title>Richard Drummie, Half of Hitmaking ’80s Duo Go West, Dies at 67</title>
-      <link>https://www.nytimes.com/2026/12/01/arts/music/richard-drummie-go-west-dead.html</link>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/12/01/arts/music/richard-drummie-go-west-dead.html</guid>
-      <atom:link href="https://www.nytimes.com/2026/12/01/arts/music/richard-drummie-go-west-dead.html" rel="standout"></atom:link>
-      <description>With Peter Cox, Mr. Drummie created enduring songs like “King of Wishful Thinking,” which played over the opening credits to the 1990 film “Pretty Woman.”</description>
-      <dc:creator>Ali Watkins</dc:creator>
-      <pubDate>Tue, 01 Dec 2026 15:53:49 +0000</pubDate>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Drummie, Richard (1959-2026)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Go West (Music Group)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Pop and Rock Music</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Nineteen Hundred Eighties</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Deaths (Obituaries)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">internal-eafs</category>
-      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/01/multimedia/1xp-gowest-top/1xp-gowest-top-mediumSquareAt3X.jpg" width="1800"></media:content>
-      <media:credit> BSR Agency/Gentle Look, via Getty Images</media:credit>
-      <media:description>Richard Drummie, right, and Peter Cox of the British pop duo Go West, in 1986.</media:description>
-    </item>
-    <item>
-      <title>What Did North Korea’s Kim Jong-un Get in Beijing?</title>
-      <link>https://www.nytimes.com/2026/12/01/world/asia/kim-jong-un-beijing-status-xi-nuclear.html</link>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/12/01/world/asia/kim-jong-un-beijing-status-xi-nuclear.html</guid>
-      <atom:link href="https://www.nytimes.com/2026/12/01/world/asia/kim-jong-un-beijing-status-xi-nuclear.html" rel="standout"></atom:link>
-      <description>The North Korean leader’s strategic value for both China and Russia has increased as Mr. Kim’s goal has remained unchanged: to be accepted as a nuclear power.</description>
-      <dc:creator>Choe Sang-Hun</dc:creator>
-      <pubDate>Tue, 01 Dec 2026 15:06:26 +0000</pubDate>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">International Relations</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">International Trade and World Market</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">United States International Relations</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Nuclear Weapons</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Russian Invasion of Ukraine (2022)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Kim Jong-un</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Putin, Vladimir V</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Xi Jinping</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Trump, Donald J</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">North Korea</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">China</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Russia</category>
-      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/01/multimedia/01int-nkorea-assess-01-mvtq/01int-nkorea-assess-01-mvtq-mediumSquareAt3X-v4.jpg" width="1800"></media:content>
-      <media:credit>Ahn Young-Joon/Associated Press</media:credit>
-      <media:description>A TV image of China’s leader, Xi Jinping, right, and North Korea’s leader, Kim Jong-un, shown in South Korea on Tuesday. Mr. Kim was received with state honors in Beijing on Tuesday.</media:description>
-    </item>
-    <item>
-      <title>Israel’s Eisenkot Poised to Form New Government Without Netanyahu</title>
-      <link>https://www.nytimes.com/2026/12/01/world/middleeast/eisenkot-coalition-forming-new-government.html</link>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/12/01/world/middleeast/eisenkot-coalition-forming-new-government.html</guid>
-      <atom:link href="https://www.nytimes.com/2026/12/01/world/middleeast/eisenkot-coalition-forming-new-government.html" rel="standout"></atom:link>
-      <description>Gadi Eisenkot said he had struck coalition agreements with parties opposed to Prime Minister Benjamin Netanyahu. A vote and a transition of power could come within days.</description>
-      <dc:creator>David M. Halbfinger</dc:creator>
-      <pubDate>Wed, 02 Dec 2026 05:11:24 +0000</pubDate>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Politics and Government</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Legislatures and Parliaments</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Eisenkot, Gadi</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Netanyahu, Benjamin</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Israel</category>
-      <media:content height="1799" medium="image" url="https://static01.nyt.com/images/2026/12/01/multimedia/01int-israel-government-0001-bwhc/01int-israel-government-0001-bwhc-mediumSquareAt3X.jpg" width="1800"></media:content>
-      <media:credit>Ronen Zvulun/Reuters</media:credit>
-      <media:description>Gadi Eisenkot in a meeting at Israel’s Parliament in Jerusalem on Monday. He has said he is “ready for the next and most important step” in forming a government.</media:description>
-    </item>
-    <item>
-      <title>Israel Likely Committed War Crimes in Lebanon During War With Hezbollah, U.N. Investigation Says</title>
-      <link>https://www.nytimes.com/2026/12/01/world/middleeast/israel-war-crimes-lebanon-un.html</link>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/12/01/world/middleeast/israel-war-crimes-lebanon-un.html</guid>
-      <atom:link href="https://www.nytimes.com/2026/12/01/world/middleeast/israel-war-crimes-lebanon-un.html" rel="standout"></atom:link>
-      <description>A United Nations report suggests that in Israel’s conflict with the militant group Hezbollah, both sides may have acted unlawfully. Israel denounced the claims against it.</description>
-      <dc:creator>Christina Goldbaum</dc:creator>
-      <pubDate>Wed, 02 Dec 2026 03:34:40 +0000</pubDate>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">War and Armed Conflicts</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Iran-Israel Proxy Conflict</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Hezbollah</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">United Nations</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Lebanon</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Israel</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">US and Israeli Attack on Iran (2026)</category>
-      <media:content height="1801" medium="image" url="https://static01.nyt.com/images/2026/12/01/multimedia/01int-un-lebanon-01-phvm/01int-un-lebanon-01-phvm-mediumSquareAt3X.jpg" width="1800"></media:content>
-      <media:credit>Daniel Berehulak/The New York Times</media:credit>
-      <media:description>Rescuers searching the rubble of a building hit by an Israeli airstrike in Tyre, southern Lebanon, in June.</media:description>
     </item>
   </channel>
 </rss>
