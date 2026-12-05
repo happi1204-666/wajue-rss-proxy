@@ -7,10 +7,16 @@
   <sy:updatePeriod>hourly</sy:updatePeriod>
   <sy:updateFequency>4</sy:updateFequency>
   <sy:updateBase>2002-05-01T00:00:00Z</sy:updateBase>
-  <dc:date>2026-12-05T01:10:33Z</dc:date>
+  <dc:date>2026-12-05T09:30:38Z</dc:date>
   <image rdf:resource="https://rss.dw.com/images/DW-L-RGB_whitebg.png"/>
   <items>
    <rdf:Seq>
+    <rdf:li rdf:resource="https://www.dw.com/en/germany-news-wadephul-urges-pakistan-china-to-help-end-ukraine-war/live-80147897?maca=en-rss-en-all-1573-rdf"/>
+    <rdf:li rdf:resource="https://www.dw.com/en/china-dozens-killed-as-truck-catches-fire-inside-tunnel/a-80147833?maca=en-rss-en-all-1573-rdf"/>
+    <rdf:li rdf:resource="https://www.dw.com/en/bland-times-for-india-s-spicejet-airline-halts-flights-over-cash-woes/live-80147575?maca=en-rss-en-all-1573-rdf"/>
+    <rdf:li rdf:resource="https://www.dw.com/en/us-trump-appoints-un-ambassador-mike-waltz-as-press-secretary/a-80147589?maca=en-rss-en-all-1573-rdf"/>
+    <rdf:li rdf:resource="https://www.dw.com/en/pakistan-militants-storm-mining-project-and-take-foreign-hostages/a-80147501?maca=en-rss-en-all-1573-rdf"/>
+    <rdf:li rdf:resource="https://www.dw.com/en/us-immigration-agent-shoots-critically-injures-man-in-texas/a-80147265?maca=en-rss-en-all-1573-rdf"/>
     <rdf:li rdf:resource="https://www.dw.com/en/us-f-16-fighter-jet-goes-down-near-strait-of-hormuz/a-80147208?maca=en-rss-en-all-1573-rdf"/>
     <rdf:li rdf:resource="https://www.dw.com/en/russia-what-really-happened-at-the-nuclear-research-center-blast/a-80146970?maca=en-rss-en-all-1573-rdf"/>
     <rdf:li rdf:resource="https://www.dw.com/en/meta-bans-1-8m-accounts-tied-to-west-africa-sextortion/a-80147087?maca=en-rss-en-all-1573-rdf"/>
@@ -26,11 +32,8 @@
     <rdf:li rdf:resource="https://www.dw.com/en/sweden-forms-new-government-under-prime-minister-ulf-kristersson/a-80142310?maca=en-rss-en-all-1573-rdf"/>
     <rdf:li rdf:resource="https://www.dw.com/en/why-more-sri-lankans-choose-germany-for-vocational-training/a-80141340?maca=en-rss-en-all-1573-rdf"/>
     <rdf:li rdf:resource="https://www.dw.com/en/chess-reinvents-itself-but-at-what-cost/a-80141613?maca=en-rss-en-all-1573-rdf"/>
-    <rdf:li rdf:resource="https://www.dw.com/en/looking-at-afghanistan-s-failed-bonn-agreement-25-years-later/a-80141222?maca=en-rss-en-all-1573-rdf"/>
     <rdf:li rdf:resource="https://www.dw.com/en/frozen-dreams-walt-disney-myths-and-the-science-of-cryonics/a-80121374?maca=en-rss-en-all-1573-rdf"/>
-    <rdf:li rdf:resource="https://www.dw.com/en/is-germany-gearing-up-for-a-space-war/a-80140290?maca=en-rss-en-all-1573-rdf"/>
     <rdf:li rdf:resource="https://www.dw.com/en/germany-s-energy-transition-boosted-by-first-electricity-highway/a-80138835?maca=en-rss-en-all-1573-rdf"/>
-    <rdf:li rdf:resource="https://www.dw.com/en/explosion-at-russian-nuclear-research-center-kills-5-employees/a-80138476?maca=en-rss-en-all-1573-rdf"/>
     <rdf:li rdf:resource="https://www.dw.com/en/faced-with-overcrowded-prisons-europe-is-releasing-inmates-early/a-80108393?maca=en-rss-en-all-1573-rdf"/>
     <rdf:li rdf:resource="https://www.dw.com/en/ai-to-create-and-destroy-millions-of-jobs-by-2032-says-wef/a-80133077?maca=en-rss-en-all-1573-rdf"/>
     <rdf:li rdf:resource="https://www.dw.com/en/african-leaders-push-to-end-reliance-on-outside-money/a-80132106?maca=en-rss-en-all-1573-rdf"/>
@@ -136,7 +139,6 @@
     <rdf:li rdf:resource="https://www.dw.com/en/borussia-dortmund-bows-to-fan-pressure-and-end-rheinmetall-deal/a-79980121?maca=en-rss-en-all-1573-rdf"/>
     <rdf:li rdf:resource="https://www.dw.com/en/how-a-green-economy-could-help-reverse-climate-change/a-79874576?maca=en-rss-en-all-1573-rdf"/>
     <rdf:li rdf:resource="https://www.dw.com/en/nvidia-forms-national-security-committee-after-huang-affair/a-79970447?maca=en-rss-en-all-1573-rdf"/>
-    <rdf:li rdf:resource="https://www.dw.com/en/klopp-and-wirtz-offer-glimpse-of-bright-german-future/a-79968184?maca=en-rss-en-all-1573-rdf"/>
     <rdf:li rdf:resource="https://www.dw.com/en/could-the-airbus-€3-billion-loan-row-reignite-a-us-eu-trade-dispute/a-79943075?maca=en-rss-en-all-1573-rdf"/>
     <rdf:li rdf:resource="https://www.dw.com/en/nasa-s-voyager-1-reaches-a-light-day-away-from-earth/a-79961817?maca=en-rss-en-all-1573-rdf"/>
     <rdf:li rdf:resource="https://www.dw.com/en/what-has-changed-in-james-bond-films-over-the-decades/a-63332001?maca=en-rss-en-all-1573-rdf"/>
@@ -158,7 +160,6 @@
     <rdf:li rdf:resource="https://www.dw.com/en/iran-war-oil-shock-drives-dip-in-global-emissions-study-shows/a-79905937?maca=en-rss-en-all-1573-rdf"/>
     <rdf:li rdf:resource="https://www.dw.com/en/37-years-after-fall-of-berlin-wall-how-divided-are-germans/a-79877461?maca=en-rss-en-all-1573-rdf"/>
     <rdf:li rdf:resource="https://www.dw.com/en/never-again-holocaust-remembrance-under-pressure/a-79840894?maca=en-rss-en-all-1573-rdf"/>
-    <rdf:li rdf:resource="https://www.dw.com/en/as-cop31-antalya-kicks-off-can-world-move-beyond-big-promises/a-79661366?maca=en-rss-en-all-1573-rdf"/>
     <rdf:li rdf:resource="https://www.dw.com/en/exercise-coaching-boosts-colon-cancer-survival/a-79856133?maca=en-rss-en-all-1573-rdf"/>
    </rdf:Seq>
   </items>
@@ -169,6 +170,60 @@
   <title>DW</title>
   <description>News, Analysis and Service from Germany and Europe - in 30 Languages</description>
  </image>
+ <item rdf:about="https://www.dw.com/en/germany-news-wadephul-urges-pakistan-china-to-help-end-ukraine-war/live-80147897?maca=en-rss-en-all-1573-rdf">
+  <title>Germany news: Wadephul urges Pakistan, China to help end Ukraine war</title>
+  <link>https://www.dw.com/en/germany-news-wadephul-urges-pakistan-china-to-help-end-ukraine-war/live-80147897?maca=en-rss-en-all-1573-rdf</link>
+  <description>Ahead of an Asia trip, Foreign Minister Wadephul has called on Pakistan and China to help end Russia&apos;s war on Ukraine. Ralph Siegel, who co-wrote the song that gave Germany its first Eurovision win, has died. Follow DW.</description>
+  <dc:date>2026-12-05T08:31:00Z</dc:date>
+  <dc:subject>News</dc:subject>
+  <dc:language>en</dc:language>
+  <dwsyn:contentID>80147897</dwsyn:contentID>
+ </item>
+ <item rdf:about="https://www.dw.com/en/china-dozens-killed-as-truck-catches-fire-inside-tunnel/a-80147833?maca=en-rss-en-all-1573-rdf">
+  <title>China: Dozens killed as truck catches fire inside tunnel</title>
+  <link>https://www.dw.com/en/china-dozens-killed-as-truck-catches-fire-inside-tunnel/a-80147833?maca=en-rss-en-all-1573-rdf</link>
+  <description>Most of the victims were on board a bus which got blocked inside the tunnel after the truck caught fire, local media reported.</description>
+  <dc:date>2026-12-05T07:46:00Z</dc:date>
+  <dc:subject>News</dc:subject>
+  <dc:language>en</dc:language>
+  <dwsyn:contentID>80147833</dwsyn:contentID>
+ </item>
+ <item rdf:about="https://www.dw.com/en/bland-times-for-india-s-spicejet-airline-halts-flights-over-cash-woes/live-80147575?maca=en-rss-en-all-1573-rdf">
+  <title>Bland times for India&apos;s SpiceJet: Airline halts flights over cash woes</title>
+  <link>https://www.dw.com/en/bland-times-for-india-s-spicejet-airline-halts-flights-over-cash-woes/live-80147575?maca=en-rss-en-all-1573-rdf</link>
+  <description>India&apos;s SpiceJet airline is experiencing financial turbulence. Parliament will begin its winter session December 21. Political heat is likely to soar following the approval of a bill to expand the legislature. Follow DW.</description>
+  <dc:date>2026-12-05T06:30:00Z</dc:date>
+  <dc:subject>News</dc:subject>
+  <dc:language>en</dc:language>
+  <dwsyn:contentID>80147575</dwsyn:contentID>
+ </item>
+ <item rdf:about="https://www.dw.com/en/us-trump-appoints-un-ambassador-mike-waltz-as-press-secretary/a-80147589?maca=en-rss-en-all-1573-rdf">
+  <title>US: Trump appoints UN ambassador Mike Waltz as press secretary</title>
+  <link>https://www.dw.com/en/us-trump-appoints-un-ambassador-mike-waltz-as-press-secretary/a-80147589?maca=en-rss-en-all-1573-rdf</link>
+  <description>Mike Waltz, the former national security adviser, has been named as new White House spokesperson. The US president called it &quot;one of the most prestigious positions, anywhere in the World.&quot;</description>
+  <dc:date>2026-12-05T06:25:00Z</dc:date>
+  <dc:subject>News</dc:subject>
+  <dc:language>en</dc:language>
+  <dwsyn:contentID>80147589</dwsyn:contentID>
+ </item>
+ <item rdf:about="https://www.dw.com/en/pakistan-militants-storm-mining-project-and-take-foreign-hostages/a-80147501?maca=en-rss-en-all-1573-rdf">
+  <title>Pakistan: Militants storm mining project and take foreign hostages</title>
+  <link>https://www.dw.com/en/pakistan-militants-storm-mining-project-and-take-foreign-hostages/a-80147501?maca=en-rss-en-all-1573-rdf</link>
+  <description>At least two Australians are among the hostages seized at a mining project in Pakistan, while two other captives appear to be South African.</description>
+  <dc:date>2026-12-05T04:04:00Z</dc:date>
+  <dc:subject>News</dc:subject>
+  <dc:language>en</dc:language>
+  <dwsyn:contentID>80147501</dwsyn:contentID>
+ </item>
+ <item rdf:about="https://www.dw.com/en/us-immigration-agent-shoots-critically-injures-man-in-texas/a-80147265?maca=en-rss-en-all-1573-rdf">
+  <title>US immigration agent shoots, critically injures man in Texas</title>
+  <link>https://www.dw.com/en/us-immigration-agent-shoots-critically-injures-man-in-texas/a-80147265?maca=en-rss-en-all-1573-rdf</link>
+  <description>The man was hospitalized and is undergoing surgery, according to police officials in San Antonio. It is the latest such incident amid the Trump administration&apos;s immigration crackdown.</description>
+  <dc:date>2026-12-05T03:24:00Z</dc:date>
+  <dc:subject>News</dc:subject>
+  <dc:language>en</dc:language>
+  <dwsyn:contentID>80147265</dwsyn:contentID>
+ </item>
  <item rdf:about="https://www.dw.com/en/us-f-16-fighter-jet-goes-down-near-strait-of-hormuz/a-80147208?maca=en-rss-en-all-1573-rdf">
   <title>US F-16 fighter jet goes down near Strait of Hormuz</title>
   <link>https://www.dw.com/en/us-f-16-fighter-jet-goes-down-near-strait-of-hormuz/a-80147208?maca=en-rss-en-all-1573-rdf</link>
@@ -304,15 +359,6 @@
   <dc:language>en</dc:language>
   <dwsyn:contentID>80141613</dwsyn:contentID>
  </item>
- <item rdf:about="https://www.dw.com/en/looking-at-afghanistan-s-failed-bonn-agreement-25-years-later/a-80141222?maca=en-rss-en-all-1573-rdf">
-  <title>Looking at Afghanistan&apos;s failed &apos;Bonn Agreement&apos; 25 years later</title>
-  <link>https://www.dw.com/en/looking-at-afghanistan-s-failed-bonn-agreement-25-years-later/a-80141222?maca=en-rss-en-all-1573-rdf</link>
-  <description>In 2001, an agreement envisioning a post-Taliban political order in Afghanistan led to optimism for the future. Twenty-five years later, DW looks at what went wrong.</description>
-  <dc:date>2026-12-04T13:01:00Z</dc:date>
-  <dc:subject>World</dc:subject>
-  <dc:language>en</dc:language>
-  <dwsyn:contentID>80141222</dwsyn:contentID>
- </item>
  <item rdf:about="https://www.dw.com/en/frozen-dreams-walt-disney-myths-and-the-science-of-cryonics/a-80121374?maca=en-rss-en-all-1573-rdf">
   <title>Frozen dreams: Walt Disney myths and the science of cryonics</title>
   <link>https://www.dw.com/en/frozen-dreams-walt-disney-myths-and-the-science-of-cryonics/a-80121374?maca=en-rss-en-all-1573-rdf</link>
@@ -322,15 +368,6 @@
   <dc:language>en</dc:language>
   <dwsyn:contentID>80121374</dwsyn:contentID>
  </item>
- <item rdf:about="https://www.dw.com/en/is-germany-gearing-up-for-a-space-war/a-80140290?maca=en-rss-en-all-1573-rdf">
-  <title>Is Germany gearing up for a space war?</title>
-  <link>https://www.dw.com/en/is-germany-gearing-up-for-a-space-war/a-80140290?maca=en-rss-en-all-1573-rdf</link>
-  <description>Germany is looking to spend nearly €7 billion on space weapons, following developments from Russia, China, and the US. Is this a step towards a new war frontier in space, and what would that mean here on Earth?</description>
-  <dc:date>2026-12-04T12:51:00Z</dc:date>
-  <dc:subject>TOP STORIES</dc:subject>
-  <dc:language>en</dc:language>
-  <dwsyn:contentID>80140290</dwsyn:contentID>
- </item>
  <item rdf:about="https://www.dw.com/en/germany-s-energy-transition-boosted-by-first-electricity-highway/a-80138835?maca=en-rss-en-all-1573-rdf">
   <title>Germany&apos;s energy transition boosted by first electricity highway</title>
   <link>https://www.dw.com/en/germany-s-energy-transition-boosted-by-first-electricity-highway/a-80138835?maca=en-rss-en-all-1573-rdf</link>
@@ -339,15 +376,6 @@
   <dc:subject>Environment</dc:subject>
   <dc:language>en</dc:language>
   <dwsyn:contentID>80138835</dwsyn:contentID>
- </item>
- <item rdf:about="https://www.dw.com/en/explosion-at-russian-nuclear-research-center-kills-5-employees/a-80138476?maca=en-rss-en-all-1573-rdf">
-  <title>Explosion at Russian nuclear research center kills 5 employees</title>
-  <link>https://www.dw.com/en/explosion-at-russian-nuclear-research-center-kills-5-employees/a-80138476?maca=en-rss-en-all-1573-rdf</link>
-  <description>The five people killed worked at an &quot;experimental assembly site&quot; in the secretive Russian city of Sarov.</description>
-  <dc:date>2026-12-04T12:17:00Z</dc:date>
-  <dc:subject>News</dc:subject>
-  <dc:language>en</dc:language>
-  <dwsyn:contentID>80138476</dwsyn:contentID>
  </item>
  <item rdf:about="https://www.dw.com/en/faced-with-overcrowded-prisons-europe-is-releasing-inmates-early/a-80108393?maca=en-rss-en-all-1573-rdf">
   <title>Faced with overcrowded prisons, Europe is releasing inmates early</title>
@@ -1294,15 +1322,6 @@
   <dc:language>en</dc:language>
   <dwsyn:contentID>79970447</dwsyn:contentID>
  </item>
- <item rdf:about="https://www.dw.com/en/klopp-and-wirtz-offer-glimpse-of-bright-german-future/a-79968184?maca=en-rss-en-all-1573-rdf">
-  <title>Klopp and Wirtz offer glimpse of bright German future</title>
-  <link>https://www.dw.com/en/klopp-and-wirtz-offer-glimpse-of-bright-german-future/a-79968184?maca=en-rss-en-all-1573-rdf</link>
-  <description>Germany&apos;s fall from grace in recent years has seen the team drift away from the fans. But Monday&apos;s drubbing of the Netherlands and the impact of Jürgen Klopp, Florian Wirtz and emerging youngsters offers hope.</description>
-  <dc:date>2026-11-17T11:55:00Z</dc:date>
-  <dc:subject>Sports</dc:subject>
-  <dc:language>en</dc:language>
-  <dwsyn:contentID>79968184</dwsyn:contentID>
- </item>
  <item rdf:about="https://www.dw.com/en/could-the-airbus-€3-billion-loan-row-reignite-a-us-eu-trade-dispute/a-79943075?maca=en-rss-en-all-1573-rdf">
   <title>Could the Airbus €3 billion loan row reignite a US-EU trade dispute?</title>
   <link>https://www.dw.com/en/could-the-airbus-€3-billion-loan-row-reignite-a-us-eu-trade-dispute/a-79943075?maca=en-rss-en-all-1573-rdf</link>
@@ -1491,15 +1510,6 @@
   <dc:subject>Culture</dc:subject>
   <dc:language>en</dc:language>
   <dwsyn:contentID>79840894</dwsyn:contentID>
- </item>
- <item rdf:about="https://www.dw.com/en/as-cop31-antalya-kicks-off-can-world-move-beyond-big-promises/a-79661366?maca=en-rss-en-all-1573-rdf">
-  <title>As COP31 Antalya kicks off, can world move beyond big promises?</title>
-  <link>https://www.dw.com/en/as-cop31-antalya-kicks-off-can-world-move-beyond-big-promises/a-79661366?maca=en-rss-en-all-1573-rdf</link>
-  <description>Droughts, floods and extreme heat are upping the pressure on delegates at the UN climate talks in Antalya, Turkey. Can countries move beyond pledges to concrete action?</description>
-  <dc:date>2026-11-08T05:55:00Z</dc:date>
-  <dc:subject>Environment</dc:subject>
-  <dc:language>en</dc:language>
-  <dwsyn:contentID>79661366</dwsyn:contentID>
  </item>
  <item rdf:about="https://www.dw.com/en/exercise-coaching-boosts-colon-cancer-survival/a-79856133?maca=en-rss-en-all-1573-rdf">
   <title>Exercise coaching boosts colon cancer survival</title>
