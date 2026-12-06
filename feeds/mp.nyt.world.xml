@@ -7,8 +7,8 @@
     <description></description>
     <language>en-us</language>
     <copyright>Copyright 2026 The New York Times Company</copyright>
-    <lastBuildDate>Sun, 06 Dec 2026 00:44:12 +0000</lastBuildDate>
-    <pubDate>Sat, 05 Dec 2026 23:31:49 +0000</pubDate>
+    <lastBuildDate>Sun, 06 Dec 2026 08:29:47 +0000</lastBuildDate>
+    <pubDate>Sun, 06 Dec 2026 08:05:30 +0000</pubDate>
     <image>
       <title>NYT &gt; World News</title>
       <url>https://static01.nyt.com/images/misc/NYT_logo_rss_250x40.png</url>
@@ -107,7 +107,7 @@
       <atom:link href="https://www.nytimes.com/2026/12/04/world/asia/insurgents-pakistan-balochistan-attack-mine.html" rel="standout"></atom:link>
       <description>Militants took around two dozen people hostage at a vast project half owned by a Canadian company. Three foreigners were among those killed.</description>
       <dc:creator>Zia ur-Rehman</dc:creator>
-      <pubDate>Sat, 05 Dec 2026 22:08:10 +0000</pubDate>
+      <pubDate>Sat, 05 Dec 2026 22:08:11 +0000</pubDate>
       <category domain="http://www.nytimes.com/namespaces/keywords/des">Foreign Investments</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/des">Secession and Independence Movements</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/des">Rescues</category>
@@ -324,6 +324,72 @@
       <media:description>Gadi Eisenkot, the former military chief, has been in talks with other political party leaders to secure enough support to form a governing coalition. </media:description>
     </item>
     <item>
+      <title>Do Chinese Citizens Have to Tell All to the Communist Party?</title>
+      <link>https://www.nytimes.com/2026/12/06/world/asia/nvidia-congress-communist-party-china.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/12/06/world/asia/nvidia-congress-communist-party-china.html</guid>
+      <atom:link href="https://www.nytimes.com/2026/12/06/world/asia/nvidia-congress-communist-party-china.html" rel="standout"></atom:link>
+      <description>The Nvidia C.E.O. Jensen Huang was questioned in Congress if he knew about Chinese laws that require nationals such as Alice Huang to cooperate with national intelligence efforts.</description>
+      <dc:creator>Lily Kuo and Pei-Lin Wu</dc:creator>
+      <pubDate>Sun, 06 Dec 2026 08:05:30 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Espionage and Intelligence Services</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Law and Legislation</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Industrial Espionage</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Politics and Government</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">International Relations</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Computer Chips</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Communist Party of China</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">NVIDIA Corporation</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Huang, Jen-Hsun</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Huang, Alice (Technology Executive)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Moolenaar, John</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">China</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">United States</category>
+      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/01/05/multimedia/05int-china-informants-jhfc/05int-china-informants-jhfc-mediumSquareAt3X.jpg" width="1800"></media:content>
+      <media:credit>Greg Baker/Agence France-Presse — Getty Images</media:credit>
+      <media:description>Two laws that require Chinese citizens to cooperate with intelligence officials were passed under China’s leader, Xi Jinping. </media:description>
+    </item>
+    <item>
+      <title>My Father’s Rusting Rifle and India’s Lost Love for Guns</title>
+      <link>https://www.nytimes.com/2026/12/06/world/asia/india-gun-laws-police.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/12/06/world/asia/india-gun-laws-police.html</guid>
+      <atom:link href="https://www.nytimes.com/2026/12/06/world/asia/india-gun-laws-police.html" rel="standout"></atom:link>
+      <description>The semiautomatic rifle, which he fired on police duty and as part of family celebrations, is locked away, seemingly forever. Guns like it are no longer a common sight.</description>
+      <dc:creator>Hari Kumar</dc:creator>
+      <pubDate>Sun, 06 Dec 2026 05:01:11 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Gun Control</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">India</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Gangs</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Arms Trade</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Police</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Uttar Pradesh State (India)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Delhi (India)</category>
+      <media:content height="1404" medium="image" url="https://static01.nyt.com/images/2026/08/25/world/00int-india-guns-promo/00int-india-guns-promo-mediumSquareAt3X.jpg" width="1404"></media:content>
+      <media:credit>Gabriela Bhaskar for The New York Times; Family of Hari Kumar</media:credit>
+    </item>
+    <item>
+      <title>This Bar Cards Those Who Look Underage. Under 55, That Is.</title>
+      <link>https://www.nytimes.com/2026/12/06/world/europe/bar-in-stockholm-only-for-those-over-age-55.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/12/06/world/europe/bar-in-stockholm-only-for-those-over-age-55.html</guid>
+      <atom:link href="https://www.nytimes.com/2026/12/06/world/europe/bar-in-stockholm-only-for-those-over-age-55.html" rel="standout"></atom:link>
+      <description>A bar in Stockholm that admits only older customers as an antidote to loneliness has grown so popular there are often lines out the door.</description>
+      <dc:creator>Isabella Anderson</dc:creator>
+      <pubDate>Sun, 06 Dec 2026 05:01:10 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Stockholm (Sweden)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Bars and Nightclubs</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Elderly</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Age, Chronological</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Loneliness</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Friendship</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Dating and Relationships</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Turkish-Americans</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Restaurants</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Single Persons</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Coronavirus (2019-nCoV)</category>
+      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/04/world/04Int-Stockholm-bar-dispatch-top-art/04Int-Stockholm-bar-dispatch-top-art-mediumSquareAt3X.jpg" width="1800"></media:content>
+      <media:credit>Loulou d&#39;Aki for The New York Times</media:credit>
+      <media:description>Cafe Uven, a bar for people over the age of 55, in central Stockholm, in one of its quieter moments.</media:description>
+    </item>
+    <item>
       <title>Hezbollah Chief Casts Showdown With Lebanese Government as Fight for Survival</title>
       <link>https://www.nytimes.com/2026/12/05/world/middleeast/hezbollah-qassem-lebanon-protests.html</link>
       <guid isPermaLink="true">https://www.nytimes.com/2026/12/05/world/middleeast/hezbollah-qassem-lebanon-protests.html</guid>
@@ -439,7 +505,7 @@
       <atom:link href="https://www.nytimes.com/2026/12/04/world/middleeast/israel-deadly-strike-syria.html" rel="standout"></atom:link>
       <description>The latest clash underscores lingering tensions with Israeli forces occupying a stretch of southern Syria since the dictator Bashar al-Assad was deposed.</description>
       <dc:creator>Abdi Latif Dahir</dc:creator>
-      <pubDate>Sat, 05 Dec 2026 09:51:11 +0000</pubDate>
+      <pubDate>Sat, 05 Dec 2026 09:51:12 +0000</pubDate>
       <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Syria</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Israel</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Assad, Bashar al-</category>
@@ -1146,66 +1212,6 @@
       <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/11/25/multimedia/25int-ticktock-afghanistan01-photo-fvhb/25int-ticktock-afghanistan01-photo-fvhb-mediumSquareAt3X.jpg" width="1800"></media:content>
       <media:credit>Elian Peltier/The New York Times</media:credit>
       <media:description>Alexandrah Sundouqah traveled to northern Afghanistan in early August to live with an Afghan man she met on Snapchat and married in 2024.</media:description>
-    </item>
-    <item>
-      <title>As German Far Right Nears Power, Spy Chiefs Move to Shield National Secrets</title>
-      <link>https://www.nytimes.com/2026/12/02/world/europe/germany-afd-spy-secrets.html</link>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/12/02/world/europe/germany-afd-spy-secrets.html</guid>
-      <atom:link href="https://www.nytimes.com/2026/12/02/world/europe/germany-afd-spy-secrets.html" rel="standout"></atom:link>
-      <description>With the far right close to ruling a German state for the first time since 1945, officials are making it harder for its leaders to obstruct investigations into extremism.</description>
-      <dc:creator>Christopher F. Schuetze, Philip Kaleta and Jim Tankersley</dc:creator>
-      <pubDate>Wed, 02 Dec 2026 18:37:30 +0000</pubDate>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Germany</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Alternative for Germany</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Saxony-Anhalt (Germany)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Siegmund, Ulrich (1990- )</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Right-Wing Extremism and Alt-Right</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Espionage and Intelligence Services</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Neo Nazi Groups</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Nationalism (Theory and Philosophy)</category>
-      <media:content height="1801" medium="image" url="https://static01.nyt.com/images/2026/11/25/multimedia/25germany-AFD-01-qcmj/25germany-AFD-01-qcmj-mediumSquareAt3X.jpg" width="1800"></media:content>
-      <media:credit>Matthias Schrader/Associated Press</media:credit>
-      <media:description>The Alternative for Germany, a far-right party, is edging close to power in the German state of Saxony-Anhalt. </media:description>
-    </item>
-    <item>
-      <title>Review: Even With a Blazing Rosamund Pike, ‘Inter Alia’ Misfires</title>
-      <link>https://www.nytimes.com/2026/12/01/theater/inter-alia-review-rosamund-pike.html</link>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/12/01/theater/inter-alia-review-rosamund-pike.html</guid>
-      <atom:link href="https://www.nytimes.com/2026/12/01/theater/inter-alia-review-rosamund-pike.html" rel="standout"></atom:link>
-      <description>In this loud but inert London transfer, the actress plays a judge who, outside her courtroom, must contend with accusations against her son.</description>
-      <dc:creator>Helen Shaw</dc:creator>
-      <pubDate>Wed, 02 Dec 2026 04:30:05 +0000</pubDate>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Theater (Broadway)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Music Box Theater (Manhattan, NY)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Pike, Rosamund</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_ttl">Inter Alia (Play)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Miller, Suzie (Playwright)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Martin, Justin (Theater Director)</category>
-      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/03/multimedia/01cul-inter-alia-1-vtqm/01cul-inter-alia-1-vtqm-mediumSquareAt3X.jpg" width="1800"></media:content>
-      <media:credit>James Estrin/The New York Times</media:credit>
-      <media:description>Rosamund Pike, center, in “Inter Alia” at the Music Box Theater in Manhattan.</media:description>
-    </item>
-    <item>
-      <title>Trump Removes Longtime Sanctions on Azerbaijan</title>
-      <link>https://www.nytimes.com/2026/12/01/us/politics/trump-sanctions-azerbaijan.html</link>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/12/01/us/politics/trump-sanctions-azerbaijan.html</guid>
-      <atom:link href="https://www.nytimes.com/2026/12/01/us/politics/trump-sanctions-azerbaijan.html" rel="standout"></atom:link>
-      <description>Several experts criticized President Trump’s decision to promise a long-term end to sanctions without Azerbaijan taking more concrete steps toward peace with Armenia.</description>
-      <dc:creator>Anton Troianovski</dc:creator>
-      <pubDate>Wed, 02 Dec 2026 00:03:52 +0000</pubDate>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">United States Politics and Government</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">United States International Relations</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">War and Armed Conflicts</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Peace Process</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Embargoes and Sanctions</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Human Rights and Human Rights Violations</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Aliyev, Ilham H</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Trump, Donald J</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Armenia</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Azerbaijan</category>
-      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/01/multimedia/01dc-trump-azerbaijan-gctz/01dc-trump-azerbaijan-gctz-mediumSquareAt3X.jpg" width="1800"></media:content>
-      <media:credit>Doug Mills/The New York Times</media:credit>
-      <media:description>President Ilham Aliyev of Azerbaijan was at the White House on Tuesday for his third meeting with President Trump in the last 16 months.</media:description>
     </item>
   </channel>
 </rss>
