@@ -7,8 +7,8 @@
     <description></description>
     <language>en-us</language>
     <copyright>Copyright 2026 The New York Times Company</copyright>
-    <lastBuildDate>Sat, 05 Dec 2026 18:33:09 +0000</lastBuildDate>
-    <pubDate>Sat, 05 Dec 2026 18:15:27 +0000</pubDate>
+    <lastBuildDate>Sun, 06 Dec 2026 00:44:12 +0000</lastBuildDate>
+    <pubDate>Sat, 05 Dec 2026 23:31:49 +0000</pubDate>
     <image>
       <title>NYT &gt; World News</title>
       <url>https://static01.nyt.com/images/misc/NYT_logo_rss_250x40.png</url>
@@ -21,7 +21,7 @@
       <atom:link href="https://www.nytimes.com/2026/12/05/world/europe/mi6-chief-russia-iran-conflicts.html" rel="standout"></atom:link>
       <description>“We could be in for some difficult times,” the head of MI6, Britain’s foreign intelligence service, warned. She singled out Russia and Iran as the most acute threats to peace.</description>
       <dc:creator>Michael Schwirtz and Adam Goldman</dc:creator>
-      <pubDate>Sat, 05 Dec 2026 17:13:38 +0000</pubDate>
+      <pubDate>Sat, 05 Dec 2026 23:31:49 +0000</pubDate>
       <category domain="http://www.nytimes.com/namespaces/keywords/des">Russian Invasion of Ukraine (2022)</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/des">Espionage and Intelligence Services</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/des">US and Israeli Attack on Iran (2026)</category>
@@ -105,9 +105,9 @@
       <link>https://www.nytimes.com/2026/12/04/world/asia/insurgents-pakistan-balochistan-attack-mine.html</link>
       <guid isPermaLink="true">https://www.nytimes.com/2026/12/04/world/asia/insurgents-pakistan-balochistan-attack-mine.html</guid>
       <atom:link href="https://www.nytimes.com/2026/12/04/world/asia/insurgents-pakistan-balochistan-attack-mine.html" rel="standout"></atom:link>
-      <description>Militants took around two dozen people hostage at a vast project half owned by a Canadian company, authorities said. Three foreigners were among those killed, in a rare attack on Western interests.</description>
+      <description>Militants took around two dozen people hostage at a vast project half owned by a Canadian company. Three foreigners were among those killed.</description>
       <dc:creator>Zia ur-Rehman</dc:creator>
-      <pubDate>Sat, 05 Dec 2026 17:49:13 +0000</pubDate>
+      <pubDate>Sat, 05 Dec 2026 22:08:10 +0000</pubDate>
       <category domain="http://www.nytimes.com/namespaces/keywords/des">Foreign Investments</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/des">Secession and Independence Movements</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/des">Rescues</category>
@@ -469,18 +469,16 @@
       <description>El Niño is sending shock waves through the global seafood industry by driving anchovies, a key ingredient in food for farmed fish, beyond the reach of fishermen.</description>
       <dc:creator>David Gelles</dc:creator>
       <pubDate>Sat, 05 Dec 2026 01:27:50 +0000</pubDate>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Fish and Other Marine Life</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Fishing, Commercial</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">El Nino Southern Oscillation</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/des">Anchovies</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Fish Farming</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">International Trade and World Market</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Agriculture and Farming</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Peru</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Pacific Ocean</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Oceans and Seas</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Prices (Fares, Fees and Rates)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Fishing, Commercial</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Fish Farming</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/des">Seafood</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Supply Chain</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">El Nino Southern Oscillation</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">International Trade and World Market</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Prices (Fares, Fees and Rates)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Peru</category>
       <media:content height="1799" medium="image" url="https://static01.nyt.com/images/2026/12/02/multimedia/00CLI-ANCHOVIES-GONE-01-hckf/00CLI-ANCHOVIES-GONE-01-hckf-mediumSquareAt3X.jpg" width="1800"></media:content>
       <media:credit>Ernesto Benavides/Agence France-Presse — Getty Images</media:credit>
       <media:description>Anchovy boats near Callao, Peru, in August. The Peruvian anchoveta normally accounts for about 10 percent of all global commercial catch by weight.</media:description>
