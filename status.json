@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T23:55:05Z",
+  "updated": "2026-12-07T06:14:08Z",
   "status": {
     "gl.nhk": {
       "ok": true,
@@ -415,15 +415,15 @@
       ]
     },
     "mp.coindesk": {
-      "ok": true,
+      "ok": false,
       "name": "CoinDesk (arc RSS)",
-      "src": "https://www.coindesk.com/arc/outboundfeeds/rss/",
-      "error": null,
+      "src": null,
+      "error": "HTTPError: HTTP Error 429: Too Many Requests",
       "tried": [
         {
           "url": "https://www.coindesk.com/arc/outboundfeeds/rss/",
-          "ok": true,
-          "err": null
+          "ok": false,
+          "err": "HTTPError: HTTP Error 429: Too Many Requests"
         }
       ],
       "tags": [
