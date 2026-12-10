@@ -15,7 +15,7 @@ xmlns:rawvoice="https://blubrry.com/developer/rawvoice-rss/"
 	<atom:link href="https://warontherocks.com/feed/" rel="self" type="application/rss+xml" />
 	<link>https://warontherocks.com/</link>
 	<description></description>
-	<lastBuildDate>Tue, 08 Dec 2026 19:31:30 +0000</lastBuildDate>
+	<lastBuildDate>Wed, 09 Dec 2026 19:39:03 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -39,6 +39,27 @@ xmlns:rawvoice="https://blubrry.com/developer/rawvoice-rss/"
 	<podcast:podping usesPodping="true" />
 	<rawvoice:subscribe feed="https://warontherocks.com/feed/" itunes="https://itunes.apple.com/us/podcast/war-on-the-rocks/id682478916?mt=2#"></rawvoice:subscribe>
 	<item>
+		<title>What Surprised Us in 2026</title>
+		<link>https://warontherocks.com/what-surprised-us-in-2026/</link>
+		
+		<dc:creator><![CDATA[Kerry Boyd Anderson]]></dc:creator>
+		<pubDate>Wed, 09 Dec 2026 19:30:35 +0000</pubDate>
+				<category><![CDATA[In Brief]]></category>
+		<category><![CDATA[Members]]></category>
+		<guid isPermaLink="false">https://warontherocks.com/?p=48982</guid>
+
+					<description><![CDATA[<p>The past year brought some major developments in international affairs, including the U.S. capture and removal of Venezuelan President Nicol&#225;s Maduro, war with Iran and its many consequences, the Houthis capturing more territory in Yemen, ongoing warfare between Russia and Ukraine, escalating fighting between Pakistan and Afghanistan, warming relations between China and North Korea, intensifying tensions in the Horn of Africa, the 25th anniversary of the 9/11 attacks, a historic U.S.-Chinese-Russian trilateral summit, rapid advancements in AI, the Jensen Huang scandal, and so much more.At War on the Rocks, we provided in-depth, expert analysis on all of these issues. So</p>
+<p>The post <a href="https://warontherocks.com/what-surprised-us-in-2026/">What Surprised Us in 2026</a> appeared first on <a href="https://warontherocks.com">War on the Rocks</a>.</p>
+]]></description>
+		
+		
+		
+		<dc:creator><![CDATA[Benjamin Jensen]]></dc:creator>
+<dc:creator><![CDATA[Jonathan Panter]]></dc:creator>
+<dc:creator><![CDATA[Grace Parcover]]></dc:creator>
+<dc:creator><![CDATA[Nicole Wiley]]></dc:creator>
+	</item>
+		<item>
 		<title>Rethinking European Collective Defense, Without Relying as Much on America</title>
 		<link>https://warontherocks.com/rethinking-european-collective-defense-without-relying-as-much-on-america/</link>
 		
@@ -1940,24 +1961,5 @@ xmlns:rawvoice="https://blubrry.com/developer/rawvoice-rss/"
 		<dc:creator><![CDATA[Scott Philips]]></dc:creator>
 <dc:creator><![CDATA[Jonathan Panter]]></dc:creator>
 	</item>
-		<item>
-		<title>How China and America Can Move from Competition to Stability</title>
-		<link>https://warontherocks.com/how-china-and-america-can-move-from-competition-to-stability/</link>
-		
-		<dc:creator><![CDATA[Michael D. Swaine]]></dc:creator>
-		<pubDate>Mon, 12 Oct 2026 07:30:20 +0000</pubDate>
-				<category><![CDATA[Commentary]]></category>
-		<category><![CDATA[China]]></category>
-		<category><![CDATA[Diplomacy]]></category>
-		<category><![CDATA[U.S.-Chinese Competition]]></category>
-		<guid isPermaLink="false">https://warontherocks.com/?p=47940</guid>
-
-					<description><![CDATA[<p>The American team thought it was signaling restraint. The Chinese team saw preparations for combat. In a closed-door Sino-American crisis simulation I helped organize in the 2010s &#8212; which the U.S. military funded as part of a long-term project &#8212; the Americans repositioned an aircraft carrier away from a maritime dispute between China and the Philippines, expecting the move to reassure Beijing. Instead, the Chinese participants became deeply alarmed. They believed the carrier was now ideally positioned to launch combat operations while remaining less vulnerable to attack. The episode revealed how suspicion could turn an intended reassurance into an apparent</p>
-<p>The post <a href="https://warontherocks.com/how-china-and-america-can-move-from-competition-to-stability/">How China and America Can Move from Competition to Stability</a> appeared first on <a href="https://warontherocks.com">War on the Rocks</a>.</p>
-]]></description>
-		
-		
-		
-			</item>
 	</channel>
 </rss>
