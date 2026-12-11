@@ -15,7 +15,7 @@ xmlns:rawvoice="https://blubrry.com/developer/rawvoice-rss/"
 	<atom:link href="https://warontherocks.com/feed/" rel="self" type="application/rss+xml" />
 	<link>https://warontherocks.com/</link>
 	<description></description>
-	<lastBuildDate>Wed, 09 Dec 2026 19:39:03 +0000</lastBuildDate>
+	<lastBuildDate>Thu, 10 Dec 2026 19:06:36 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -39,6 +39,58 @@ xmlns:rawvoice="https://blubrry.com/developer/rawvoice-rss/"
 	<podcast:podping usesPodping="true" />
 	<rawvoice:subscribe feed="https://warontherocks.com/feed/" itunes="https://itunes.apple.com/us/podcast/war-on-the-rocks/id682478916?mt=2#"></rawvoice:subscribe>
 	<item>
+		<title>A Conversation with President Edgars Rinkēvičs of Latvia</title>
+		<link>https://warontherocks.com/a-conversation-with-president-edgars-rinkevics-of-latvia/</link>
+		
+		<dc:creator><![CDATA[Ryan Evans]]></dc:creator>
+		<pubDate>Thu, 10 Dec 2026 19:10:53 +0000</pubDate>
+				<category><![CDATA[Podcasts]]></category>
+		<category><![CDATA[War On The Rocks]]></category>
+		<guid isPermaLink="false">https://warontherocks.com/?p=49005</guid>
+
+					<description><![CDATA[<p>Just before Thanksgiving, Ryan sat down in New York with Latvian President Edgars Rink&#275;vi&#269;s, whose country was holding its one-month presidency of the United Nations Security Council. Rink&#275;vi&#269;s discusses Latvia&#8217;s bets on drones and electronic warfare, and the hard choices a small nation faces when its neighbor wants to rebuild an empire. He also explains why he thinks Russia won&#8217;t change even after Putin is gone, and what it would take to bring Moscow to the peace table.Image: Saeima via Wikimedia Commons</p>
+<p>The post <a href="https://warontherocks.com/a-conversation-with-president-edgars-rinkevics-of-latvia/">A Conversation with President Edgars Rinkēvičs of Latvia</a> appeared first on <a href="https://warontherocks.com">War on the Rocks</a>.</p>
+]]></description>
+		
+		
+		
+		<dc:creator><![CDATA[Edgars Rinkēvičs]]></dc:creator>
+	</item>
+		<item>
+		<title>How the Pentagon Opened Its Doors to Commercial Technology</title>
+		<link>https://warontherocks.com/cogs-of-war/how-the-pentagon-opened-its-doors-to-commercial-technology/</link>
+		
+		<dc:creator><![CDATA[Victor Deal]]></dc:creator>
+		<pubDate>Thu, 10 Dec 2026 09:00:36 +0000</pubDate>
+				<category><![CDATA[Cogs of War]]></category>
+		<category><![CDATA[Acquisition]]></category>
+		<category><![CDATA[Defense Policy]]></category>
+		<guid isPermaLink="false">https://warontherocks.com/?p=48971</guid>
+
+					<description><![CDATA[<p>This exclusive Cogs of War interview is with Victor Deal, who developed the Pentagon&#8217;s commercial solutions opening approach as its first acquisition innovation advocate to the U.S. Office of Management and Budget, and now leads other transactions efforts at HII&#8217;s Mission Technologies division. Given the department&#8217;s continued focus on acquisition transformation and emerging technologies, we asked him to share his thoughts on the maturation of these approaches and paths forward.&#160;&#160;Sign Up for Our Newsletter&#160;During your time in government, you helped roll out novel contracting approaches for the Pentagon, including commercial solutions openings. What was the initial impetus for change for</p>
+<p>The post <a href="https://warontherocks.com/cogs-of-war/how-the-pentagon-opened-its-doors-to-commercial-technology/">How the Pentagon Opened Its Doors to Commercial Technology</a> appeared first on <a href="https://warontherocks.com">War on the Rocks</a>.</p>
+]]></description>
+		
+		
+		
+			</item>
+		<item>
+		<title>The 2026 War on the Rocks Holiday Reading List</title>
+		<link>https://warontherocks.com/the-2026-war-on-the-rocks-holiday-reading-list/</link>
+		
+		<dc:creator><![CDATA[WOTR Staff]]></dc:creator>
+		<pubDate>Thu, 10 Dec 2026 08:30:23 +0000</pubDate>
+				<category><![CDATA[Commentary]]></category>
+		<guid isPermaLink="false">https://warontherocks.com/?p=48977</guid>
+
+					<description><![CDATA[<p>The holidays are here, and so is our annual reading list. Members of the War on the Rocks team share the books they couldn&#8217;t put down this year. Stock up on gifts, build out your winter reading stack, or find your next obsession. Happy reading!Kerry AndersonWorldmaking in the Long Great War: How Local and Colonial Struggles Shaped the Modern Middle East, Jonathan Wyrtzen (2022). We so often create mental boundaries around time periods &#8212; such as World War I lasting from 1914 to 1918 &#8212; and geographies &#8212; such as Europe, North Africa, and the Middle East. Wyrtzen breaks through</p>
+<p>The post <a href="https://warontherocks.com/the-2026-war-on-the-rocks-holiday-reading-list/">The 2026 War on the Rocks Holiday Reading List</a> appeared first on <a href="https://warontherocks.com">War on the Rocks</a>.</p>
+]]></description>
+		
+		
+		
+			</item>
+		<item>
 		<title>What Surprised Us in 2026</title>
 		<link>https://warontherocks.com/what-surprised-us-in-2026/</link>
 		
@@ -1900,66 +1952,5 @@ xmlns:rawvoice="https://blubrry.com/developer/rawvoice-rss/"
 		
 		
 			</item>
-		<item>
-		<title>Building an Arsenal That Survives the Tenth Salvo</title>
-		<link>https://warontherocks.com/cogs-of-war/building-an-arsenal-that-survives-the-tenth-salvo/</link>
-		
-		<dc:creator><![CDATA[Kevin Czinger]]></dc:creator>
-		<pubDate>Tue, 13 Oct 2026 08:00:21 +0000</pubDate>
-				<category><![CDATA[Cogs of War]]></category>
-		<category><![CDATA[Defense Policy]]></category>
-		<category><![CDATA[Industrial Base]]></category>
-		<category><![CDATA[Industrial Policy]]></category>
-		<category><![CDATA[Manufacturing]]></category>
-		<category><![CDATA[Munitions]]></category>
-		<guid isPermaLink="false">https://warontherocks.com/?p=48005</guid>
-
-					<description><![CDATA[<p>America faces a well-defined industrial base problem. Whether it&#8217;s a hypothetical Taiwan invasion wargame run two dozen times, the current Iranian conflict, or the Russo-Ukrainian War, the same result repeats: Magazines of key weapons such as cruise missile systems and interceptors empty within days, weeks, or months, and the current industrial base takes years to replenish them. Part of that shortfall results from the analog way in which missile structures are designed, tooled, and sourced, which locks the entire supply chain into rigid, design-specific schedules.The first salvo depends on platforms, positioning, and doctrine, all things controllable by militaries. But the</p>
-<p>The post <a href="https://warontherocks.com/cogs-of-war/building-an-arsenal-that-survives-the-tenth-salvo/">Building an Arsenal That Survives the Tenth Salvo</a> appeared first on <a href="https://warontherocks.com">War on the Rocks</a>.</p>
-]]></description>
-		
-		
-		
-			</item>
-		<item>
-		<title>How Taiwan Activates Beijing’s Chosen Fear</title>
-		<link>https://warontherocks.com/how-taiwan-activates-beijings-chosen-fear/</link>
-		
-		<dc:creator><![CDATA[Charles Edward Gehrke]]></dc:creator>
-		<pubDate>Tue, 13 Oct 2026 07:30:25 +0000</pubDate>
-				<category><![CDATA[Commentary]]></category>
-		<category><![CDATA[Deterrence]]></category>
-		<category><![CDATA[Taiwan]]></category>
-		<category><![CDATA[U.S.-Chinese Competition]]></category>
-		<guid isPermaLink="false">https://warontherocks.com/?p=47970</guid>
-
-					<description><![CDATA[<p>The standard explanations for why Taiwan is so important to the Chinese Communist Party are familiar: territorial integrity, credibility of deterrence commitments, great power competition with the United States, the strategic value of the first island chain, and the semiconductor industry concentrated in TSMC&#8217;s fabrication facilities. These explanations work, but they don&#8217;t tell the whole story. Rational strategic calculation does not produce a posture in which a nuclear-armed state with the world&#8217;s second-largest economy treats a democratic island of 23 million people as a permanent, non-negotiable crisis. But what is rational depends largely on how history has defined you and</p>
-<p>The post <a href="https://warontherocks.com/how-taiwan-activates-beijings-chosen-fear/">How Taiwan Activates Beijing’s Chosen Fear</a> appeared first on <a href="https://warontherocks.com">War on the Rocks</a>.</p>
-]]></description>
-		
-		
-		
-			</item>
-		<item>
-		<title>Ground Robots Are Arriving on the Front Lines</title>
-		<link>https://warontherocks.com/cogs-of-war/ground-robots-are-arriving-on-the-front-lines/</link>
-		
-		<dc:creator><![CDATA[Ryan Hartman]]></dc:creator>
-		<pubDate>Mon, 12 Oct 2026 08:00:11 +0000</pubDate>
-				<category><![CDATA[Cogs of War]]></category>
-		<category><![CDATA[Autonomy]]></category>
-		<category><![CDATA[Command and Control]]></category>
-		<category><![CDATA[Logistics]]></category>
-		<guid isPermaLink="false">https://warontherocks.com/?p=47986</guid>
-
-					<description><![CDATA[<p>For years, ground autonomy lagged well behind its counterparts in the air. That gap is starting to close. Jonathan is joined by Ryan Hartman (Ondas Sentinel) and Scott Philips (Forterra) to examine what it takes to field autonomous ground vehicles in combat. The conversation ranges across what Ukraine and Gaza have taught them, what operating without GPS and resilient communications really looks like, air-ground teaming, and more. Image: Lance Cpl. Talan Werner via DVIDS.</p>
-<p>The post <a href="https://warontherocks.com/cogs-of-war/ground-robots-are-arriving-on-the-front-lines/">Ground Robots Are Arriving on the Front Lines</a> appeared first on <a href="https://warontherocks.com">War on the Rocks</a>.</p>
-]]></description>
-		
-		
-		
-		<dc:creator><![CDATA[Scott Philips]]></dc:creator>
-<dc:creator><![CDATA[Jonathan Panter]]></dc:creator>
-	</item>
 	</channel>
 </rss>
