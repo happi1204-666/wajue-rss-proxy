@@ -7,10 +7,22 @@
   <description>The Hugging Face blog</description>
   <language>en-US</language>
   <item>
-   <title>Programmatic Inference: Compiling Requests into Self-Verifying Programs</title>
-   <pubDate>Mon, 14 Dec 2026 21:49:44 GMT</pubDate>
-   <link>https://huggingface.co/blog/ibm-research/programmatic-inference</link>
-   <guid isPermaLink="false">https://huggingface.co/blog/ibm-research/programmatic-inference</guid>
+   <title>Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation</title>
+   <pubDate>Tue, 15 Dec 2026 15:47:52 GMT</pubDate>
+   <link>https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm</link>
+   <guid isPermaLink="false">https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm</guid>
+  </item>
+  <item>
+   <title>Building Robust and Domain-Adapted Tabular Foundation Models</title>
+   <pubDate>Tue, 15 Dec 2026 15:13:08 GMT</pubDate>
+   <link>https://huggingface.co/blog/ibm-research/rad-tfm</link>
+   <guid isPermaLink="false">https://huggingface.co/blog/ibm-research/rad-tfm</guid>
+  </item>
+  <item>
+   <title>Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB</title>
+   <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
+   <link>https://huggingface.co/blog/phonon-small</link>
+   <guid isPermaLink="true">https://huggingface.co/blog/phonon-small</guid>
   </item>
   <item>
    <title>Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?</title>
@@ -83,12 +95,6 @@
    <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
    <link>https://huggingface.co/blog/harness-adapters-for-all</link>
    <guid isPermaLink="true">https://huggingface.co/blog/harness-adapters-for-all</guid>
-  </item>
-  <item>
-   <title>Ash: a leading Physical AI model built for the edge</title>
-   <pubDate>Fri, 04 Dec 2026 15:30:06 GMT</pubDate>
-   <link>https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model</link>
-   <guid isPermaLink="false">https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model</guid>
   </item>
   <item>
    <title>Welcome Qwen 4: Cutting-edge intelligence on-device</title>
