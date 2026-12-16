@@ -7,6 +7,12 @@
   <description>The Hugging Face blog</description>
   <language>en-US</language>
   <item>
+   <title>NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs</title>
+   <pubDate>Tue, 15 Dec 2026 18:00:53 GMT</pubDate>
+   <link>https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model</link>
+   <guid isPermaLink="false">https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model</guid>
+  </item>
+  <item>
    <title>Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation</title>
    <pubDate>Tue, 15 Dec 2026 15:47:52 GMT</pubDate>
    <link>https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm</link>
@@ -17,6 +23,12 @@
    <pubDate>Tue, 15 Dec 2026 15:13:08 GMT</pubDate>
    <link>https://huggingface.co/blog/ibm-research/rad-tfm</link>
    <guid isPermaLink="false">https://huggingface.co/blog/ibm-research/rad-tfm</guid>
+  </item>
+  <item>
+   <title>Introducing Diffusers.js: local image, video and music generation in your browser</title>
+   <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
+   <link>https://huggingface.co/blog/diffusersjs</link>
+   <guid isPermaLink="true">https://huggingface.co/blog/diffusersjs</guid>
   </item>
   <item>
    <title>Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB</title>
@@ -35,12 +47,6 @@
    <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
    <link>https://huggingface.co/blog/hf-s3ream</link>
    <guid isPermaLink="true">https://huggingface.co/blog/hf-s3ream</guid>
-  </item>
-  <item>
-   <title>The Open Data Behind Nemotron Models</title>
-   <pubDate>Thu, 10 Dec 2026 19:15:09 GMT</pubDate>
-   <link>https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models</link>
-   <guid isPermaLink="false">https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models</guid>
   </item>
   <item>
    <title>Training the next Olmo with Google Cloud TPUs</title>
