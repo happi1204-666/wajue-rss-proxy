@@ -7,8 +7,8 @@
     <description></description>
     <language>en-us</language>
     <copyright>Copyright 2026 The New York Times Company</copyright>
-    <lastBuildDate>Thu, 17 Dec 2026 00:41:49 +0000</lastBuildDate>
-    <pubDate>Thu, 17 Dec 2026 00:12:46 +0000</pubDate>
+    <lastBuildDate>Thu, 17 Dec 2026 06:50:49 +0000</lastBuildDate>
+    <pubDate>Thu, 17 Dec 2026 06:47:39 +0000</pubDate>
     <image>
       <title>NYT &gt; World News</title>
       <url>https://static01.nyt.com/images/misc/NYT_logo_rss_250x40.png</url>
@@ -21,7 +21,7 @@
       <atom:link href="https://www.nytimes.com/2026/12/16/world/middleeast/iran-gas-economy-winter.html" rel="standout"></atom:link>
       <description>Severe energy shortfalls are hitting the country, a major gas producer, as war compounds decades of policy missteps and underinvestment.</description>
       <dc:creator>Erika Solomon and Sanam Mahoozi</dc:creator>
-      <pubDate>Wed, 16 Dec 2026 14:54:06 +0000</pubDate>
+      <pubDate>Wed, 16 Dec 2026 14:54:07 +0000</pubDate>
       <category domain="http://www.nytimes.com/namespaces/keywords/des">US and Israeli Attack on Iran (2026)</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/des">Oil (Petroleum) and Gasoline</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/des">Shortages</category>
@@ -42,7 +42,7 @@
       <atom:link href="https://www.nytimes.com/2026/12/16/world/middleeast/eisenkot-israel-anti-arab-protests.html" rel="standout"></atom:link>
       <description>Prime Minister Gadi Eisenkot blamed the Tuesday violence in Jerusalem on “poisonous incitement.” His predecessor, Benjamin Netanyahu, has spent weeks demonizing Arab-led parties.</description>
       <dc:creator>Isabel Kershner</dc:creator>
-      <pubDate>Wed, 16 Dec 2026 14:04:56 +0000</pubDate>
+      <pubDate>Thu, 17 Dec 2026 03:24:27 +0000</pubDate>
       <category domain="http://www.nytimes.com/namespaces/keywords/des">Demonstrations, Protests and Riots</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/des">Politics and Government</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Likud Party (Israel)</category>
@@ -162,7 +162,7 @@
       <atom:link href="https://www.nytimes.com/2026/12/16/world/middleeast/israel-un-peacekeepers-syria.html" rel="standout"></atom:link>
       <description>The Israeli military said it had inadvertently fired an artillery shell at a U.N. facility. Israel’s new prime minister, Gadi Eisenkot, expressed regret and ordered an investigation.</description>
       <dc:creator>Adam Rasgon and Johnatan Reiss</dc:creator>
-      <pubDate>Wed, 16 Dec 2026 21:15:50 +0000</pubDate>
+      <pubDate>Wed, 16 Dec 2026 21:15:51 +0000</pubDate>
       <category domain="http://www.nytimes.com/namespaces/keywords/des">Defense and Military Forces</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">United Nations</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Golan Heights</category>
@@ -179,7 +179,7 @@
       <atom:link href="https://www.nytimes.com/2026/12/16/world/europe/russia-ukraine-prisoner-swap-witkoff-kushner-belarus.html" rel="standout"></atom:link>
       <description>The two American envoys are seeking to show results in peace talks after criticism that they have been too soft on Russia.</description>
       <dc:creator>Anton Troianovski</dc:creator>
-      <pubDate>Wed, 16 Dec 2026 23:18:03 +0000</pubDate>
+      <pubDate>Wed, 16 Dec 2026 23:18:04 +0000</pubDate>
       <category domain="http://www.nytimes.com/namespaces/keywords/des">Russian Invasion of Ukraine (2022)</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/des">Political Prisoners</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/des">Peace Process</category>
@@ -321,7 +321,7 @@
       <atom:link href="https://www.nytimes.com/2026/12/16/world/asia/philippines-sara-duterte-impeachment-vote.html" rel="standout"></atom:link>
       <description>Sara Duterte, a front-runner to be the country’s next president, is facing a lifelong ban from office as a feud between two political dynasties intensifies.</description>
       <dc:creator>Verena Hölzl</dc:creator>
-      <pubDate>Wed, 16 Dec 2026 12:13:27 +0000</pubDate>
+      <pubDate>Thu, 17 Dec 2026 05:01:57 +0000</pubDate>
       <category domain="http://www.nytimes.com/namespaces/keywords/des">Politics and Government</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/des">Impeachment</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/des">Vice Presidents and Vice Presidency (US)</category>
@@ -335,6 +335,93 @@
       <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/16/multimedia/16int-philippines-impeachment-01-htmb/16int-philippines-impeachment-01-htmb-mediumSquareAt3X.jpg" width="1800"></media:content>
       <media:credit>Aaron Favila/Associated Press</media:credit>
       <media:description>Protesters calling for a guilty verdict in Vice President Sara Duterte’s impeachment trial during a rally in Quezon City, Philippines on Wednesday.</media:description>
+    </item>
+    <item>
+      <title>Philippine Senate Votes in Vice President Sara Duterte’s Impeachment Trial</title>
+      <link>https://www.nytimes.com/2026/12/17/world/asia/philippines-sara-duterte-vice-president-impeachment-vote.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/12/17/world/asia/philippines-sara-duterte-vice-president-impeachment-vote.html</guid>
+      <atom:link href="https://www.nytimes.com/2026/12/17/world/asia/philippines-sara-duterte-vice-president-impeachment-vote.html" rel="standout"></atom:link>
+      <description>Sara Duterte, a front-runner for the presidential election in 2028, could be ousted if the Senate convicts her of amassing unexplained wealth.</description>
+      <dc:creator>Verena Hölzl and Jason Gutierrez</dc:creator>
+      <pubDate>Thu, 17 Dec 2026 06:47:39 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Vice Presidents and Vice Presidency (US)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Impeachment</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Politics and Government</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Decisions and Verdicts</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Duterte, Rodrigo</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Duterte, Sara</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Manila (Philippines)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Philippines</category>
+      <media:content height="938" medium="image" url="https://static01.nyt.com/images/2026/12/17/multimedia/17int-phillippines-vote-cbtm/17int-phillippines-vote-cbtm-mediumSquareAt3X.jpg" width="938"></media:content>
+      <media:credit>Pool photo by Rouelle Umali</media:credit>
+      <media:description>Vice President Sara Duterte of the Philippines during her impeachment trial at the Senate in Manila in December.</media:description>
+    </item>
+    <item>
+      <title>Iran War Pushed Global Coal Use to a Record High</title>
+      <link>https://www.nytimes.com/2026/12/17/business/energy-environment/iran-war-coal-prices.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/12/17/business/energy-environment/iran-war-coal-prices.html</guid>
+      <atom:link href="https://www.nytimes.com/2026/12/17/business/energy-environment/iran-war-coal-prices.html" rel="standout"></atom:link>
+      <description>Oil and gas disruptions in the Strait of Hormuz reversed a projected decline in global coal demand, the International Energy Agency found.</description>
+      <dc:creator>Lisa Friedman</dc:creator>
+      <pubDate>Thu, 17 Dec 2026 06:00:06 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">US and Israeli Attack on Iran (2026)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Oil (Petroleum) and Gasoline</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Coal</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Natural Gas</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Global Warming</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Energy and Power</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Greenhouse Gas Emissions</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Wind Power</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Electric Light and Power</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Solar Energy</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Conservation of Resources</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Hydroelectric Power</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">International Energy Agency</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Energy Department</category>
+      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/17/multimedia/17Biz-global-coal-01-qlpf/17Biz-global-coal-01-qlpf-mediumSquareAt3X.jpg" width="1800"></media:content>
+      <media:credit>Noriko Hayashi for The New York Times</media:credit>
+      <media:description>A coal storage yard at a thermal power station in Hekinan, Japan, in 2023. Japan and other countries have bought and burned more coal this year,</media:description>
+    </item>
+    <item>
+      <title>Troy Hunt, Creator of ‘Have I Been Pwned,’ Has Been Pwned 35 Times</title>
+      <link>https://www.nytimes.com/2026/12/17/world/australia/ai-troy-hunt-cyberattack-pwned.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/12/17/world/australia/ai-troy-hunt-cyberattack-pwned.html</guid>
+      <atom:link href="https://www.nytimes.com/2026/12/17/world/australia/ai-troy-hunt-cyberattack-pwned.html" rel="standout"></atom:link>
+      <description>As rolling cyberattacks disrupt life in Australia, Troy Hunt says that in the age of artificial intelligence and mass digitization breaches are almost inevitable.</description>
+      <dc:creator>Laura Chung</dc:creator>
+      <pubDate>Thu, 17 Dec 2026 05:01:04 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Computers and the Internet</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Cyberattacks and Hackers</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Computer Security</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Consumer Protection</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Privacy</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Artificial Intelligence</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Software</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Australia</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">E-Mail</category>
+      <media:content height="1799" medium="image" url="https://static01.nyt.com/images/2026/12/17/world/17int-oz-hack-awer/17int-oz-hack-awer-mediumSquareAt3X.jpg" width="1800"></media:content>
+      <media:credit>Carolyn Kaster/Associated Press</media:credit>
+      <media:description>Troy Hunt started the website Have I Been Pwned in 2013.</media:description>
+    </item>
+    <item>
+      <title>Fake Field Hockey Players Had One Goal: Getting to Arizona</title>
+      <link>https://www.nytimes.com/2026/12/17/world/asia/pakistan-fake-field-hockey-visas.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/12/17/world/asia/pakistan-fake-field-hockey-visas.html</guid>
+      <atom:link href="https://www.nytimes.com/2026/12/17/world/asia/pakistan-fake-field-hockey-visas.html" rel="standout"></atom:link>
+      <description>After men posing as a coach, umpire, trainer and player failed to answer a U.S. official’s questions about the rules of the game, the Pakistani authorities arrested six in a visa fraud scheme.</description>
+      <dc:creator>Zia ur-Rehman</dc:creator>
+      <pubDate>Thu, 17 Dec 2026 05:01:04 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Pakistan</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Immigration and Emigration</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Frauds and Swindling</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Visas</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Diplomatic Service, Embassies and Consulates</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Hockey, Field</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Arizona</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Punjab (India)</category>
+      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/17/multimedia/17pakistan-hockey-kjzf/17pakistan-hockey-kjzf-mediumSquareAt3X.jpg" width="1800"></media:content>
+      <media:credit>Asif Hassan/Agence France-Presse — Getty Images</media:credit>
+      <media:description>The U.S. Consulate in Karachi, Pakistan. Questions about field hockey from a visa official there led to arrests in what the police called an immigration scheme.</media:description>
     </item>
     <item>
       <title>Carney, Back From G20 Summit, Says ‘No One Can Tell Us What to Do’</title>
@@ -365,7 +452,7 @@
       <atom:link href="https://www.nytimes.com/video/world/100000011344296/witnessing-a-russia-ukraine-prisoner-swap.html" rel="standout"></atom:link>
       <description>Anton Troianovski, our global affairs correspondent, flew to Gomel, Belarus, to witness the biggest prisoner-of-war exchange in the Russia-Ukraine war. The exchange began on Tuesday and is expected to continue later this month. Each side is set to release 1,702 soldiers.</description>
       <dc:creator>Anton Troianovski, Rebecca Suner, Nikolay Nikolov, Joey Sendaydiego and James Hill</dc:creator>
-      <pubDate>Wed, 16 Dec 2026 23:36:22 +0000</pubDate>
+      <pubDate>Thu, 17 Dec 2026 03:04:41 +0000</pubDate>
       <category domain="http://www.nytimes.com/namespaces/keywords/des">Russian Invasion of Ukraine (2022)</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/des">Prisoners of War</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Belarus</category>
@@ -430,7 +517,7 @@
       <atom:link href="https://www.nytimes.com/2026/12/16/world/hamas-gaza-israel-haiti.html" rel="standout"></atom:link>
       <description>Despite suffering immense losses over more than three years of war, Hamas is intent on proving it remains the most powerful Palestinian group in Gaza.</description>
       <dc:creator>Katrin Bennhold</dc:creator>
-      <pubDate>Wed, 16 Dec 2026 20:52:50 +0000</pubDate>
+      <pubDate>Thu, 17 Dec 2026 05:41:12 +0000</pubDate>
       <category domain="http://www.nytimes.com/namespaces/keywords/des">internal-open-access-from-nl</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Hamas</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Khan Younis (Gaza Strip)</category>
@@ -643,7 +730,7 @@
       <atom:link href="https://www.nytimes.com/2026/12/15/world/europe/ukraine-russia-pow-prisoner-exchange.html" rel="standout"></atom:link>
       <description>The exchange, which is expected to see more than 3,000 prisoners return home, was brokered by the United States.</description>
       <dc:creator>Siobhán O’Grady</dc:creator>
-      <pubDate>Tue, 15 Dec 2026 21:50:06 +0000</pubDate>
+      <pubDate>Thu, 17 Dec 2026 02:52:25 +0000</pubDate>
       <category domain="http://www.nytimes.com/namespaces/keywords/des">Russian Invasion of Ukraine (2022)</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Putin, Vladimir V</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Trump, Donald J</category>
@@ -896,7 +983,7 @@
       <atom:link href="https://www.nytimes.com/2026/12/14/world/americas/raoni-metuktire-dead.html" rel="standout"></atom:link>
       <description>Born before his Kayapó people had regular contact with Western society, he helped lead the global fight for the protection of Indigenous lands and cultures. He was 94.</description>
       <dc:creator>Seth Kugel and Lis Moriconi</dc:creator>
-      <pubDate>Mon, 14 Dec 2026 23:23:24 +0000</pubDate>
+      <pubDate>Thu, 17 Dec 2026 03:24:22 +0000</pubDate>
       <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Metuktire, Raoni (1932-2026)</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/des">Indigenous People</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/des">Land Use Policies</category>
@@ -904,7 +991,7 @@
       <category domain="http://www.nytimes.com/namespaces/keywords/des">Deaths (Obituaries)</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Amazon Jungle</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Brazil</category>
-      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/09/24/multimedia/00obit-Metuktire-ADV-02-qlvh/00obit-Metuktire-ADV-02-qlvh-mediumSquareAt3X.jpg" width="1800"></media:content>
+      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/17/multimedia/00obit-Metuktire-ADV-02-qlvh-print1/00obit-Metuktire-ADV-02-qlvh-mediumSquareAt3X.jpg" width="1800"></media:content>
       <media:credit>Adriano Machado/Reuters</media:credit>
       <media:description>Raoni in 2025. The defining cause of his life was the protection and government demarcation of the vast lands of the Xingu River basin.</media:description>
     </item>
@@ -1150,68 +1237,6 @@
       <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/14/multimedia/14int-china-g20-bkpf/14int-china-g20-bkpf-mediumSquareAt3X.jpg" width="1800"></media:content>
       <media:credit>Xie Huanchi/Xinhua, via Agence France-Presse — Getty Images</media:credit>
       <media:description>President Xi Jinping of China, right center, meeting with the European Union’s top two officials, António Costa and Ursula von der Leyen, in Miami on Sunday.</media:description>
-    </item>
-    <item>
-      <title>Earthquake in Northwest China Kills at Least 62</title>
-      <link>https://www.nytimes.com/2026/12/14/world/asia/china-earthquake-gansu.html</link>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/12/14/world/asia/china-earthquake-gansu.html</guid>
-      <atom:link href="https://www.nytimes.com/2026/12/14/world/asia/china-earthquake-gansu.html" rel="standout"></atom:link>
-      <description>Rescuers struggled in icy conditions after a 5.4-magnitude quake struck the remote Gansu Province, damaging thousands of homes.</description>
-      <dc:creator>Sui-Lee Wee and Li You</dc:creator>
-      <pubDate>Mon, 14 Dec 2026 13:28:09 +0000</pubDate>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Rescues</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Earthquakes</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Deaths (Fatalities)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">China</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Gansu Province (China)</category>
-      <media:content height="1799" medium="image" url="https://static01.nyt.com/images/2026/12/14/multimedia/14int-china-quake-zkgm/14int-china-quake-zkgm-mediumSquareAt3X.jpg" width="1800"></media:content>
-      <media:credit>Gansu Fire and Rescue Corps/Xinhua, via Associated Press</media:credit>
-      <media:description>Rescuers preparing for operations after an earthquake in Baiyin, a city in the Chinese province of Gansu, on Monday.</media:description>
-    </item>
-    <item>
-      <title>Paul Martin, Canadian Prime Minister in the 2000s, Dies at 88</title>
-      <link>https://www.nytimes.com/2026/12/13/obituaries/paul-martin-dead.html</link>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/12/13/obituaries/paul-martin-dead.html</guid>
-      <atom:link href="https://www.nytimes.com/2026/12/13/obituaries/paul-martin-dead.html" rel="standout"></atom:link>
-      <description>The son of a prominent politician, he legalized gay marriage and worked to raise the living standards of Indigenous people, but his tenure was brief.</description>
-      <dc:creator>Alan Cowell</dc:creator>
-      <pubDate>Mon, 14 Dec 2026 00:39:37 +0000</pubDate>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Deaths (Obituaries)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Martin, Paul (1938- )</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Canada</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Indigenous People</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Politics and Government</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Liberal Party (Canada)</category>
-      <media:content height="1802" medium="image" url="https://static01.nyt.com/images/2026/12/13/multimedia/13paul-martin-wbjt/13paul-martin-wbjt-mediumSquareAt3X.jpg" width="1800"></media:content>
-      <media:credit>Kevin Lamarque/Reuters</media:credit>
-      <media:description>Paul Martin, the former Canadian prime minister, speaking at the Canadian Embassy in Washington in 2011. As finance minister, he helped bring a ballooning $20 billion government deficit under control. </media:description>
-    </item>
-    <item>
-      <title>U.K. Leader Blames Russia for Cyber Attack on Energy Sector</title>
-      <link>https://www.nytimes.com/2026/12/13/world/europe/russia-ukraine-uk-warning.html</link>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/12/13/world/europe/russia-ukraine-uk-warning.html</guid>
-      <atom:link href="https://www.nytimes.com/2026/12/13/world/europe/russia-ukraine-uk-warning.html" rel="standout"></atom:link>
-      <description>The announcement came amid warnings that the Kremlin is likely to increase so-called hybrid attacks next year.</description>
-      <dc:creator>Adam Goldman and Michael Schwirtz</dc:creator>
-      <pubDate>Mon, 14 Dec 2026 18:46:08 +0000</pubDate>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Espionage and Intelligence Services</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Russian Invasion of Ukraine (2022)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Defense and Military Forces</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Classified Information and State Secrets</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">North Atlantic Treaty Organization</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Putin, Vladimir V</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Rutte, Mark</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Starmer, Keir</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Trump, Donald J</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Zelensky, Volodymyr</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Europe</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Great Britain</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">London (England)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Russia</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Ukraine</category>
-      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/01/13/multimedia/13int-uk-russia-new1-jkhl/13int-uk-russia-new1-jkhl-mediumSquareAt3X.jpg" width="1800"></media:content>
-      <media:credit>Kenny Holston/The New York Times</media:credit>
-      <media:description>Prime Minister Andy Burnham of Britain at a summit of the Group of 20 leaders in Miami on Monday. “Russian aggression doesn’t stop at Ukraine’s borders,” he said of the attack.</media:description>
     </item>
   </channel>
 </rss>
