@@ -15,7 +15,7 @@ xmlns:rawvoice="https://blubrry.com/developer/rawvoice-rss/"
 	<atom:link href="https://warontherocks.com/feed/" rel="self" type="application/rss+xml" />
 	<link>https://warontherocks.com/</link>
 	<description></description>
-	<lastBuildDate>Thu, 17 Dec 2026 13:17:44 +0000</lastBuildDate>
+	<lastBuildDate>Thu, 17 Dec 2026 20:59:33 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -39,6 +39,27 @@ xmlns:rawvoice="https://blubrry.com/developer/rawvoice-rss/"
 	<podcast:podping usesPodping="true" />
 	<rawvoice:subscribe feed="https://warontherocks.com/feed/" itunes="https://itunes.apple.com/us/podcast/war-on-the-rocks/id682478916?mt=2#"></rawvoice:subscribe>
 	<item>
+		<title>Outcomes from the G20 Summit</title>
+		<link>https://warontherocks.com/outcomes-from-the-g20-summit/</link>
+		
+		<dc:creator><![CDATA[Josh Lipsky]]></dc:creator>
+		<pubDate>Thu, 17 Dec 2026 21:05:42 +0000</pubDate>
+				<category><![CDATA[In Brief]]></category>
+		<category><![CDATA[Members]]></category>
+		<guid isPermaLink="false">https://warontherocks.com/?p=49130</guid>
+
+					<description><![CDATA[<p>The Group of 20 (G20) met in Miami for its annual summit on Dec. 14 and 15. With most of the countries sending their heads of state, the event offered President Donald Trump an opportunity to show off two of his properties and promote U.S. priorities: &#8220;limiting regulatory burdens,&#8221; securing &#8220;energy supply chains,&#8221; and &#8220;pioneering innovations&#8221; in AI and other technologies. The G20 presidency now passes to the United Kingdom for 2027. We asked five experts to assess outcomes from the summit for key U.S. partners and adversaries.Read more below.&#160;Josh Lipsky Vice President and Chair, International Economics at the Atlantic</p>
+<p>The post <a href="https://warontherocks.com/outcomes-from-the-g20-summit/">Outcomes from the G20 Summit</a> appeared first on <a href="https://warontherocks.com">War on the Rocks</a>.</p>
+]]></description>
+		
+		
+		
+		<dc:creator><![CDATA[Otto Svendsen]]></dc:creator>
+<dc:creator><![CDATA[Andrew Scobell]]></dc:creator>
+<dc:creator><![CDATA[Tanvi Madan]]></dc:creator>
+<dc:creator><![CDATA[Agathe Demarais]]></dc:creator>
+	</item>
+		<item>
 		<title>Military Readiness in an Age of Contractor-Managed Infrastructure</title>
 		<link>https://warontherocks.com/cogs-of-war/military-readiness-in-an-age-of-contractor-managed-infrastructure/</link>
 		
@@ -1931,22 +1952,5 @@ xmlns:rawvoice="https://blubrry.com/developer/rawvoice-rss/"
 		
 		<dc:creator><![CDATA[Jack Snyder]]></dc:creator>
 	</item>
-		<item>
-		<title>In Skepticism We Trust: Ukraine Reacts to the Diesel Deal</title>
-		<link>https://warontherocks.com/in-skepticism-we-trust-ukraine-reacts-to-the-diesel-deal/</link>
-		
-		<dc:creator><![CDATA[Nicole Wiley]]></dc:creator>
-		<pubDate>Mon, 19 Oct 2026 18:15:35 +0000</pubDate>
-				<category><![CDATA[Members]]></category>
-		<category><![CDATA[The Ukraine Compass]]></category>
-		<guid isPermaLink="false">https://warontherocks.com/?p=48131</guid>
-
-					<description><![CDATA[<p>Welcome to The Ukraine Compass, a weekly digest of Ukrainian commentary and analysis from across the political spectrum only for War on the Rocks members. Each week, we bring you a curated selection of articles from Ukrainian media offering insight into how Ukrainians themselves debate the issues shaping their country.Western coverage often narrows the view to the battlefield &#8212; these pieces widen it, revealing the texture of daily life, politics, and public argument in a nation at war. The perspectives gathered here are varied, candid, and often surprising, together forming a more complete picture of Ukraine as it really is.Frontline</p>
-<p>The post <a href="https://warontherocks.com/in-skepticism-we-trust-ukraine-reacts-to-the-diesel-deal/">In Skepticism We Trust: Ukraine Reacts to the Diesel Deal</a> appeared first on <a href="https://warontherocks.com">War on the Rocks</a>.</p>
-]]></description>
-		
-		
-		
-			</item>
 	</channel>
 </rss>
