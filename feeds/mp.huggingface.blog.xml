@@ -7,10 +7,10 @@
   <description>The Hugging Face blog</description>
   <language>en-US</language>
   <item>
-   <title>Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents</title>
-   <pubDate>Thu, 17 Dec 2026 22:51:03 GMT</pubDate>
-   <link>https://huggingface.co/blog/nvidia/nemotron-decide-handoff</link>
-   <guid isPermaLink="false">https://huggingface.co/blog/nvidia/nemotron-decide-handoff</guid>
+   <title>Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters</title>
+   <pubDate>Fri, 18 Dec 2026 05:00:13 GMT</pubDate>
+   <link>https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts</link>
+   <guid isPermaLink="false">https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts</guid>
   </item>
   <item>
    <title>Adding segmentation and text-free pointing to vLLM for Molmo 3</title>
