@@ -15,7 +15,7 @@ xmlns:rawvoice="https://blubrry.com/developer/rawvoice-rss/"
 	<atom:link href="https://warontherocks.com/feed/" rel="self" type="application/rss+xml" />
 	<link>https://warontherocks.com/</link>
 	<description></description>
-	<lastBuildDate>Fri, 18 Dec 2026 01:19:02 +0000</lastBuildDate>
+	<lastBuildDate>Fri, 18 Dec 2026 20:02:48 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -39,6 +39,23 @@ xmlns:rawvoice="https://blubrry.com/developer/rawvoice-rss/"
 	<podcast:podping usesPodping="true" />
 	<rawvoice:subscribe feed="https://warontherocks.com/feed/" itunes="https://itunes.apple.com/us/podcast/war-on-the-rocks/id682478916?mt=2#"></rawvoice:subscribe>
 	<item>
+		<title>2026 Closes with Summits, Ceasefires, and Risks</title>
+		<link>https://warontherocks.com/2026-closes-with-summits-ceasefires-and-risks/</link>
+		
+		<dc:creator><![CDATA[WOTR Staff]]></dc:creator>
+		<pubDate>Fri, 18 Dec 2026 20:15:51 +0000</pubDate>
+				<category><![CDATA[Members]]></category>
+		<category><![CDATA[The Adversarial]]></category>
+		<guid isPermaLink="false">https://warontherocks.com/?p=49156</guid>
+
+					<description><![CDATA[<p>Welcome to The Adversarial.&#160;Every other week, we&#8217;ll provide you with expert analysis on America&#8217;s greatest challengers: China, Russia, Iran, North Korea, and jihadists. Read more below.***IranIran and the United States continue to trade low-level attacks in and around the Strait of Hormuz, including an attempted Iranian strike against a military base in Kuwait. Iranian officials have talked about breaking the U.S. naval blockade but have not yet taken significant steps that might prompt major retaliation.With U.S.-Iranian hostilities apparently stuck and no peace deal in sight, the major change related to the war was the establishment of a new Israeli government</p>
+<p>The post <a href="https://warontherocks.com/2026-closes-with-summits-ceasefires-and-risks/">2026 Closes with Summits, Ceasefires, and Risks</a> appeared first on <a href="https://warontherocks.com">War on the Rocks</a>.</p>
+]]></description>
+		
+		
+		
+			</item>
+		<item>
 		<title>North Korea’s Emerging Drone-Enabled Way of War</title>
 		<link>https://warontherocks.com/north-koreas-emerging-drone-enabled-way-of-war/</link>
 		
@@ -1932,24 +1949,5 @@ xmlns:rawvoice="https://blubrry.com/developer/rawvoice-rss/"
 		
 		
 			</item>
-		<item>
-		<title>Reading Pyongyang Through the Cracks of the International System</title>
-		<link>https://warontherocks.com/reading-pyongyang-through-the-cracks-of-the-international-system/</link>
-		
-		<dc:creator><![CDATA[Markus Garlauskas]]></dc:creator>
-		<pubDate>Tue, 20 Oct 2026 19:30:05 +0000</pubDate>
-				<category><![CDATA[Members]]></category>
-		<category><![CDATA[Rewind and Reconnoiter]]></category>
-		<guid isPermaLink="false">https://warontherocks.com/?p=48170</guid>
-
-					<description><![CDATA[<p>In 2023, three North Korea analysts identified what they believe most people studying the country get wrong, and how analysts can avoid those traps. Three years later, we asked them to revisit their arguments and offer fresh insights into what North Korean propaganda reveals about Pyongyang&#8217;s priorities.Image: The KremlinIn your 2023&#160;article, you said the key to analyzing North Korean propaganda is identifying what is new and figuring out the reasons for any changes. What changes have you all observed in North Korean propaganda since 2023, and what are the potential reasons for those shifts?&#160;One of the biggest changes since 2023</p>
-<p>The post <a href="https://warontherocks.com/reading-pyongyang-through-the-cracks-of-the-international-system/">Reading Pyongyang Through the Cracks of the International System</a> appeared first on <a href="https://warontherocks.com">War on the Rocks</a>.</p>
-]]></description>
-		
-		
-		
-		<dc:creator><![CDATA[Rachel Minyoung Lee]]></dc:creator>
-<dc:creator><![CDATA[Jonathan Corrado]]></dc:creator>
-	</item>
 	</channel>
 </rss>

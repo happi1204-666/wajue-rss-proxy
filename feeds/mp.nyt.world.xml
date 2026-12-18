@@ -7,8 +7,8 @@
     <description></description>
     <language>en-us</language>
     <copyright>Copyright 2026 The New York Times Company</copyright>
-    <lastBuildDate>Fri, 18 Dec 2026 19:23:51 +0000</lastBuildDate>
-    <pubDate>Fri, 18 Dec 2026 19:23:25 +0000</pubDate>
+    <lastBuildDate>Fri, 18 Dec 2026 22:56:31 +0000</lastBuildDate>
+    <pubDate>Fri, 18 Dec 2026 22:33:12 +0000</pubDate>
     <image>
       <title>NYT &gt; World News</title>
       <url>https://static01.nyt.com/images/misc/NYT_logo_rss_250x40.png</url>
@@ -135,22 +135,28 @@
       <atom:link href="https://www.nytimes.com/2026/12/18/world/americas/mexico-lydia-cacho-governor-sentence.html" rel="standout"></atom:link>
       <description>Lydia Cacho, who fought for her case for decades, finally saw a conviction and prison sentence for a former governor, a rare victory against impunity in Mexico.</description>
       <dc:creator>Paulina Villegas</dc:creator>
-      <pubDate>Fri, 18 Dec 2026 19:21:26 +0000</pubDate>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Mexico</category>
+      <pubDate>Fri, 18 Dec 2026 19:21:27 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Freedom of the Press</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/des">News and News Media</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Lydia Cacho</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Mario Marin,</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/des">Torture</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Decisions and Verdicts</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Governors (US)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Cancun (Mexico)</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/des">Human Rights and Human Rights Violations</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">United Nations</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Lopez Obrador, Andres Manuel</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Decisions and Verdicts</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Politics and Government</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/des">Apologies</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/des">Books and Literature</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Freedom of Speech and Expression</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Freedom of the Press</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Sex Crimes</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Child Abuse and Neglect</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Pornography</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Human Trafficking</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Cacho, Lydia</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Marin, Mario</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Nacif, Kamel</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Succar Kuri, Jean (1944-2024)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Lopez Obrador, Andres Manuel</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Mexico</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Cancun (Mexico)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">United Nations Human Rights Committee</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">United Nations</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/nyt_ttl">The Demons of Eden (Book)</category>
     </item>
     <item>
@@ -224,18 +230,17 @@
       <pubDate>Fri, 18 Dec 2026 18:51:46 +0000</pubDate>
       <category domain="http://www.nytimes.com/namespaces/keywords/des">Politics and Government</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/des">Defense and Military Forces</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Budgets and Budgeting</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/des">International Relations</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Government Contracts and Procurement</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/des">Cyberwarfare and Defense</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Artificial Intelligence</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/des">Drones (Pilotless Planes)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Defense Contracts</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">World War II (1939-45)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Yen (Currency)</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Takaichi, Sanae</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">China</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Japan</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">North Korea</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">China</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Taiwan</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Russia</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">North Korea</category>
       <media:content height="1802" medium="image" url="https://static01.nyt.com/images/2026/12/18/multimedia/18int-japan-security-zkvq/18int-japan-security-zkvq-mediumSquareAt3X.jpg" width="1800"></media:content>
       <media:credit>Kim Kyung-Hoon/Reuters</media:credit>
       <media:description>Prime Minister Sanae Takaichi of Japan has approved a new national security strategy.</media:description>
@@ -268,7 +273,7 @@
       <atom:link href="https://www.nytimes.com/2026/12/18/world/australia/bondi-beach-shooting-public-inquiry.html" rel="standout"></atom:link>
       <description>The exhaustive final report from a royal commission probe on the worst terrorist attack in Australia detailed the prevalence of antisemitism but said there was no intelligence failure.</description>
       <dc:creator>Victoria Kim</dc:creator>
-      <pubDate>Fri, 18 Dec 2026 06:16:22 +0000</pubDate>
+      <pubDate>Fri, 18 Dec 2026 20:46:49 +0000</pubDate>
       <category domain="http://www.nytimes.com/namespaces/keywords/des">Sydney, Australia, Hanukkah Attack (Dec 14, 2025)</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/des">Anti-Semitism</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/des">Jews and Judaism</category>
@@ -335,13 +340,33 @@
       <media:description>Prime Minister Andy Burnham in London on Thursday. He said that the House of Commons would remain the primary legislative body in Britain after the proposed change.</media:description>
     </item>
     <item>
+      <title>3 Are Injured on a Ride at Irn-Bru Carnival in Scotland</title>
+      <link>https://www.nytimes.com/2026/12/18/world/europe/irn-bru-carnival-glasgow-ride-injuries.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/12/18/world/europe/irn-bru-carnival-glasgow-ride-injuries.html</guid>
+      <atom:link href="https://www.nytimes.com/2026/12/18/world/europe/irn-bru-carnival-glasgow-ride-injuries.html" rel="standout"></atom:link>
+      <description>A woman sustained critical injuries at the long-running Irn-Bru Carnival in Glasgow, the police said. Two other people were hurt, including a 9-year-old girl.</description>
+      <dc:creator>Francesca Regalado</dc:creator>
+      <pubDate>Fri, 18 Dec 2026 22:33:12 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Accidents and Safety</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Shutdowns (Institutional)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Evacuations and Evacuees</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Amusement and Theme Parks</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Conventions, Fairs and Trade Shows</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Glasgow (Scotland)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Scotland</category>
+      <category domain="">Irn-Bru Carnival</category>
+      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/18/multimedia/18xp-glasgow/18xp-glasgow-mediumSquareAt3X.jpg" width="1800"></media:content>
+      <media:credit>Ryan McDougall/Press Association, via Associated Press</media:credit>
+      <media:description>The Irn-Bru Carnival in Glasgow was evacuated on Friday after three people were injured on a ride, the authorities said. </media:description>
+    </item>
+    <item>
       <title>2026 in Pictures</title>
       <link>https://www.nytimes.com/video/world/100000011318446/2026-in-pictures.html</link>
       <guid isPermaLink="true">https://www.nytimes.com/video/world/100000011318446/2026-in-pictures.html</guid>
       <atom:link href="https://www.nytimes.com/video/world/100000011318446/2026-in-pictures.html" rel="standout"></atom:link>
       <description>New York Times photographers showcase some of their most powerful images of 2026.</description>
       <dc:creator>David Seekamp, Coleman Lowndes, Aaron Byrd, Laura Bult, Karen Hanley and Jordan Winters</dc:creator>
-      <pubDate>Fri, 18 Dec 2026 17:11:59 +0000</pubDate>
+      <pubDate>Fri, 18 Dec 2026 22:04:04 +0000</pubDate>
       <category domain="http://www.nytimes.com/namespaces/keywords/des">Photography</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/des">Two Thousand Twenty Six</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">New York Times</category>
@@ -401,7 +426,7 @@
       <atom:link href="https://www.nytimes.com/2026/12/18/climate/colossal-biosciences-deextinction-dire-wolf.html" rel="standout"></atom:link>
       <description>Colossal Biosciences, a $10 billion start-up, says it can solve the planet’s extinction crisis. But the animals it engineered as proof weren’t what the company claimed.</description>
       <dc:creator>Claire Brown, Catrin Einhorn and Carl Zimmer</dc:creator>
-      <pubDate>Fri, 18 Dec 2026 15:35:20 +0000</pubDate>
+      <pubDate>Fri, 18 Dec 2026 22:19:43 +0000</pubDate>
       <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Colossal Biosciences Inc</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/des">Endangered and Extinct Species</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/des">Biotechnology and Bioengineering</category>
@@ -1262,26 +1287,6 @@
       <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/16/multimedia/16int-cuba-depend-clwb/16int-cuba-depend-clwb-mediumSquareAt3X.jpg" width="1800"></media:content>
       <media:credit>Lisette Poole González for The New York Times</media:credit>
       <media:description>An apartment building in Havana that rarely has electricity amid the pressure campaign by the Trump administration to starve Cuba of fuel.</media:description>
-    </item>
-    <item>
-      <title>One Couple’s Fight for Same-Sex Marriage Recognition in Japan</title>
-      <link>https://www.nytimes.com/2026/12/16/world/asia/japan-france-same-sex-marriage.html</link>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/12/16/world/asia/japan-france-same-sex-marriage.html</guid>
-      <atom:link href="https://www.nytimes.com/2026/12/16/world/asia/japan-france-same-sex-marriage.html" rel="standout"></atom:link>
-      <description>A court in Japan, where same-sex marriages are not legal, ordered a city to register one from France. The case is part of a wider debate over marriage equality.</description>
-      <dc:creator>Francesca Regalado and Hisako Ueno</dc:creator>
-      <pubDate>Wed, 16 Dec 2026 23:15:04 +0000</pubDate>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Same-Sex Marriage, Civil Unions and Domestic Partnerships</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Decisions and Verdicts</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Law and Legislation</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Politics and Government</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Japan</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">France</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Takaichi, Sanae</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">internal-eafs</category>
-      <media:content height="1318" medium="image" url="https://static01.nyt.com/images/2026/12/11/multimedia/11xp-japan-marriage/11xp-japan-marriage-mediumSquareAt3X-v2.jpg" width="1319"></media:content>
-      <media:credit>Rei Watanabe Prosper</media:credit>
-      <media:description>Coralie and Rei Watanabe Prosper signing their marriage certificate in Provence, France, in 2018.</media:description>
     </item>
   </channel>
 </rss>
