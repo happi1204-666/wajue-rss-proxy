@@ -7,8 +7,8 @@
     <description></description>
     <language>en-us</language>
     <copyright>Copyright 2026 The New York Times Company</copyright>
-    <lastBuildDate>Thu, 17 Dec 2026 22:39:34 +0000</lastBuildDate>
-    <pubDate>Thu, 17 Dec 2026 22:05:02 +0000</pubDate>
+    <lastBuildDate>Fri, 18 Dec 2026 01:53:29 +0000</lastBuildDate>
+    <pubDate>Fri, 18 Dec 2026 01:52:36 +0000</pubDate>
     <image>
       <title>NYT &gt; World News</title>
       <url>https://static01.nyt.com/images/misc/NYT_logo_rss_250x40.png</url>
@@ -21,7 +21,7 @@
       <atom:link href="https://www.nytimes.com/2026/12/17/world/europe/burnham-uk-abolish-house-of-lords.html" rel="standout"></atom:link>
       <description>Prime Minister Andy Burnham unveiled a proposal to abolish the centuries-old unelected chamber as part of a 10-year plan for the country.</description>
       <dc:creator>Michael D. Shear and Stephen Castle</dc:creator>
-      <pubDate>Thu, 17 Dec 2026 17:53:11 +0000</pubDate>
+      <pubDate>Thu, 17 Dec 2026 22:44:53 +0000</pubDate>
       <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Great Britain</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/des">Politics and Government</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Burnham, Andrew M (1970- )</category>
@@ -262,7 +262,7 @@
       <atom:link href="https://www.nytimes.com/2026/12/17/world/asia/philippines-sara-duterte-vice-president-impeachment-vote.html" rel="standout"></atom:link>
       <description>Ms. Duterte, a scion of a powerful political family, was removed from office after Philippine senators convicted her of amassing unexplained wealth.</description>
       <dc:creator>Verena Hölzl and Jason Gutierrez</dc:creator>
-      <pubDate>Thu, 17 Dec 2026 13:18:10 +0000</pubDate>
+      <pubDate>Fri, 18 Dec 2026 01:52:36 +0000</pubDate>
       <category domain="http://www.nytimes.com/namespaces/keywords/des">Vice Presidents and Vice Presidency (US)</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/des">Impeachment</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/des">Politics and Government</category>
@@ -317,6 +317,24 @@
       <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/17/multimedia/17pakistan-hockey-kjzf/17pakistan-hockey-kjzf-mediumSquareAt3X.jpg" width="1800"></media:content>
       <media:credit>Asif Hassan/Agence France-Presse — Getty Images</media:credit>
       <media:description>The U.S. Consulate in Karachi, Pakistan. Questions about field hockey from a visa official there led to arrests in what the police called an immigration scheme.</media:description>
+    </item>
+    <item>
+      <title>Nigeria Faces Second Widespread Blackout in 24 Hours</title>
+      <link>https://www.nytimes.com/2026/12/17/world/africa/nigeria-energy-blackouts.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/12/17/world/africa/nigeria-energy-blackouts.html</guid>
+      <atom:link href="https://www.nytimes.com/2026/12/17/world/africa/nigeria-energy-blackouts.html" rel="standout"></atom:link>
+      <description>Aging infrastructure and low electricity output have hit lower-income areas the hardest, but outages are a daily reality for many in the country.</description>
+      <dc:creator>Zane Irwin and Jewel Bright</dc:creator>
+      <pubDate>Fri, 18 Dec 2026 01:38:31 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Power Failures and Blackouts</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Infrastructure (Public Works)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Electric Light and Power</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Energy and Power</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Politics and Government</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Nigeria</category>
+      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/17/multimedia/17int-nigeria-blackouts-fzqk/17int-nigeria-blackouts-fzqk-mediumSquareAt3X.jpg" width="1800"></media:content>
+      <media:credit>Sunday Alamba/Associated Press</media:credit>
+      <media:description>A man sells tomatoes and peppers by lamplight in Lagos, Nigeria.</media:description>
     </item>
     <item>
       <title>Half a Century of Punk</title>
@@ -1228,41 +1246,6 @@
       <category domain="http://www.nytimes.com/namespaces/keywords/des">Reservations (Airlines, Hotels, Etc.)</category>
       <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/15/multimedia/15trav-ai-booking-mgvj/15trav-ai-booking-mgvj-mediumSquareAt3X-v2.jpg" width="1800"></media:content>
       <media:credit>Ryley Ober/The New York Times</media:credit>
-    </item>
-    <item>
-      <title>Hunger (and Opportunity) in Cuba as U.S. Squeezes Economy</title>
-      <link>https://www.nytimes.com/video/world/americas/100000011294935/cuba-food-trump-oil-blockade.html</link>
-      <guid isPermaLink="true">https://www.nytimes.com/video/world/americas/100000011294935/cuba-food-trump-oil-blockade.html</guid>
-      <atom:link href="https://www.nytimes.com/video/world/americas/100000011294935/cuba-food-trump-oil-blockade.html" rel="standout"></atom:link>
-      <description>Hunger is rising across Cuba as Washington’s nearly year-long fuel blockade makes it harder to find and afford food. As Cuba opens its private sector and imports more food from the U.S., a divide is emerging between ordinary Cubans and a new class of wealthy entrepreneurs.</description>
-      <dc:creator>Jack Nicas, Alex Pena, Ben Laffin, Ed Augustin, Diana Karla Hernández and Dariel Pradas</dc:creator>
-      <pubDate>Tue, 15 Dec 2026 16:29:05 +0000</pubDate>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Embargoes and Sanctions</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Food</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Cuba</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">United States</category>
-      <category domain="">vis-vid</category>
-      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/15/multimedia/15vid-cuba-food-fbwq/15vid-cuba-food-fbwq-mediumSquareAt3X.jpg" width="1800"></media:content>
-      <media:credit>Tomas Munita for The New York Times</media:credit>
-    </item>
-    <item>
-      <title>South Korea’s Plan to Keep Up in the A.I. Race: Free Access for Everyone</title>
-      <link>https://www.nytimes.com/2026/12/15/world/asia/south-korea-ai-service.html</link>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/12/15/world/asia/south-korea-ai-service.html</guid>
-      <atom:link href="https://www.nytimes.com/2026/12/15/world/asia/south-korea-ai-service.html" rel="standout"></atom:link>
-      <description>Locally developed A.I. agents are the latest in South Korea’s yearslong push to compete with industry leaders like the United States and China.</description>
-      <dc:creator>Jin Yu Young</dc:creator>
-      <pubDate>Tue, 15 Dec 2026 21:01:20 +0000</pubDate>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Artificial Intelligence</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">South Korea</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">ChatGPT</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Innovation</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Google Inc</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Lee Jae-myung</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">internal-eafs</category>
-      <media:content height="1801" medium="image" url="https://static01.nyt.com/images/2026/12/15/multimedia/15xp-skorea-ai-kwzp/15xp-skorea-ai-kwzp-mediumSquareAt3X.jpg" width="1800"></media:content>
-      <media:credit>Kim Hong-Ji/Reuters</media:credit>
-      <media:description>Seoul residents using their phones during a launch event for South Korea’s free, countrywide A.I. services.</media:description>
     </item>
   </channel>
 </rss>
