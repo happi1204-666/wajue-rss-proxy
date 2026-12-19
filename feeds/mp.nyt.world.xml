@@ -7,8 +7,8 @@
     <description></description>
     <language>en-us</language>
     <copyright>Copyright 2026 The New York Times Company</copyright>
-    <lastBuildDate>Fri, 18 Dec 2026 22:56:31 +0000</lastBuildDate>
-    <pubDate>Fri, 18 Dec 2026 22:33:12 +0000</pubDate>
+    <lastBuildDate>Sat, 19 Dec 2026 01:58:15 +0000</lastBuildDate>
+    <pubDate>Sat, 19 Dec 2026 01:51:33 +0000</pubDate>
     <image>
       <title>NYT &gt; World News</title>
       <url>https://static01.nyt.com/images/misc/NYT_logo_rss_250x40.png</url>
@@ -158,6 +158,9 @@
       <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">United Nations Human Rights Committee</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">United Nations</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/nyt_ttl">The Demons of Eden (Book)</category>
+      <media:content height="1798" medium="image" url="https://static01.nyt.com/images/2026/12/18/world/18int-mexico-verdict-04/18int-mexico-verdict-04-mediumSquareAt3X-v2.jpg" width="1800"></media:content>
+      <media:credit>Berenice Bautista/Associated Press</media:credit>
+      <media:description>The journalist Lydia Cacho in Mexico City this year. “My fight continues,” she said in an interview on Thursday.</media:description>
     </item>
     <item>
       <title>German States Vote to Explore a Ban on the Far-Right AfD Party</title>
@@ -340,6 +343,26 @@
       <media:description>Prime Minister Andy Burnham in London on Thursday. He said that the House of Commons would remain the primary legislative body in Britain after the proposed change.</media:description>
     </item>
     <item>
+      <title>U.K. Court Suspends Wife’s Power of Attorney Over British Explorer Ranulph Fiennes</title>
+      <link>https://www.nytimes.com/2026/12/18/world/europe/ranulph-fiennes-uk.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/12/18/world/europe/ranulph-fiennes-uk.html</guid>
+      <atom:link href="https://www.nytimes.com/2026/12/18/world/europe/ranulph-fiennes-uk.html" rel="standout"></atom:link>
+      <description>Friends and relatives of Sir Ranulph Fiennes, 82, a national figure diagnosed with Parkinson’s, had accused his wife of concealing his whereabouts.</description>
+      <dc:creator>Zane Irwin and Sarah Lyall</dc:creator>
+      <pubDate>Fri, 18 Dec 2026 23:02:44 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Fiennes, Ranulph</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Great Britain</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Adult Guardianships and Conservatorships</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Decisions and Verdicts</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Millington-Cotes, Louise</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Exploration and Explorers</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Parkinson&#39;s Disease</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Dementia</category>
+      <media:content height="1516" medium="image" url="https://static01.nyt.com/images/2026/12/18/multimedia/18int-uk-ranulph-fiennes-court-1-wmqf/18int-uk-ranulph-fiennes-court-1-wmqf-mediumSquareAt3X.jpg" width="1516"></media:content>
+      <media:credit>Jon Furniss/WireImage, via Getty Images</media:credit>
+      <media:description>The British explorer Sir Ranulph Fiennes and Louise Millington-Cotes in 2012.</media:description>
+    </item>
+    <item>
       <title>3 Are Injured on a Ride at Irn-Bru Carnival in Scotland</title>
       <link>https://www.nytimes.com/2026/12/18/world/europe/irn-bru-carnival-glasgow-ride-injuries.html</link>
       <guid isPermaLink="true">https://www.nytimes.com/2026/12/18/world/europe/irn-bru-carnival-glasgow-ride-injuries.html</guid>
@@ -366,7 +389,7 @@
       <atom:link href="https://www.nytimes.com/video/world/100000011318446/2026-in-pictures.html" rel="standout"></atom:link>
       <description>New York Times photographers showcase some of their most powerful images of 2026.</description>
       <dc:creator>David Seekamp, Coleman Lowndes, Aaron Byrd, Laura Bult, Karen Hanley and Jordan Winters</dc:creator>
-      <pubDate>Fri, 18 Dec 2026 22:04:04 +0000</pubDate>
+      <pubDate>Sat, 19 Dec 2026 01:51:33 +0000</pubDate>
       <category domain="http://www.nytimes.com/namespaces/keywords/des">Photography</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/des">Two Thousand Twenty Six</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">New York Times</category>
@@ -1266,27 +1289,6 @@
       <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/16/multimedia/16int-G20-Europe-01-bwkf/16int-G20-Europe-01-bwkf-mediumSquareAt3X.jpg" width="1800"></media:content>
       <media:credit>Kenny Holston/The New York Times</media:credit>
       <media:description>President Emmanuel Macron of France at the G20 summit. The meeting highlighted Europe’s dwindling influence.</media:description>
-    </item>
-    <item>
-      <title>The U.S. Takeover of Cuba’s Economy Has Already Begun</title>
-      <link>https://www.nytimes.com/2026/12/16/world/americas/cuba-economy-us-takeover.html</link>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/12/16/world/americas/cuba-economy-us-takeover.html</guid>
-      <atom:link href="https://www.nytimes.com/2026/12/16/world/americas/cuba-economy-us-takeover.html" rel="standout"></atom:link>
-      <description>The Trump administration has scared off other countries from trade with Cuba, making the U.S. the island’s main supplier of fuel and food for the first time since the revolution.</description>
-      <dc:creator>Jack Nicas</dc:creator>
-      <pubDate>Wed, 16 Dec 2026 20:51:12 +0000</pubDate>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Cuba</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Embargoes and Sanctions</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Trump, Donald J</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Shortages</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Food</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Electric Light and Power</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Oil (Petroleum) and Gasoline</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">United States International Relations</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Havana (Cuba)</category>
-      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/16/multimedia/16int-cuba-depend-clwb/16int-cuba-depend-clwb-mediumSquareAt3X.jpg" width="1800"></media:content>
-      <media:credit>Lisette Poole González for The New York Times</media:credit>
-      <media:description>An apartment building in Havana that rarely has electricity amid the pressure campaign by the Trump administration to starve Cuba of fuel.</media:description>
     </item>
   </channel>
 </rss>
