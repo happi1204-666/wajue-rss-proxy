@@ -7,8 +7,8 @@
     <description></description>
     <language>en-us</language>
     <copyright>Copyright 2026 The New York Times Company</copyright>
-    <lastBuildDate>Sat, 19 Dec 2026 01:58:15 +0000</lastBuildDate>
-    <pubDate>Sat, 19 Dec 2026 01:51:33 +0000</pubDate>
+    <lastBuildDate>Sat, 19 Dec 2026 07:37:32 +0000</lastBuildDate>
+    <pubDate>Sat, 19 Dec 2026 05:01:13 +0000</pubDate>
     <image>
       <title>NYT &gt; World News</title>
       <url>https://static01.nyt.com/images/misc/NYT_logo_rss_250x40.png</url>
@@ -45,7 +45,7 @@
       <atom:link href="https://www.nytimes.com/2026/12/18/world/americas/chile-wildfire-arson-firefighters.html" rel="standout"></atom:link>
       <description>A wildfire killed 138 people two years ago in Chile. Investigators discovered that those whose job was to fight fires had actually started it.</description>
       <dc:creator>Emma Bubola, Muriel Alarcón and Cristóbal Olivares</dc:creator>
-      <pubDate>Fri, 18 Dec 2026 19:23:25 +0000</pubDate>
+      <pubDate>Sat, 19 Dec 2026 03:25:47 +0000</pubDate>
       <category domain="http://www.nytimes.com/namespaces/keywords/des">Fires and Firefighters</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/des">Wildfires</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/des">Arson</category>
@@ -87,7 +87,7 @@
       <atom:link href="https://www.nytimes.com/2026/12/18/world/europe/uk-house-of-lords-burnham.html" rel="standout"></atom:link>
       <description>The British prime minister’s plan to replace the legislative chamber would put an abrupt end to the lifelong peerages enjoyed by the friends and colleagues of his predecessors.</description>
       <dc:creator>Michael D. Shear</dc:creator>
-      <pubDate>Fri, 18 Dec 2026 16:34:16 +0000</pubDate>
+      <pubDate>Fri, 18 Dec 2026 16:34:17 +0000</pubDate>
       <category domain="http://www.nytimes.com/namespaces/keywords/des">Legislatures and Parliaments</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/des">Royal Families</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/des">Politics and Government</category>
@@ -169,7 +169,7 @@
       <atom:link href="https://www.nytimes.com/2026/12/18/world/europe/germany-afd-far-right.html" rel="standout"></atom:link>
       <description>It was not clear whether the move would lead to a ban against the Alternative for Germany party, which has jolted German politics with its electoral success.</description>
       <dc:creator>Christopher F. Schuetze</dc:creator>
-      <pubDate>Fri, 18 Dec 2026 18:49:14 +0000</pubDate>
+      <pubDate>Fri, 18 Dec 2026 18:49:15 +0000</pubDate>
       <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Germany</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Alternative for Germany</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Siegmund, Ulrich (1990- )</category>
@@ -341,6 +341,48 @@
       <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/17/multimedia/17uk-burnham-vplc/17uk-burnham-vplc-mediumSquareAt3X.jpg" width="1800"></media:content>
       <media:credit>Pool photo by Thomas Krych</media:credit>
       <media:description>Prime Minister Andy Burnham in London on Thursday. He said that the House of Commons would remain the primary legislative body in Britain after the proposed change.</media:description>
+    </item>
+    <item>
+      <title>Indigenous Naga Tribe Repatriates Ancestors’ Remains to India for First Time</title>
+      <link>https://www.nytimes.com/2026/12/19/world/asia/india-naga-tribe-remains-repatriation-oxford.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/12/19/world/asia/india-naga-tribe-remains-repatriation-oxford.html</guid>
+      <atom:link href="https://www.nytimes.com/2026/12/19/world/asia/india-naga-tribe-remains-repatriation-oxford.html" rel="standout"></atom:link>
+      <description>India’s long-divided Naga people spent years trying to get the skeletal remains of ancestors repatriated from Britain. Their burial was a bright display of unity.</description>
+      <dc:creator>Pragati K.B. and Anindito Mukherjee</dc:creator>
+      <pubDate>Sat, 19 Dec 2026 05:01:13 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Museums</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Funerals and Memorials</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Archaeology and Anthropology</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Skull (Body Part)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Race and Ethnicity</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Kohima (India)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Nagaland (India)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">England</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Oxford University</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Pitt Rivers Museum</category>
+      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/17/multimedia/17int-india-remains-01-btfj/17int-india-remains-01-btfj-mediumSquareAt3X.jpg" width="1800"></media:content>
+      <media:credit>Anindito Mukherjee for The New York Times</media:credit>
+    </item>
+    <item>
+      <title>France, Besieged by Protests and Fiscal Crisis, Gets an Election-Year Budget</title>
+      <link>https://www.nytimes.com/2026/12/19/world/europe/france-budget-protests-crisis.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/12/19/world/europe/france-budget-protests-crisis.html</guid>
+      <atom:link href="https://www.nytimes.com/2026/12/19/world/europe/france-budget-protests-crisis.html" rel="standout"></atom:link>
+      <description>Prime Minister Sébastien Lecornu survived several no-confidence votes on Friday to ensure the budget’s passage. The next test is on Saturday, with more protests planned.</description>
+      <dc:creator>Mark Landler</dc:creator>
+      <pubDate>Sat, 19 Dec 2026 05:01:06 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">France</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Le Pen, Marine</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Lecornu, Sebastien</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">National Rally (France)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Macron, Emmanuel (1977- )</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Politics and Government</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Budgets and Budgeting</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Legislatures and Parliaments</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Demonstrations, Protests and Riots</category>
+      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/19/multimedia/19int-france-budget-01-vlbz/19int-france-budget-01-vlbz-mediumSquareAt3X.jpg" width="1800"></media:content>
+      <media:credit>Lou Benoist/Agence France-Presse — Getty Images</media:credit>
+      <media:description>Prime Minister Sebastien Lecornu answered questions in France’s Senate after right-wing lawmakers left the room to protest the government’s proposed budget, in Paris on Wednesday.</media:description>
     </item>
     <item>
       <title>U.K. Court Suspends Wife’s Power of Attorney Over British Explorer Ranulph Fiennes</title>
@@ -871,6 +913,26 @@
       <media:description>A coal storage yard at a thermal power station in Hekinan, Japan, in 2023. Japan and other countries have bought and burned more coal this year,</media:description>
     </item>
     <item>
+      <title>Fake Field Hockey Players Had One Goal: Getting to Arizona</title>
+      <link>https://www.nytimes.com/2026/12/17/world/asia/pakistan-fake-field-hockey-visas.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/12/17/world/asia/pakistan-fake-field-hockey-visas.html</guid>
+      <atom:link href="https://www.nytimes.com/2026/12/17/world/asia/pakistan-fake-field-hockey-visas.html" rel="standout"></atom:link>
+      <description>After men posing as a coach, umpire, trainer and player failed to answer a U.S. official’s questions about the rules of the game, the Pakistani authorities arrested six in a visa fraud scheme.</description>
+      <dc:creator>Zia ur-Rehman</dc:creator>
+      <pubDate>Thu, 17 Dec 2026 05:01:05 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Pakistan</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Immigration and Emigration</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Frauds and Swindling</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Visas</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Diplomatic Service, Embassies and Consulates</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Hockey, Field</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Arizona</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Punjab (India)</category>
+      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/17/multimedia/17pakistan-hockey-kjzf/17pakistan-hockey-kjzf-mediumSquareAt3X.jpg" width="1800"></media:content>
+      <media:credit>Asif Hassan/Agence France-Presse — Getty Images</media:credit>
+      <media:description>The U.S. Consulate in Karachi, Pakistan. Questions about field hockey from a visa official there led to arrests in what the police called an immigration scheme.</media:description>
+    </item>
+    <item>
       <title>Troy Hunt, Creator of ‘Have I Been Pwned,’ Has Been Pwned 35 Times</title>
       <link>https://www.nytimes.com/2026/12/17/world/australia/ai-troy-hunt-cyberattack-pwned.html</link>
       <guid isPermaLink="true">https://www.nytimes.com/2026/12/17/world/australia/ai-troy-hunt-cyberattack-pwned.html</guid>
@@ -891,26 +953,6 @@
       <media:content height="1799" medium="image" url="https://static01.nyt.com/images/2026/12/17/world/17int-oz-hack-awer/17int-oz-hack-awer-mediumSquareAt3X.jpg" width="1800"></media:content>
       <media:credit>Carolyn Kaster/Associated Press</media:credit>
       <media:description>Troy Hunt started the website Have I Been Pwned in 2013.</media:description>
-    </item>
-    <item>
-      <title>Fake Field Hockey Players Had One Goal: Getting to Arizona</title>
-      <link>https://www.nytimes.com/2026/12/17/world/asia/pakistan-fake-field-hockey-visas.html</link>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/12/17/world/asia/pakistan-fake-field-hockey-visas.html</guid>
-      <atom:link href="https://www.nytimes.com/2026/12/17/world/asia/pakistan-fake-field-hockey-visas.html" rel="standout"></atom:link>
-      <description>After men posing as a coach, umpire, trainer and player failed to answer a U.S. official’s questions about the rules of the game, the Pakistani authorities arrested six in a visa fraud scheme.</description>
-      <dc:creator>Zia ur-Rehman</dc:creator>
-      <pubDate>Thu, 17 Dec 2026 05:01:05 +0000</pubDate>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Pakistan</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Immigration and Emigration</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Frauds and Swindling</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Visas</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Diplomatic Service, Embassies and Consulates</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Hockey, Field</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Arizona</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Punjab (India)</category>
-      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/17/multimedia/17pakistan-hockey-kjzf/17pakistan-hockey-kjzf-mediumSquareAt3X.jpg" width="1800"></media:content>
-      <media:credit>Asif Hassan/Agence France-Presse — Getty Images</media:credit>
-      <media:description>The U.S. Consulate in Karachi, Pakistan. Questions about field hockey from a visa official there led to arrests in what the police called an immigration scheme.</media:description>
     </item>
     <item>
       <title>Carney, Back From G20 Summit, Says ‘No One Can Tell Us What to Do’</title>
@@ -1236,59 +1278,6 @@
       <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/16/multimedia/16israel-violence-kpjc/16israel-violence-kpjc-mediumSquareAt3X.jpg" width="1800"></media:content>
       <media:credit>Ohad Zwigenberg/Associated Press</media:credit>
       <media:description>Prime Minister Gadi Eisenkot said the violence on Tuesday was the result of “deep polarization” in Israel.</media:description>
-    </item>
-    <item>
-      <title>Italy Joins the List of Countries Trying to Keep Children Off Social Media</title>
-      <link>https://www.nytimes.com/2026/12/16/world/europe/social-media-bans-italy.html</link>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/12/16/world/europe/social-media-bans-italy.html</guid>
-      <atom:link href="https://www.nytimes.com/2026/12/16/world/europe/social-media-bans-italy.html" rel="standout"></atom:link>
-      <description>Italy has barred anyone under 13 from using social media as other nations make similar efforts. Whether the bans will work is not yet clear.</description>
-      <dc:creator>Elisabetta Povoledo and Amelia Nierenberg</dc:creator>
-      <pubDate>Wed, 16 Dec 2026 11:21:08 +0000</pubDate>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Italy</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Australia</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">France</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Denmark</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Indonesia</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Malaysia</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">European Union</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Children and Childhood</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Social Media</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Regulation and Deregulation of Industry</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Freedom of Speech and Expression</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Privacy</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Censorship</category>
-      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/06/15/multimedia/15int-social-media-bans-wtk-HFO-top-qzwg/15int-social-media-bans-wtk-HFO-top-qzwg-mediumSquareAt3X.jpg" width="1800"></media:content>
-      <media:credit>Katie Collins/Reuters</media:credit>
-      <media:description>Students in Wimbledon, London, during an interview this year about social media. Public opinion in many countries has coalesced around the idea that more must be done to protect children online.</media:description>
-    </item>
-    <item>
-      <title>On Trump’s G20 Stage, Europe Remained in the Wings</title>
-      <link>https://www.nytimes.com/2026/12/16/world/europe/europe-g20-sidelines-trump.html</link>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/12/16/world/europe/europe-g20-sidelines-trump.html</guid>
-      <atom:link href="https://www.nytimes.com/2026/12/16/world/europe/europe-g20-sidelines-trump.html" rel="standout"></atom:link>
-      <description>The summit in Florida showcased President Trump’s ties with strongmen and the fading role of multilateralism.</description>
-      <dc:creator>Mark Landler</dc:creator>
-      <pubDate>Wed, 16 Dec 2026 10:11:10 +0000</pubDate>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Europe</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Burnham, Andrew M (1970- )</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Bush, George W</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Johnson, Simon H</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Sarkozy, Nicolas</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Trump, Donald J</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Xi Jinping</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Group of Twenty</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">International Monetary Fund</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Mar-a-Lago (Palm Beach, Fla)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Trump National Doral Miami (Doral, Fla)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">European Union</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">International Relations</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">United States International Relations</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Russian Invasion of Ukraine (2022)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Regulation and Deregulation of Industry</category>
-      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/16/multimedia/16int-G20-Europe-01-bwkf/16int-G20-Europe-01-bwkf-mediumSquareAt3X.jpg" width="1800"></media:content>
-      <media:credit>Kenny Holston/The New York Times</media:credit>
-      <media:description>President Emmanuel Macron of France at the G20 summit. The meeting highlighted Europe’s dwindling influence.</media:description>
     </item>
   </channel>
 </rss>
