@@ -6,8 +6,8 @@
   <language>en</language>
   <description>Latest news from Euronews</description>
   <copyright>Euronews 2026</copyright>
-  <lastBuildDate>Sat, 19 Dec 2026 21:53:44 +0100</lastBuildDate>
-  <pubDate>Sat, 19 Dec 2026 21:53:44 +0100</pubDate>
+  <lastBuildDate>Sun, 20 Dec 2026 06:00:02 +0100</lastBuildDate>
+  <pubDate>Sun, 20 Dec 2026 06:00:02 +0100</pubDate>
   <ttl>30</ttl>
   <atom:link href="https://www.euronews.com/rss" rel="self" type="application/rss+xml"/>
   <image>
@@ -15,6 +15,13 @@
    <title>Latest News From Euronews | Euronews RSS</title>
    <link>https://www.euronews.com</link>
   </image>
+  <item>
+   <title>Navarre startup designs 3D organ replicas so surgeons can practise operations</title>
+   <link>https://www.euronews.com/2026/12/20/navarre-startup-designs-3d-organ-replicas-so-surgeons-can-practise-operations</link>
+   <guid>https://www.euronews.com/2026/12/20/navarre-startup-designs-3d-organ-replicas-so-surgeons-can-practise-operations</guid>
+   <pubDate>Sun, 20 Dec 2026 06:00:02 +0100</pubDate>
+   <description>In an interview with 'Euronews', Pablo Larumbe and Álvaro Santamaría explain how they use an AI system analysing real medical images to replicate human organs with polymers, silicone, hydrogel and a 3D printer, for training and medical trials.</description>
+  </item>
   <item>
    <title>Violence erupts in Tirana as anti-government protesters target ruling party headquarters</title>
    <link>https://www.euronews.com/2026/12/19/violence-erupts-in-tirana-as-anti-government-protesters-target-ruling-party-headquarters</link>
@@ -357,13 +364,6 @@
    <guid>https://www.euronews.com/2026/12/18/deathclean-inside-the-company-that-cleans-up-after-death</guid>
    <pubDate>Fri, 18 Dec 2026 13:09:10 +0100</pubDate>
    <description>Pedro Badoni founded Deathclean 18 years ago. The idea came to him after watching the film &quot;Cleaner,&quot; starring Samuel L. Jackson.</description>
-  </item>
-  <item>
-   <title>Hacks in 'days instead of months': Cybersecurity researcher gives insight to his celebrity passports hack</title>
-   <link>https://www.euronews.com/video/2026/12/18/hacks-in-days-instead-of-months-cybersecurity-researcher-gives-insight-to-his-celebrity-pa</link>
-   <guid>https://www.euronews.com/video/2026/12/18/hacks-in-days-instead-of-months-cybersecurity-researcher-gives-insight-to-his-celebrity-pa</guid>
-   <pubDate>Fri, 18 Dec 2026 12:57:37 +0100</pubDate>
-   <description>Eaton Zveare reveals some of the details behind his hack, presented at a cybersecurity conference in London several days ago. He warns over the potential effect of AI on the future of hacking.</description>
   </item>
  </channel>
 </rss>

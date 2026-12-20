@@ -7,8 +7,8 @@
     <description></description>
     <language>en-us</language>
     <copyright>Copyright 2026 The New York Times Company</copyright>
-    <lastBuildDate>Sun, 20 Dec 2026 00:24:26 +0000</lastBuildDate>
-    <pubDate>Sat, 19 Dec 2026 23:59:51 +0000</pubDate>
+    <lastBuildDate>Sun, 20 Dec 2026 05:29:50 +0000</lastBuildDate>
+    <pubDate>Sun, 20 Dec 2026 05:01:06 +0000</pubDate>
     <image>
       <title>NYT &gt; World News</title>
       <url>https://static01.nyt.com/images/misc/NYT_logo_rss_250x40.png</url>
@@ -88,7 +88,7 @@
       <atom:link href="https://www.nytimes.com/2026/12/19/world/europe/france-budget-protests-crisis.html" rel="standout"></atom:link>
       <description>Prime Minister Sébastien Lecornu survived several no-confidence votes on Friday to ensure the budget’s passage. On Saturday, thousands turned out to protest, amid a heavy police presence.</description>
       <dc:creator>Mark Landler</dc:creator>
-      <pubDate>Sat, 19 Dec 2026 19:21:33 +0000</pubDate>
+      <pubDate>Sat, 19 Dec 2026 19:21:34 +0000</pubDate>
       <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">France</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Le Pen, Marine</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Lecornu, Sebastien</category>
@@ -308,6 +308,51 @@
       <media:description>Prime Minister Sanae Takaichi of Japan has approved a new national security strategy.</media:description>
     </item>
     <item>
+      <title>A Model Immigrant in South Africa or Evidence of Fraud in a Broken System?</title>
+      <link>https://www.nytimes.com/2026/12/20/world/africa/south-africa-immigration-fraud.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/12/20/world/africa/south-africa-immigration-fraud.html</guid>
+      <atom:link href="https://www.nytimes.com/2026/12/20/world/africa/south-africa-immigration-fraud.html" rel="standout"></atom:link>
+      <description>A Nigerian-born man’s struggle to stay in South Africa casts light on what some call an arcane, inefficient system that is fueling a backlash against immigration.</description>
+      <dc:creator>John Eligon</dc:creator>
+      <pubDate>Sun, 20 Dec 2026 05:01:06 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">South Africa</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Johannesburg (South Africa)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Nigeria</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">University of the Witwatersrand</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Illegal Immigration</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Discrimination</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Refugees and Displaced Persons</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Immigration and Emigration</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Visas</category>
+      <media:content height="1801" medium="image" url="https://static01.nyt.com/images/2026/12/20/multimedia/20int-safrica-immigration-top-photo-qpjl/20int-safrica-immigration-top-photo-qpjl-mediumSquareAt3X.jpg" width="1800"></media:content>
+      <media:credit>Joao Silva/The New York Times</media:credit>
+      <media:description>Oluwafolahanmi Kester-Akinpelumi with his stepmother, Rashida Akinpelumi, outside the Nigerian Embassy in Pretoria, South Africa, as he prepared to leave the country.</media:description>
+    </item>
+    <item>
+      <title>Canadian Supreme Court Says Random Traffic Stops Constitute Racial Discrimination</title>
+      <link>https://www.nytimes.com/2026/12/19/world/canada/canada-supreme-court-traffic-stops-unconstitutional.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/12/19/world/canada/canada-supreme-court-traffic-stops-unconstitutional.html</guid>
+      <atom:link href="https://www.nytimes.com/2026/12/19/world/canada/canada-supreme-court-traffic-stops-unconstitutional.html" rel="standout"></atom:link>
+      <description>The court’s ruling, which overturned a nearly four-decade precedent, could have broad implications across the country.</description>
+      <dc:creator>Mark Colley</dc:creator>
+      <pubDate>Sun, 20 Dec 2026 01:07:41 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Decisions and Verdicts</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Discrimination</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Civil Rights and Liberties</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Race and Ethnicity</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Traffic and Parking Violations</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Black People</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Roads and Traffic</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Police</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Racial Profiling</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Search and Seizure</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Canada</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Quebec Province (Canada)</category>
+      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/19/multimedia/19xp-stops-lkmv/19xp-stops-lkmv-mediumSquareAt3X.jpg" width="1800"></media:content>
+      <media:credit>Chris Helgren/Reuters</media:credit>
+      <media:description>The Supreme Court of Canada in Ottawa ruled on Friday that a highway code that allows the police to stop drivers without grounds or guidance “inevitably allows unconscious racial biases to influence police.”</media:description>
+    </item>
+    <item>
       <title>Geneviève Bujold, Actress of Delicacy and Steel, Dies at 84</title>
       <link>https://www.nytimes.com/2026/12/19/movies/genevieve-bujold-dead.html</link>
       <guid isPermaLink="true">https://www.nytimes.com/2026/12/19/movies/genevieve-bujold-dead.html</guid>
@@ -333,7 +378,7 @@
       <atom:link href="https://www.nytimes.com/2026/12/19/world/middleeast/israel-protest-netanyahu-eisenkot.html" rel="standout"></atom:link>
       <description>At least 20 people were arrested in a melee that included stone throwing and sound grenades, the police said. Benjamin Netanyahu, the former prime minister, had called for the rally.</description>
       <dc:creator>Aaron Boxerman</dc:creator>
-      <pubDate>Sat, 19 Dec 2026 23:53:20 +0000</pubDate>
+      <pubDate>Sun, 20 Dec 2026 00:59:35 +0000</pubDate>
       <category domain="http://www.nytimes.com/namespaces/keywords/des">Demonstrations, Protests and Riots</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/des">Politics and Government</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/des">Legislatures and Parliaments</category>
@@ -1174,53 +1219,6 @@
       <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/17/multimedia/17int-theworld-gaza-hamas-01-jfgv-promo/17int-theworld-gaza-hamas-01-jfgv-promo-mediumSquareAt3X-v3.jpg" width="1800"></media:content>
       <media:credit>Saher Alghorra for The New York Times</media:credit>
       <media:description>In the Abasan area, east of Khan Younis, last year.</media:description>
-    </item>
-    <item>
-      <title>German Far Right, in First Move Since Taking Power, Targets Public TV</title>
-      <link>https://www.nytimes.com/2026/12/16/world/europe/afd-germany-public-broadcaster.html</link>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/12/16/world/europe/afd-germany-public-broadcaster.html</guid>
-      <atom:link href="https://www.nytimes.com/2026/12/16/world/europe/afd-germany-public-broadcaster.html" rel="standout"></atom:link>
-      <description>The far-right AfD party has long accused mainstream media of bias. In its first major move since winning office in a German state, it voted on Wednesday to cancel a contract with public broadcasters.</description>
-      <dc:creator>Christopher F. Schuetze</dc:creator>
-      <pubDate>Wed, 16 Dec 2026 19:45:25 +0000</pubDate>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Saxony-Anhalt (Germany)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Siegmund, Ulrich (1990- )</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Alternative for Germany</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Sahra Wagenknecht Alliance (BSW)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Nationalism (Theory and Philosophy)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Elections, State Legislature</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">State Legislatures</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Public Broadcasting</category>
-      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/16/multimedia/16int-Germany-AfD-kbmc/16int-Germany-AfD-kbmc-mediumSquareAt3X.jpg" width="1800"></media:content>
-      <media:credit>Markus Schreiber/Associated Press</media:credit>
-      <media:description>Ulrich Siegmund, the AfD’s state premier in Saxony-Anhalt, speaking to journalists in Berlin last week.</media:description>
-    </item>
-    <item>
-      <title>Thousands Flee by Sea as Haiti Gang Raid Unravels</title>
-      <link>https://www.nytimes.com/2026/12/16/world/americas/haiti-gang-raid-carrefour-evacuations.html</link>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/12/16/world/americas/haiti-gang-raid-carrefour-evacuations.html</guid>
-      <atom:link href="https://www.nytimes.com/2026/12/16/world/americas/haiti-gang-raid-carrefour-evacuations.html" rel="standout"></atom:link>
-      <description>A massive anti-gang offensive in Carrefour failed to protect its half million civilians, many of whom are risking their lives in an attempt to escape.</description>
-      <dc:creator>André Paultre, David C. Adams and Frances Robles</dc:creator>
-      <pubDate>Wed, 16 Dec 2026 20:51:08 +0000</pubDate>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Gangs</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Refugees and Displaced Persons</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Civilian Casualties</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Politics and Government</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Police</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Defense and Military Forces</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">International Relations</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Carrefour (Haiti)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Haiti</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">El Salvador</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Ti Bwa (Gang)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Chery, Christ-Roi</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Vectus Global</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Bukele, Nayib</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Evacuations and Evacuees</category>
-      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/16/multimedia/16int-haiti-flee-kfgp/16int-haiti-flee-kfgp-mediumSquareAt3X.jpg" width="1800"></media:content>
-      <media:credit>Patrice Noel/Associated Press</media:credit>
-      <media:description>Residents boarding a boat to leave the Haitian city of Carrefour this month, where security forces are battling armed gangs.</media:description>
     </item>
   </channel>
 </rss>
