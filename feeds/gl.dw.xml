@@ -7,10 +7,12 @@
   <sy:updatePeriod>hourly</sy:updatePeriod>
   <sy:updateFequency>4</sy:updateFequency>
   <sy:updateBase>2002-05-01T00:00:00Z</sy:updateBase>
-  <dc:date>2026-12-20T16:47:36Z</dc:date>
+  <dc:date>2026-12-20T20:25:22Z</dc:date>
   <image rdf:resource="https://rss.dw.com/images/DW-L-RGB_whitebg.png"/>
   <items>
    <rdf:Seq>
+    <rdf:li rdf:resource="https://www.dw.com/en/ukrainian-holodomor-survivor-102-remembers-losing-family-to-famine/a-80266975?maca=en-rss-en-all-1573-rdf"/>
+    <rdf:li rdf:resource="https://www.dw.com/en/ukraine-says-fresh-strikes-on-crimean-bridge-have-fully-cut-transport/a-80268329?maca=en-rss-en-all-1573-rdf"/>
     <rdf:li rdf:resource="https://www.dw.com/en/lebanon-hezbollah-stages-large-anti-government-protest-in-beirut/a-80268112?maca=en-rss-en-all-1573-rdf"/>
     <rdf:li rdf:resource="https://www.dw.com/en/israel-eisenkot-won-t-surrender-after-violent-far-right-protests/a-80267265?maca=en-rss-en-all-1573-rdf"/>
     <rdf:li rdf:resource="https://www.dw.com/en/companies-exploit-lack-of-labor-rights-for-remote-workers-in-pakistan/a-80253549?maca=en-rss-en-all-1573-rdf"/>
@@ -29,8 +31,6 @@
     <rdf:li rdf:resource="https://www.dw.com/en/romania-says-russia-is-targeting-ships-in-black-sea-drone-attacks/a-80266664?maca=en-rss-en-all-1573-rdf"/>
     <rdf:li rdf:resource="https://www.dw.com/en/us-retailers-pull-sex-talking-ai-toys-before-christmas/a-80266736?maca=en-rss-en-all-1573-rdf"/>
     <rdf:li rdf:resource="https://www.dw.com/en/lithuania-parked-ryanair-jet-hit-by-cigarette-smuggling-balloon/a-80266622?maca=en-rss-en-all-1573-rdf"/>
-    <rdf:li rdf:resource="https://www.dw.com/en/fda-clears-cancer-blood-test-but-does-it-save-lives/a-80255380?maca=en-rss-en-all-1573-rdf"/>
-    <rdf:li rdf:resource="https://www.dw.com/en/thomas-müller-wins-36th-career-trophy-with-mls-cup-victory/a-80266482?maca=en-rss-en-all-1573-rdf"/>
     <rdf:li rdf:resource="https://www.dw.com/en/viktor-orban-weaved-a-repressive-web-of-state-surveillance-in-hungary/a-80234390?maca=en-rss-en-all-1573-rdf"/>
     <rdf:li rdf:resource="https://www.dw.com/en/germany-calls-for-safe-sea-routes-amid-ukraine-iran-wars/a-80264783?maca=en-rss-en-all-1573-rdf"/>
     <rdf:li rdf:resource="https://www.dw.com/en/berlin-christmas-market-attack-reshaped-how-germany-confronts-terror/a-80261988?maca=en-rss-en-all-1573-rdf"/>
@@ -155,10 +155,28 @@
   <title>DW</title>
   <description>News, Analysis and Service from Germany and Europe - in 30 Languages</description>
  </image>
+ <item rdf:about="https://www.dw.com/en/ukrainian-holodomor-survivor-102-remembers-losing-family-to-famine/a-80266975?maca=en-rss-en-all-1573-rdf">
+  <title>Ukrainian Holodomor survivor, 102, remembers losing family to famine</title>
+  <link>https://www.dw.com/en/ukrainian-holodomor-survivor-102-remembers-losing-family-to-famine/a-80266975?maca=en-rss-en-all-1573-rdf</link>
+  <description>It&apos;s been more than 90 years since the Holodomor in Ukraine, a famine that killed almost 4 million people. Mykhailo Rudenko, 102, can still recall the hunger and death, and how his family only just survived.</description>
+  <dc:date>2026-12-20T19:05:00Z</dc:date>
+  <dc:subject>World</dc:subject>
+  <dc:language>en</dc:language>
+  <dwsyn:contentID>80266975</dwsyn:contentID>
+ </item>
+ <item rdf:about="https://www.dw.com/en/ukraine-says-fresh-strikes-on-crimean-bridge-have-fully-cut-transport/a-80268329?maca=en-rss-en-all-1573-rdf">
+  <title>Ukraine says fresh strikes on Crimean Bridge have fully cut transport</title>
+  <link>https://www.dw.com/en/ukraine-says-fresh-strikes-on-crimean-bridge-have-fully-cut-transport/a-80268329?maca=en-rss-en-all-1573-rdf</link>
+  <description>Ukraine says its latest attacks have helped fully cut transport links between Russia and Russian-occupied Crimea.</description>
+  <dc:date>2026-12-20T19:04:00Z</dc:date>
+  <dc:subject>News</dc:subject>
+  <dc:language>en</dc:language>
+  <dwsyn:contentID>80268329</dwsyn:contentID>
+ </item>
  <item rdf:about="https://www.dw.com/en/lebanon-hezbollah-stages-large-anti-government-protest-in-beirut/a-80268112?maca=en-rss-en-all-1573-rdf">
   <title>Lebanon: Hezbollah stages large anti-government protest in Beirut</title>
   <link>https://www.dw.com/en/lebanon-hezbollah-stages-large-anti-government-protest-in-beirut/a-80268112?maca=en-rss-en-all-1573-rdf</link>
-  <description>The Iran-backed group is resisting government moves to disarm it. Two people were reportedly killed and several were injured after gunfire at the end of the rally.</description>
+  <description>The Iran-backed group is resisting government moves to disarm it. One person was reportedly killed and several were injured after gunfire at the end of the rally.</description>
   <dc:date>2026-12-20T15:40:00Z</dc:date>
   <dc:subject>News</dc:subject>
   <dc:language>en</dc:language>
@@ -316,24 +334,6 @@
   <dc:subject>News</dc:subject>
   <dc:language>en</dc:language>
   <dwsyn:contentID>80266622</dwsyn:contentID>
- </item>
- <item rdf:about="https://www.dw.com/en/fda-clears-cancer-blood-test-but-does-it-save-lives/a-80255380?maca=en-rss-en-all-1573-rdf">
-  <title>FDA clears cancer blood test, but does it save lives?</title>
-  <link>https://www.dw.com/en/fda-clears-cancer-blood-test-but-does-it-save-lives/a-80255380?maca=en-rss-en-all-1573-rdf</link>
-  <description>The US has approved the first blood test that screens for dozens of cancers at once. It can detect some cancers that aren&apos;t routinely screened for, but it misses about two in three. Do experts consider it a breakthrough?</description>
-  <dc:date>2026-12-19T15:36:00Z</dc:date>
-  <dc:subject>Health</dc:subject>
-  <dc:language>en</dc:language>
-  <dwsyn:contentID>80255380</dwsyn:contentID>
- </item>
- <item rdf:about="https://www.dw.com/en/thomas-müller-wins-36th-career-trophy-with-mls-cup-victory/a-80266482?maca=en-rss-en-all-1573-rdf">
-  <title>Thomas Müller wins 36th career trophy with MLS Cup victory</title>
-  <link>https://www.dw.com/en/thomas-müller-wins-36th-career-trophy-with-mls-cup-victory/a-80266482?maca=en-rss-en-all-1573-rdf</link>
-  <description>Germany&apos;s Thomas Müller won the 36th trophy of his career as the Vancouver Whitecaps beat the New England Revolution 1-0 to claim their first MLS Cup. It was also a first for Müller, who lost out last year.</description>
-  <dc:date>2026-12-19T15:14:00Z</dc:date>
-  <dc:subject>News</dc:subject>
-  <dc:language>en</dc:language>
-  <dwsyn:contentID>80266482</dwsyn:contentID>
  </item>
  <item rdf:about="https://www.dw.com/en/viktor-orban-weaved-a-repressive-web-of-state-surveillance-in-hungary/a-80234390?maca=en-rss-en-all-1573-rdf">
   <title>Viktor Orban weaved a repressive web of state surveillance in Hungary</title>
