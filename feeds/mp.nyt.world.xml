@@ -7,8 +7,8 @@
     <description></description>
     <language>en-us</language>
     <copyright>Copyright 2026 The New York Times Company</copyright>
-    <lastBuildDate>Sun, 20 Dec 2026 20:26:38 +0000</lastBuildDate>
-    <pubDate>Sun, 20 Dec 2026 20:22:25 +0000</pubDate>
+    <lastBuildDate>Sun, 20 Dec 2026 23:43:03 +0000</lastBuildDate>
+    <pubDate>Sun, 20 Dec 2026 23:39:24 +0000</pubDate>
     <image>
       <title>NYT &gt; World News</title>
       <url>https://static01.nyt.com/images/misc/NYT_logo_rss_250x40.png</url>
@@ -90,7 +90,7 @@
       <atom:link href="https://www.nytimes.com/2026/12/20/world/middleeast/eisenkot-violent-protests-netanyahu.html" rel="standout"></atom:link>
       <description>Right-wing opponents of Gadi Eisenkot’s government clashed with the police and chanted anti-Arab slogans. Since losing power, Benjamin Netanyahu has urged his supporters onto the streets.</description>
       <dc:creator>Aaron Boxerman and Heedo Abu Laban</dc:creator>
-      <pubDate>Sun, 20 Dec 2026 16:34:34 +0000</pubDate>
+      <pubDate>Sun, 20 Dec 2026 16:34:35 +0000</pubDate>
       <category domain="http://www.nytimes.com/namespaces/keywords/des">Demonstrations, Protests and Riots</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/des">Defense and Military Forces</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/des">Politics and Government</category>
@@ -155,14 +155,13 @@
       <description>At least 45 people were arrested in a melee that included stone throwing and injured dozens of officers, the police said. Benjamin Netanyahu, the former prime minister, had called for the rally.</description>
       <dc:creator>Aaron Boxerman</dc:creator>
       <pubDate>Sun, 20 Dec 2026 08:53:31 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Israel</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Tel Aviv (Israel)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Eisenkot, Gadi</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/des">Demonstrations, Protests and Riots</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/des">Politics and Government</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/des">Legislatures and Parliaments</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Eisenkot, Gadi</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Netanyahu, Benjamin</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Trump, Donald J</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Israel</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Tel Aviv (Israel)</category>
       <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/19/multimedia/19VID-ISRAEL-PROTESTS-COVER-bmjt/19VID-ISRAEL-PROTESTS-COVER-bmjt-mediumSquareAt3X.jpg" width="1800"></media:content>
       <media:credit>Ilia Yefimovich/Agence France-Presse — Getty Images</media:credit>
     </item>
@@ -301,6 +300,18 @@
       <media:description>People posing for a photo by the Houses of Parliament, home to the House of Lords, in London on Thursday.</media:description>
     </item>
     <item>
+      <title>Iran Bans Grand Theft Auto VI, Citing Violence and Criminal Themes</title>
+      <link>https://www.nytimes.com/2026/12/20/world/middleeast/iran-grand-theft-auto-ban.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/12/20/world/middleeast/iran-grand-theft-auto-ban.html</guid>
+      <atom:link href="https://www.nytimes.com/2026/12/20/world/middleeast/iran-grand-theft-auto-ban.html" rel="standout"></atom:link>
+      <description>There are about 30 million video gamers in Iran and prior versions of the top-selling game have been popular with Iranians, despite restrictions.</description>
+      <dc:creator>Ephrat Livni</dc:creator>
+      <pubDate>Sun, 20 Dec 2026 23:39:24 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Iran</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_ttl">Grand Theft Auto VI (Video Game)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Censorship</category>
+    </item>
+    <item>
       <title>A Deadly Virus Nears a Megacity</title>
       <link>https://www.nytimes.com/2026/12/20/world/ebola-congo-kinshasa-hezbollah.html</link>
       <guid isPermaLink="true">https://www.nytimes.com/2026/12/20/world/ebola-congo-kinshasa-hezbollah.html</guid>
@@ -326,16 +337,13 @@
       <atom:link href="https://www.nytimes.com/2026/12/20/us/politics/senate-defense-bill-fisa-iran.html" rel="standout"></atom:link>
       <description>The impasse over the National Defense Authorization Act threatened to end a more than six-decade streak of bipartisan action on the annual legislation in Congress.</description>
       <dc:creator>Robert Jimison and Charlie Savage</dc:creator>
-      <pubDate>Sun, 20 Dec 2026 16:23:06 +0000</pubDate>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">United States Politics and Government</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Law and Legislation</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Surveillance of Citizens by Government</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Politics and Government</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Foreign Intelligence Surveillance Act (FISA)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Lee, Michael S (1971- )</category>
+      <pubDate>Sun, 20 Dec 2026 16:23:07 +0000</pubDate>
       <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Senate</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Budgets and Budgeting</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Federal Budget (US)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">United States Defense and Military Forces</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Foreign Intelligence Surveillance Act (FISA)</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/des">Classified Information and State Secrets</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">United States Politics and Government</category>
       <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/20/multimedia/20dc-cong-surveillance-law-01-lhvm/20dc-cong-surveillance-law-01-lhvm-mediumSquareAt3X.jpg" width="1800"></media:content>
       <media:credit>Kenny Holston/The New York Times</media:credit>
       <media:description>Split outcomes on two national security and defense matters highlighted how Democrats were using their leverage in their final weeks as the minority party in Congress.</media:description>
@@ -347,18 +355,16 @@
       <atom:link href="https://www.nytimes.com/2026/12/19/world/canada/canada-supreme-court-traffic-stops-unconstitutional.html" rel="standout"></atom:link>
       <description>The court’s ruling, which overturned a nearly four-decade precedent, could have broad implications across the country.</description>
       <dc:creator>Mark Colley</dc:creator>
-      <pubDate>Sun, 20 Dec 2026 01:07:41 +0000</pubDate>
+      <pubDate>Sun, 20 Dec 2026 01:07:42 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Canada</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Supreme Court of Canada</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/des">Decisions and Verdicts</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Discrimination</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Civil Rights and Liberties</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Race and Ethnicity</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Racial Profiling</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/des">Traffic and Parking Violations</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/des">Black People</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Roads and Traffic</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Discrimination</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Civil Rights and Liberties</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/des">Police</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Racial Profiling</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Search and Seizure</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Canada</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Quebec Province (Canada)</category>
       <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/19/multimedia/19xp-stops-lkmv/19xp-stops-lkmv-mediumSquareAt3X.jpg" width="1800"></media:content>
       <media:credit>Chris Helgren/Reuters</media:credit>
@@ -1235,26 +1241,6 @@
       <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/17/multimedia/17Biz-global-coal-01-qlpf/17Biz-global-coal-01-qlpf-mediumSquareAt3X-v2.jpg" width="1800"></media:content>
       <media:credit>Noriko Hayashi for The New York Times</media:credit>
       <media:description>A coal storage yard at a thermal power station in Hekinan, Japan, in 2023. Japan and other countries have bought and burned more coal this year,</media:description>
-    </item>
-    <item>
-      <title>Fake Field Hockey Players Had One Goal: Getting to Arizona</title>
-      <link>https://www.nytimes.com/2026/12/17/world/asia/pakistan-fake-field-hockey-visas.html</link>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/12/17/world/asia/pakistan-fake-field-hockey-visas.html</guid>
-      <atom:link href="https://www.nytimes.com/2026/12/17/world/asia/pakistan-fake-field-hockey-visas.html" rel="standout"></atom:link>
-      <description>After men posing as a coach, umpire, trainer and player failed to answer a U.S. official’s questions about the rules of the game, the Pakistani authorities arrested six in a visa fraud scheme.</description>
-      <dc:creator>Zia ur-Rehman</dc:creator>
-      <pubDate>Thu, 17 Dec 2026 05:01:05 +0000</pubDate>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Pakistan</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Immigration and Emigration</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Frauds and Swindling</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Visas</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Diplomatic Service, Embassies and Consulates</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Hockey, Field</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Arizona</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Punjab (India)</category>
-      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/17/multimedia/17pakistan-hockey-kjzf/17pakistan-hockey-kjzf-mediumSquareAt3X.jpg" width="1800"></media:content>
-      <media:credit>Asif Hassan/Agence France-Presse — Getty Images</media:credit>
-      <media:description>The U.S. Consulate in Karachi, Pakistan. Questions about field hockey from a visa official there led to arrests in what the police called an immigration scheme.</media:description>
     </item>
   </channel>
 </rss>
