@@ -9,10 +9,16 @@
   <description>The Hugging Face blog</description>
   <language>en-US</language>
   <item>
-   <title>Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters</title>
-   <pubDate>Fri, 18 Dec 2026 05:00:13 GMT</pubDate>
-   <link>https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts</link>
-   <guid isPermaLink="false">https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts</guid>
+   <title>Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters</title>
+   <pubDate>Mon, 21 Dec 2026 18:12:39 GMT</pubDate>
+   <link>https://huggingface.co/blog/LiquidAI/lfm3-dflash2</link>
+   <guid isPermaLink="false">https://huggingface.co/blog/LiquidAI/lfm3-dflash2</guid>
+  </item>
+  <item>
+   <title>From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano</title>
+   <pubDate>Mon, 21 Dec 2026 17:08:49 GMT</pubDate>
+   <link>https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck</link>
+   <guid isPermaLink="false">https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck</guid>
   </item>
   <item>
    <title>The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level</title>
@@ -601,12 +607,6 @@
    <pubDate>Fri, 21 Aug 2026 00:00:00 GMT</pubDate>
    <link>https://huggingface.co/blog/pwc-search</link>
    <guid isPermaLink="true">https://huggingface.co/blog/pwc-search</guid>
-  </item>
-  <item>
-   <title>Measuring benchmark optimization in speech recognition</title>
-   <pubDate>Fri, 21 Aug 2026 00:00:00 GMT</pubDate>
-   <link>https://huggingface.co/blog/asr-benchmark-optimization</link>
-   <guid isPermaLink="true">https://huggingface.co/blog/asr-benchmark-optimization</guid>
   </item>
  </channel>
 </rss>
