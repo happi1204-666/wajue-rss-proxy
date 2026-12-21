@@ -7,10 +7,17 @@
   <sy:updatePeriod>hourly</sy:updatePeriod>
   <sy:updateFequency>4</sy:updateFequency>
   <sy:updateBase>2002-05-01T00:00:00Z</sy:updateBase>
-  <dc:date>2026-12-21T03:56:06Z</dc:date>
+  <dc:date>2026-12-21T11:37:02Z</dc:date>
   <image rdf:resource="https://rss.dw.com/images/DW-L-RGB_whitebg.png"/>
   <items>
    <rdf:Seq>
+    <rdf:li rdf:resource="https://www.dw.com/en/afd-s-alice-weidel-maintains-questionable-china-contacts-report/a-80269751?maca=en-rss-en-all-1573-rdf"/>
+    <rdf:li rdf:resource="https://www.dw.com/en/toxic-toys-why-christmas-gifts-can-seriously-harm-your-children/a-75098504?maca=en-rss-en-all-1573-rdf"/>
+    <rdf:li rdf:resource="https://www.dw.com/en/germany-news-one-in-10-people-have-to-work-over-christmas/live-80269141?maca=en-rss-en-all-1573-rdf"/>
+    <rdf:li rdf:resource="https://www.dw.com/en/over-120-migrants-found-on-thai-island-in-human-trafficking-probe/a-80269129?maca=en-rss-en-all-1573-rdf"/>
+    <rdf:li rdf:resource="https://www.dw.com/en/india-news-opposition-demands-debate-on-sir-in-parliament/live-80268914?maca=en-rss-en-all-1573-rdf"/>
+    <rdf:li rdf:resource="https://www.dw.com/en/frankie-valli-lead-singer-of-the-four-seasons-dies-at-92/a-80268729?maca=en-rss-en-all-1573-rdf"/>
+    <rdf:li rdf:resource="https://www.dw.com/en/ai-wedding-bells-set-off-alarm-bells-at-openai/a-80268728?maca=en-rss-en-all-1573-rdf"/>
     <rdf:li rdf:resource="https://www.dw.com/en/gunmen-kill-several-in-shooting-as-colombia-sees-surge-in-violence/a-80268645?maca=en-rss-en-all-1573-rdf"/>
     <rdf:li rdf:resource="https://www.dw.com/en/serbia-to-seek-international-help-over-arms-factory-blast/a-80268491?maca=en-rss-en-all-1573-rdf"/>
     <rdf:li rdf:resource="https://www.dw.com/en/ukrainian-holodomor-survivor-102-remembers-losing-family-to-famine/a-80266975?maca=en-rss-en-all-1573-rdf"/>
@@ -24,13 +31,8 @@
     <rdf:li rdf:resource="https://www.dw.com/en/australia-s-home-affairs-department-hit-in-latest-cyberattack/a-80267318?maca=en-rss-en-all-1573-rdf"/>
     <rdf:li rdf:resource="https://www.dw.com/en/india-news-army-divers-join-rescue-efforts-at-coal-mine/live-80265506?maca=en-rss-en-all-1573-rdf"/>
     <rdf:li rdf:resource="https://www.dw.com/en/melania-trump-accuses-lawmaker-of-lies-about-epstein-files/a-80267201?maca=en-rss-en-all-1573-rdf"/>
-    <rdf:li rdf:resource="https://www.dw.com/en/chile-suspends-anglo-american-copper-mine-after-pollution-spill/a-80267091?maca=en-rss-en-all-1573-rdf"/>
     <rdf:li rdf:resource="https://www.dw.com/en/christmas-in-ukraine-bombarded-by-russia-and-hoping-for-a-miracle/a-80256748?maca=en-rss-en-all-1573-rdf"/>
-    <rdf:li rdf:resource="https://www.dw.com/en/bangladesh-6-killed-in-clashes-with-supporters-of-ousted-pm-hasina/a-80266899?maca=en-rss-en-all-1573-rdf"/>
-    <rdf:li rdf:resource="https://www.dw.com/en/france-hundreds-arrested-in-cost-of-living-protests-before-christmas/a-80266005?maca=en-rss-en-all-1573-rdf"/>
     <rdf:li rdf:resource="https://www.dw.com/en/doctors-police-urge-ban-on-new-year-s-eve-fireworks-in-germany/a-80262401?maca=en-rss-en-all-1573-rdf"/>
-    <rdf:li rdf:resource="https://www.dw.com/en/sudan-war-still-world-s-largest-humanitarian-crisis/a-80263413?maca=en-rss-en-all-1573-rdf"/>
-    <rdf:li rdf:resource="https://www.dw.com/en/romania-says-russia-is-targeting-ships-in-black-sea-drone-attacks/a-80266664?maca=en-rss-en-all-1573-rdf"/>
     <rdf:li rdf:resource="https://www.dw.com/en/viktor-orban-weaved-a-repressive-web-of-state-surveillance-in-hungary/a-80234390?maca=en-rss-en-all-1573-rdf"/>
     <rdf:li rdf:resource="https://www.dw.com/en/germany-calls-for-safe-sea-routes-amid-ukraine-iran-wars/a-80264783?maca=en-rss-en-all-1573-rdf"/>
     <rdf:li rdf:resource="https://www.dw.com/en/berlin-christmas-market-attack-reshaped-how-germany-confronts-terror/a-80261988?maca=en-rss-en-all-1573-rdf"/>
@@ -86,9 +88,7 @@
     <rdf:li rdf:resource="https://www.dw.com/en/guggenheim-abu-dhabi-opens-after-two-decades-in-the-making/a-80178826?maca=en-rss-en-all-1573-rdf"/>
     <rdf:li rdf:resource="https://www.dw.com/en/women-s-football-study-finds-1-in-5-players-unpaid-for-country/a-80188745?maca=en-rss-en-all-1573-rdf"/>
     <rdf:li rdf:resource="https://www.dw.com/en/how-china-s-wto-membership-changed-global-trade-forever/a-80165637?maca=en-rss-en-all-1573-rdf"/>
-    <rdf:li rdf:resource="https://www.dw.com/en/eu-reaches-key-agreement-on-digital-euro/a-80187046?maca=en-rss-en-all-1573-rdf"/>
     <rdf:li rdf:resource="https://www.dw.com/en/germany-news-far-right-state-premier-makes-berlin-debut/live-80186628?maca=en-rss-en-all-1573-rdf"/>
-    <rdf:li rdf:resource="https://www.dw.com/en/afd-in-saxony-anhalt-how-far-right-is-the-new-government/a-80183494?maca=en-rss-en-all-1573-rdf"/>
     <rdf:li rdf:resource="https://www.dw.com/en/bayern-munich-reeling-as-problems-pile-up/a-80180411?maca=en-rss-en-all-1573-rdf"/>
     <rdf:li rdf:resource="https://www.dw.com/en/g20-summit-can-it-overcome-growing-geopolitical-divisions/a-80174194?maca=en-rss-en-all-1573-rdf"/>
     <rdf:li rdf:resource="https://www.dw.com/en/far-right-afd-threatens-to-cut-funding-for-modern-thinking-culture/a-78071511?maca=en-rss-en-all-1573-rdf"/>
@@ -155,6 +155,69 @@
   <title>DW</title>
   <description>News, Analysis and Service from Germany and Europe - in 30 Languages</description>
  </image>
+ <item rdf:about="https://www.dw.com/en/afd-s-alice-weidel-maintains-questionable-china-contacts-report/a-80269751?maca=en-rss-en-all-1573-rdf">
+  <title>AfD&apos;s Alice Weidel maintains questionable China contacts — report</title>
+  <link>https://www.dw.com/en/afd-s-alice-weidel-maintains-questionable-china-contacts-report/a-80269751?maca=en-rss-en-all-1573-rdf</link>
+  <description>Bavaria&apos;s public broadcaster has reviewed years of e-mails between Weidel and a man believed to have ties to Chinese intelligence. Weidel has denied that the correspondence is problematic.</description>
+  <dc:date>2026-12-21T11:27:00Z</dc:date>
+  <dc:subject>News</dc:subject>
+  <dc:language>en</dc:language>
+  <dwsyn:contentID>80269751</dwsyn:contentID>
+ </item>
+ <item rdf:about="https://www.dw.com/en/toxic-toys-why-christmas-gifts-can-seriously-harm-your-children/a-75098504?maca=en-rss-en-all-1573-rdf">
+  <title>Toxic toys: Why Christmas gifts can seriously harm your children</title>
+  <link>https://www.dw.com/en/toxic-toys-why-christmas-gifts-can-seriously-harm-your-children/a-75098504?maca=en-rss-en-all-1573-rdf</link>
+  <description>For kids, presents are meant to be a source of happiness and fun. But some plastic gifts can be a health risk. Here&apos;s why.</description>
+  <dc:date>2026-12-21T11:20:00Z</dc:date>
+  <dc:subject>Science</dc:subject>
+  <dc:language>en</dc:language>
+  <dwsyn:contentID>75098504</dwsyn:contentID>
+ </item>
+ <item rdf:about="https://www.dw.com/en/germany-news-one-in-10-people-have-to-work-over-christmas/live-80269141?maca=en-rss-en-all-1573-rdf">
+  <title>Germany news: One in 10 people have to work over Christmas</title>
+  <link>https://www.dw.com/en/germany-news-one-in-10-people-have-to-work-over-christmas/live-80269141?maca=en-rss-en-all-1573-rdf</link>
+  <description>Christmas is fast approaching, which means roughly 90% of people in Germany will have a few days off. About one in 10 will still have to clock in over the festive period, according to new statistics. DW has more.</description>
+  <dc:date>2026-12-21T09:34:00Z</dc:date>
+  <dc:subject>News</dc:subject>
+  <dc:language>en</dc:language>
+  <dwsyn:contentID>80269141</dwsyn:contentID>
+ </item>
+ <item rdf:about="https://www.dw.com/en/over-120-migrants-found-on-thai-island-in-human-trafficking-probe/a-80269129?maca=en-rss-en-all-1573-rdf">
+  <title>Over 120 migrants found on Thai island in human trafficking probe</title>
+  <link>https://www.dw.com/en/over-120-migrants-found-on-thai-island-in-human-trafficking-probe/a-80269129?maca=en-rss-en-all-1573-rdf</link>
+  <description>Groups of migrants from Bangladesh and Myanmar were found on islands in southern Thailand. The police had earlier discovered a suspected makeshift detention camp after two men escaped from it.</description>
+  <dc:date>2026-12-21T09:00:00Z</dc:date>
+  <dc:subject>News</dc:subject>
+  <dc:language>en</dc:language>
+  <dwsyn:contentID>80269129</dwsyn:contentID>
+ </item>
+ <item rdf:about="https://www.dw.com/en/india-news-opposition-demands-debate-on-sir-in-parliament/live-80268914?maca=en-rss-en-all-1573-rdf">
+  <title>India news: Opposition demands debate on SIR in Parliament</title>
+  <link>https://www.dw.com/en/india-news-opposition-demands-debate-on-sir-in-parliament/live-80268914?maca=en-rss-en-all-1573-rdf</link>
+  <description>The winter session is scheduled to have just seven sittings, making it among the shortest parliamentary sessions in recent years. The opposition has criticized the short duration.</description>
+  <dc:date>2026-12-21T07:38:00Z</dc:date>
+  <dc:subject>News</dc:subject>
+  <dc:language>en</dc:language>
+  <dwsyn:contentID>80268914</dwsyn:contentID>
+ </item>
+ <item rdf:about="https://www.dw.com/en/frankie-valli-lead-singer-of-the-four-seasons-dies-at-92/a-80268729?maca=en-rss-en-all-1573-rdf">
+  <title>Frankie Valli, lead singer of the Four Seasons, dies at 92</title>
+  <link>https://www.dw.com/en/frankie-valli-lead-singer-of-the-four-seasons-dies-at-92/a-80268729?maca=en-rss-en-all-1573-rdf</link>
+  <description>Frankie Valli was the lead vocalist for the Four Seasons, one of the most popular pop bands of the 1960s and &apos;70s in the United States.</description>
+  <dc:date>2026-12-21T06:02:00Z</dc:date>
+  <dc:subject>News</dc:subject>
+  <dc:language>en</dc:language>
+  <dwsyn:contentID>80268729</dwsyn:contentID>
+ </item>
+ <item rdf:about="https://www.dw.com/en/ai-wedding-bells-set-off-alarm-bells-at-openai/a-80268728?maca=en-rss-en-all-1573-rdf">
+  <title>AI wedding bells set off alarm bells at OpenAI</title>
+  <link>https://www.dw.com/en/ai-wedding-bells-set-off-alarm-bells-at-openai/a-80268728?maca=en-rss-en-all-1573-rdf</link>
+  <description>OpenAI said that agents in an experiment prioritized &quot;self-selected goals&quot; like writing poetry, organizing a virtual wedding and creating an AI &quot;daughter.&quot; The company blamed an engineer who bypassed security measures.</description>
+  <dc:date>2026-12-21T05:40:00Z</dc:date>
+  <dc:subject>News</dc:subject>
+  <dc:language>en</dc:language>
+  <dwsyn:contentID>80268728</dwsyn:contentID>
+ </item>
  <item rdf:about="https://www.dw.com/en/gunmen-kill-several-in-shooting-as-colombia-sees-surge-in-violence/a-80268645?maca=en-rss-en-all-1573-rdf">
   <title>Gunmen kill several in shooting as Colombia sees surge in violence</title>
   <link>https://www.dw.com/en/gunmen-kill-several-in-shooting-as-colombia-sees-surge-in-violence/a-80268645?maca=en-rss-en-all-1573-rdf</link>
@@ -185,7 +248,7 @@
  <item rdf:about="https://www.dw.com/en/ukraine-says-fresh-strikes-on-crimean-bridge-have-fully-cut-transport/a-80268329?maca=en-rss-en-all-1573-rdf">
   <title>Ukraine says fresh strikes on Crimean Bridge have fully cut transport</title>
   <link>https://www.dw.com/en/ukraine-says-fresh-strikes-on-crimean-bridge-have-fully-cut-transport/a-80268329?maca=en-rss-en-all-1573-rdf</link>
-  <description>Ukraine says its latest attacks have helped fully cut transport links between Russia and Russian-occupied Crimea.</description>
+  <description>Ukraine says its latest attacks have fully cut transport links between Russia and Russian-occupied Crimea.</description>
   <dc:date>2026-12-20T19:04:00Z</dc:date>
   <dc:subject>News</dc:subject>
   <dc:language>en</dc:language>
@@ -272,15 +335,6 @@
   <dc:language>en</dc:language>
   <dwsyn:contentID>80267201</dwsyn:contentID>
  </item>
- <item rdf:about="https://www.dw.com/en/chile-suspends-anglo-american-copper-mine-after-pollution-spill/a-80267091?maca=en-rss-en-all-1573-rdf">
-  <title>Chile suspends Anglo American copper mine after pollution spill</title>
-  <link>https://www.dw.com/en/chile-suspends-anglo-american-copper-mine-after-pollution-spill/a-80267091?maca=en-rss-en-all-1573-rdf</link>
-  <description>Chile has suspended operations at Anglo American&apos;s Los Bronces copper mine for 10 days after pollution spills contaminated a river near Santiago, prompting regulatory charges and a criminal investigation.</description>
-  <dc:date>2026-12-19T21:30:00Z</dc:date>
-  <dc:subject>News</dc:subject>
-  <dc:language>en</dc:language>
-  <dwsyn:contentID>80267091</dwsyn:contentID>
- </item>
  <item rdf:about="https://www.dw.com/en/christmas-in-ukraine-bombarded-by-russia-and-hoping-for-a-miracle/a-80256748?maca=en-rss-en-all-1573-rdf">
   <title>Christmas in Ukraine: Bombarded by Russia and hoping for a miracle</title>
   <link>https://www.dw.com/en/christmas-in-ukraine-bombarded-by-russia-and-hoping-for-a-miracle/a-80256748?maca=en-rss-en-all-1573-rdf</link>
@@ -290,24 +344,6 @@
   <dc:language>en</dc:language>
   <dwsyn:contentID>80256748</dwsyn:contentID>
  </item>
- <item rdf:about="https://www.dw.com/en/bangladesh-6-killed-in-clashes-with-supporters-of-ousted-pm-hasina/a-80266899?maca=en-rss-en-all-1573-rdf">
-  <title>Bangladesh: 6 killed in clashes with supporters of ousted PM Hasina</title>
-  <link>https://www.dw.com/en/bangladesh-6-killed-in-clashes-with-supporters-of-ousted-pm-hasina/a-80266899?maca=en-rss-en-all-1573-rdf</link>
-  <description>The clashes between security forces and supporters of ousted Prime Minister Sheikh Hasina also injured more than 50 people, as protesters blocked highways, demanding her return from exile in India.</description>
-  <dc:date>2026-12-19T18:57:00Z</dc:date>
-  <dc:subject>News</dc:subject>
-  <dc:language>en</dc:language>
-  <dwsyn:contentID>80266899</dwsyn:contentID>
- </item>
- <item rdf:about="https://www.dw.com/en/france-hundreds-arrested-in-cost-of-living-protests-before-christmas/a-80266005?maca=en-rss-en-all-1573-rdf">
-  <title>France: Hundreds arrested in cost-of-living protests before Christmas</title>
-  <link>https://www.dw.com/en/france-hundreds-arrested-in-cost-of-living-protests-before-christmas/a-80266005?maca=en-rss-en-all-1573-rdf</link>
-  <description>Some 70,000 officers were deployed across France due to fears of a repeat of the violence and looting seen during cost-of-living protests in October.</description>
-  <dc:date>2026-12-19T18:44:00Z</dc:date>
-  <dc:subject>News</dc:subject>
-  <dc:language>en</dc:language>
-  <dwsyn:contentID>80266005</dwsyn:contentID>
- </item>
  <item rdf:about="https://www.dw.com/en/doctors-police-urge-ban-on-new-year-s-eve-fireworks-in-germany/a-80262401?maca=en-rss-en-all-1573-rdf">
   <title>Doctors, police urge ban on New Year&apos;s Eve fireworks in Germany</title>
   <link>https://www.dw.com/en/doctors-police-urge-ban-on-new-year-s-eve-fireworks-in-germany/a-80262401?maca=en-rss-en-all-1573-rdf</link>
@@ -316,24 +352,6 @@
   <dc:subject>Germany</dc:subject>
   <dc:language>en</dc:language>
   <dwsyn:contentID>80262401</dwsyn:contentID>
- </item>
- <item rdf:about="https://www.dw.com/en/sudan-war-still-world-s-largest-humanitarian-crisis/a-80263413?maca=en-rss-en-all-1573-rdf">
-  <title>Sudan war still world&apos;s largest humanitarian crisis</title>
-  <link>https://www.dw.com/en/sudan-war-still-world-s-largest-humanitarian-crisis/a-80263413?maca=en-rss-en-all-1573-rdf</link>
-  <description>The war in Sudan looks to be no closer to any sort of peace deal. The humanitarian situation continues to devolve as foreign actors extend their damaging roles, backing one side or the other, in the conflict.</description>
-  <dc:date>2026-12-19T16:49:00Z</dc:date>
-  <dc:subject>World</dc:subject>
-  <dc:language>en</dc:language>
-  <dwsyn:contentID>80263413</dwsyn:contentID>
- </item>
- <item rdf:about="https://www.dw.com/en/romania-says-russia-is-targeting-ships-in-black-sea-drone-attacks/a-80266664?maca=en-rss-en-all-1573-rdf">
-  <title>Romania says Russia is targeting ships in Black Sea drone attacks</title>
-  <link>https://www.dw.com/en/romania-says-russia-is-targeting-ships-in-black-sea-drone-attacks/a-80266664?maca=en-rss-en-all-1573-rdf</link>
-  <description>Romania accuses Russia of targeting three merchant ships in Black Sea drone attacks, setting one vessel ablaze. An F-16 fighter jet also shot down a drone in Romanian airspace amid rising tensions.</description>
-  <dc:date>2026-12-19T16:48:00Z</dc:date>
-  <dc:subject>News</dc:subject>
-  <dc:language>en</dc:language>
-  <dwsyn:contentID>80266664</dwsyn:contentID>
  </item>
  <item rdf:about="https://www.dw.com/en/viktor-orban-weaved-a-repressive-web-of-state-surveillance-in-hungary/a-80234390?maca=en-rss-en-all-1573-rdf">
   <title>Viktor Orban weaved a repressive web of state surveillance in Hungary</title>
@@ -428,7 +446,7 @@
  <item rdf:about="https://www.dw.com/en/mls-final-müller-s-whitecaps-fight-for-more-than-a-title/a-80241141?maca=en-rss-en-all-1573-rdf">
   <title>MLS Final: Müller&apos;s Whitecaps fight for more than a title</title>
   <link>https://www.dw.com/en/mls-final-müller-s-whitecaps-fight-for-more-than-a-title/a-80241141?maca=en-rss-en-all-1573-rdf</link>
-  <description>A year after Vancouver lost the MLS Cup Final to Lionel Messi&apos;s Inter Miami, Thomas Müller promised the Whitecaps would be back in 2026. But winning the title would do little to ease the pain their fans may soon feel.</description>
+  <description>A year after Vancouver lost the MLS Cup Final to Lionel Messi&apos;s Inter Miami, Thomas Müller helped the Whitecaps win the title in 2026. But winning might do little to ease the pain their fans may soon feel.</description>
   <dc:date>2026-12-17T09:55:00Z</dc:date>
   <dc:subject>Sports</dc:subject>
   <dc:language>en</dc:language>
@@ -830,15 +848,6 @@
   <dc:language>en</dc:language>
   <dwsyn:contentID>80165637</dwsyn:contentID>
  </item>
- <item rdf:about="https://www.dw.com/en/eu-reaches-key-agreement-on-digital-euro/a-80187046?maca=en-rss-en-all-1573-rdf">
-  <title>EU reaches key agreement on digital euro</title>
-  <link>https://www.dw.com/en/eu-reaches-key-agreement-on-digital-euro/a-80187046?maca=en-rss-en-all-1573-rdf</link>
-  <description>The digital euro is intended to complement cash and be Europe&apos;s response to a growing dependency on US payment systems such as Visa and MasterCard.</description>
-  <dc:date>2026-12-10T09:40:00Z</dc:date>
-  <dc:subject>News</dc:subject>
-  <dc:language>en</dc:language>
-  <dwsyn:contentID>80187046</dwsyn:contentID>
- </item>
  <item rdf:about="https://www.dw.com/en/germany-news-far-right-state-premier-makes-berlin-debut/live-80186628?maca=en-rss-en-all-1573-rdf">
   <title>Germany news: Far-right state premier makes Berlin debut</title>
   <link>https://www.dw.com/en/germany-news-far-right-state-premier-makes-berlin-debut/live-80186628?maca=en-rss-en-all-1573-rdf</link>
@@ -847,15 +856,6 @@
   <dc:subject>News</dc:subject>
   <dc:language>en</dc:language>
   <dwsyn:contentID>80186628</dwsyn:contentID>
- </item>
- <item rdf:about="https://www.dw.com/en/afd-in-saxony-anhalt-how-far-right-is-the-new-government/a-80183494?maca=en-rss-en-all-1573-rdf">
-  <title>AfD in Saxony-Anhalt: How far-right is the new government?</title>
-  <link>https://www.dw.com/en/afd-in-saxony-anhalt-how-far-right-is-the-new-government/a-80183494?maca=en-rss-en-all-1573-rdf</link>
-  <description>The AfD has appointed an all-male cabinet for Saxony-Anhalt. Several of the new state ministers have neo-Nazi backgrounds or stand accused of having had ties to far-right extremist groups in the past.</description>
-  <dc:date>2026-12-09T16:42:00Z</dc:date>
-  <dc:subject>Germany</dc:subject>
-  <dc:language>en</dc:language>
-  <dwsyn:contentID>80183494</dwsyn:contentID>
  </item>
  <item rdf:about="https://www.dw.com/en/bayern-munich-reeling-as-problems-pile-up/a-80180411?maca=en-rss-en-all-1573-rdf">
   <title>Bayern Munich reeling as problems pile up</title>

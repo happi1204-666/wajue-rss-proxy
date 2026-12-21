@@ -15,7 +15,7 @@ xmlns:rawvoice="https://blubrry.com/developer/rawvoice-rss/"
 	<atom:link href="https://warontherocks.com/feed/" rel="self" type="application/rss+xml" />
 	<link>https://warontherocks.com/</link>
 	<description></description>
-	<lastBuildDate>Fri, 18 Dec 2026 20:02:48 +0000</lastBuildDate>
+	<lastBuildDate>Fri, 18 Dec 2026 21:29:43 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -39,6 +39,47 @@ xmlns:rawvoice="https://blubrry.com/developer/rawvoice-rss/"
 	<podcast:podping usesPodping="true" />
 	<rawvoice:subscribe feed="https://warontherocks.com/feed/" itunes="https://itunes.apple.com/us/podcast/war-on-the-rocks/id682478916?mt=2#"></rawvoice:subscribe>
 	<item>
+		<title>The Sensing and Fusion Layer: Who Should Wire the Kill Chain Together?</title>
+		<link>https://warontherocks.com/cogs-of-war/the-sensing-and-fusion-layer-who-should-wire-the-kill-chain-together/</link>
+		
+		<dc:creator><![CDATA[Frank Bantell]]></dc:creator>
+		<pubDate>Mon, 21 Dec 2026 09:00:07 +0000</pubDate>
+				<category><![CDATA[Cogs of War]]></category>
+		<category><![CDATA[Artificial Intelligence]]></category>
+		<category><![CDATA[Command and Control]]></category>
+		<category><![CDATA[Intelligence]]></category>
+		<guid isPermaLink="false">https://warontherocks.com/?p=49148</guid>
+
+					<description><![CDATA[<p>Militaries have always had to piece together a picture of the battlefield from scattered sources. Drone swarms, hypersonic missiles, and a contested electromagnetic spectrum have made that much harder. Jim Rebesco (Striveworks), Brian Morrison (Lyntris), and Frank Bantell (Smack Technologies) join the show to discuss how much compute belongs at the edge and testing AI models after fielding. They also debate whether the government is better served by a single platform or a layered kill chain that it can integrate itself. Image: 2nd Lt. Daniel White via DVIDS,</p>
+<p>The post <a href="https://warontherocks.com/cogs-of-war/the-sensing-and-fusion-layer-who-should-wire-the-kill-chain-together/">The Sensing and Fusion Layer: Who Should Wire the Kill Chain Together?</a> appeared first on <a href="https://warontherocks.com">War on the Rocks</a>.</p>
+]]></description>
+		
+		
+		
+		<dc:creator><![CDATA[Brian Morrison]]></dc:creator>
+<dc:creator><![CDATA[Jim Rebesco]]></dc:creator>
+<dc:creator><![CDATA[Jonathan Panter]]></dc:creator>
+	</item>
+		<item>
+		<title>An Assessment of the U.S. Army’s New Warfighting Blueprint </title>
+		<link>https://warontherocks.com/an-assessment-of-the-u-s-armys-new-warfighting-blueprint/</link>
+		
+		<dc:creator><![CDATA[Gian Gentile]]></dc:creator>
+		<pubDate>Mon, 21 Dec 2026 08:30:36 +0000</pubDate>
+				<category><![CDATA[Commentary]]></category>
+		<category><![CDATA[Army]]></category>
+		<category><![CDATA[Military Strategy]]></category>
+		<category><![CDATA[Readiness and Training]]></category>
+		<guid isPermaLink="false">https://warontherocks.com/?p=49101</guid>
+
+					<description><![CDATA[<p>When I was a boot second lieutenant in a U.S. Army tank battalion in Germany in 1987, I remember reading the Army&#8217;s warfighting manual, FM 100-5, Operations, which came to be known as AirLand Battle. Almost 40 years later, I still recall having a sense of how my tank platoon fit into the Army&#8217;s larger operational warfighting picture. But the manual did not tell me my tank platoon was already lethal in the close fight. Instead, it told me that good, hard, realistic training with the right kit and systems would prepare me and my soldiers to fight and win</p>
+<p>The post <a href="https://warontherocks.com/an-assessment-of-the-u-s-armys-new-warfighting-blueprint/">An Assessment of the U.S. Army’s New Warfighting Blueprint </a> appeared first on <a href="https://warontherocks.com">War on the Rocks</a>.</p>
+]]></description>
+		
+		
+		
+			</item>
+		<item>
 		<title>2026 Closes with Summits, Ceasefires, and Risks</title>
 		<link>https://warontherocks.com/2026-closes-with-summits-ceasefires-and-risks/</link>
 		
@@ -1908,46 +1949,5 @@ xmlns:rawvoice="https://blubrry.com/developer/rawvoice-rss/"
 <dc:creator><![CDATA[Alan Boswell]]></dc:creator>
 <dc:creator><![CDATA[H.A. Hellyer]]></dc:creator>
 	</item>
-		<item>
-		<title>Establishing Battery Supply Chain Resilience for Drones</title>
-		<link>https://warontherocks.com/cogs-of-war/establishing-battery-supply-chain-resilience-for-drones/</link>
-		
-		<dc:creator><![CDATA[Morgan Bazilian]]></dc:creator>
-		<pubDate>Wed, 21 Oct 2026 08:00:11 +0000</pubDate>
-				<category><![CDATA[Cogs of War]]></category>
-		<category><![CDATA[China]]></category>
-		<category><![CDATA[Defense Industry]]></category>
-		<category><![CDATA[Drones]]></category>
-		<category><![CDATA[Supply Chain]]></category>
-		<guid isPermaLink="false">https://warontherocks.com/?p=48144</guid>
-
-					<description><![CDATA[<p>Militaries have spent more than a century operating with fuel and ammunition as limits of combat endurance. They are only beginning to treat batteries with the same operational seriousness, as small unmanned systems move from niche equipment to mass-consumption weapons. Recent bipartisan supply diversification efforts by Congress, the administration, and the Department of Defense provide initial momentum to ensure supply chain independence and resilience for drone batteries. Further targeted efforts can accelerate the establishment of a competitive, advanced battery and cell domestic and allied industrial base.A drone battery can occupy three logistical categories at once. For a reusable reconnaissance drone,</p>
-<p>The post <a href="https://warontherocks.com/cogs-of-war/establishing-battery-supply-chain-resilience-for-drones/">Establishing Battery Supply Chain Resilience for Drones</a> appeared first on <a href="https://warontherocks.com">War on the Rocks</a>.</p>
-]]></description>
-		
-		
-		
-		<dc:creator><![CDATA[Alex Gilbert]]></dc:creator>
-<dc:creator><![CDATA[Aashutosh Mistry]]></dc:creator>
-	</item>
-		<item>
-		<title>Tehran is a Different Beast Now</title>
-		<link>https://warontherocks.com/tehran-is-a-different-beast-now/</link>
-		
-		<dc:creator><![CDATA[Cole Bucy]]></dc:creator>
-		<pubDate>Wed, 21 Oct 2026 07:30:35 +0000</pubDate>
-				<category><![CDATA[Commentary]]></category>
-		<category><![CDATA[Deterrence]]></category>
-		<category><![CDATA[Iran]]></category>
-		<category><![CDATA[Iran War 2026]]></category>
-		<guid isPermaLink="false">https://warontherocks.com/?p=48095</guid>
-
-					<description><![CDATA[<p>The Tehran that the world knew is gone. It died in the fires with former Supreme Leader Ali Khamenei on the first day of the war in February. His son and new Supreme Leader, Mojtaba Khamenei &#8212; wherever he is and in whatever physical condition &#8212; witnessed his father, wife, and other close family members die in the same airstrike that wounded him. The White House believed that the conflict would last only a few weeks, but the Islamic Republic has proven less fragile than anticipated by the United States and Israel, who now must deal with surviving Iranian leaders</p>
-<p>The post <a href="https://warontherocks.com/tehran-is-a-different-beast-now/">Tehran is a Different Beast Now</a> appeared first on <a href="https://warontherocks.com">War on the Rocks</a>.</p>
-]]></description>
-		
-		
-		
-			</item>
 	</channel>
 </rss>
