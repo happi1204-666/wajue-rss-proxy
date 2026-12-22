@@ -7,8 +7,8 @@
     <description></description>
     <language>en-us</language>
     <copyright>Copyright 2026 The New York Times Company</copyright>
-    <lastBuildDate>Mon, 21 Dec 2026 20:43:02 +0000</lastBuildDate>
-    <pubDate>Mon, 21 Dec 2026 20:28:57 +0000</pubDate>
+    <lastBuildDate>Tue, 22 Dec 2026 02:29:47 +0000</lastBuildDate>
+    <pubDate>Tue, 22 Dec 2026 02:28:12 +0000</pubDate>
     <image>
       <title>NYT &gt; World News</title>
       <url>https://static01.nyt.com/images/misc/NYT_logo_rss_250x40.png</url>
@@ -101,6 +101,26 @@
       <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/21/multimedia/21int-india-censorship-photo2-flpk/21int-india-censorship-photo2-flpk-mediumSquareAt3X.jpg" width="1800"></media:content>
       <media:credit>Anushree Fadnavis/Reuters</media:credit>
       <media:description>Members of the Indian National Congress, India’s main opposition party, staged a protest outside Meta’s office in Gurugram, India, last month.</media:description>
+    </item>
+    <item>
+      <title>United Nations Set to Appoint a ‘Caretaker’ Leader as Crisis Looms</title>
+      <link>https://www.nytimes.com/2026/12/21/world/americas/un-interim-secretary-general.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/12/21/world/americas/un-interim-secretary-general.html</guid>
+      <atom:link href="https://www.nytimes.com/2026/12/21/world/americas/un-interim-secretary-general.html" rel="standout"></atom:link>
+      <description>The selection process for a secretary general to lead the world body has been long and fraught, prompting the Security Council to recommend an interim chief.</description>
+      <dc:creator>Ephrat Livni</dc:creator>
+      <pubDate>Mon, 21 Dec 2026 22:51:03 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Appointments and Executive Changes</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Security Council (UN)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">General Assembly (UN)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">United Nations</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Nusseibeh, Lana</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Grynspan, Rebeca (1955- )</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Guterres, Antonio</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Trump, Donald J</category>
+      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/21/multimedia/21int-un-interim-1-lhtv/21int-un-interim-1-lhtv-mediumSquareAt3X.jpg" width="1800"></media:content>
+      <media:credit>Bebeto Matthews/Associated Press</media:credit>
+      <media:description>Catherine Pollard in 2019.</media:description>
     </item>
     <item>
       <title>What We Know About Iran’s Military Budget</title>
@@ -238,7 +258,7 @@
       <atom:link href="https://www.nytimes.com/2026/12/21/world/europe/uk-drug-rape-sexual-assault-pelicot-joanne-young.html" rel="standout"></atom:link>
       <description>The Gisèle Pelicot case was initially viewed by many as an aberration. But British authorities say drug-facilitated sexual offenses are more widespread than previously thought.</description>
       <dc:creator>Megan Specia</dc:creator>
-      <pubDate>Mon, 21 Dec 2026 18:39:12 +0000</pubDate>
+      <pubDate>Mon, 21 Dec 2026 21:03:49 +0000</pubDate>
       <category domain="http://www.nytimes.com/namespaces/keywords/des">Sex Crimes</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/des">Domestic Violence</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">National Crime Agency (UK)</category>
@@ -294,24 +314,44 @@
       <media:description>Clashing with the police in Tel Aviv on Saturday during a protest by right-wing activists against Israel’s new government.</media:description>
     </item>
     <item>
-      <title>A Mine Blast That Killed Dozens, After Weeks of Warnings From Workers</title>
-      <link>https://www.nytimes.com/2026/12/20/world/asia/india-mine-explosion.html</link>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/12/20/world/asia/india-mine-explosion.html</guid>
-      <atom:link href="https://www.nytimes.com/2026/12/20/world/asia/india-mine-explosion.html" rel="standout"></atom:link>
-      <description>Many workers remain missing after what is already India’s deadliest mine explosion in decades. Miners told The New York Times they had warned their bosses about dangerous conditions.</description>
-      <dc:creator>Suhasini Raj and Pranav Baskar</dc:creator>
-      <pubDate>Sun, 20 Dec 2026 14:15:27 +0000</pubDate>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Accidents and Safety</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Mines and Mining</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Coal</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Rescues</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Deaths (Fatalities)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Workplace Hazards and Violations</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">India</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">West Bengal (India)</category>
-      <media:content height="1801" medium="image" url="https://static01.nyt.com/images/2026/12/20/multimedia/20int-india-mine-disaster-ktjp/20int-india-mine-disaster-ktjp-mediumSquareAt3X.jpg" width="1800"></media:content>
-      <media:credit>Dibyangshu Sarkar/Agence France-Presse — Getty Images</media:credit>
-      <media:description>People mourning on Friday during search and rescue operations after an explosion at a coal mine in West Bengal, India.</media:description>
+      <title>Sture Bergwall Confessed to 39 Murders. But Did He Commit Them?</title>
+      <link>https://www.nytimes.com/2026/12/21/world/europe/sture-bergwall-dead.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/12/21/world/europe/sture-bergwall-dead.html</guid>
+      <atom:link href="https://www.nytimes.com/2026/12/21/world/europe/sture-bergwall-dead.html" rel="standout"></atom:link>
+      <description>He was said to be Sweden’s most notorious serial killer. But in 2008, he revealed an even more unsettling truth. He has died at 76.</description>
+      <dc:creator>Clay Risen</dc:creator>
+      <pubDate>Mon, 21 Dec 2026 22:25:39 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Bergwall, Sture (1950-2026)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Deaths (Obituaries)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Mental Health and Disorders</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Serial Murders</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Sex Crimes</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Murders, Attempted Murders and Homicides</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Therapy and Rehabilitation</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Psychiatry and Psychiatrists</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Sweden</category>
+    </item>
+    <item>
+      <title>America’s New Grip on Cuba</title>
+      <link>https://www.nytimes.com/2026/12/21/world/cuba-us-fuel-openai.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/12/21/world/cuba-us-fuel-openai.html</guid>
+      <atom:link href="https://www.nytimes.com/2026/12/21/world/cuba-us-fuel-openai.html" rel="standout"></atom:link>
+      <description>The Trump administration has turned the trade embargo on its head. The U.S. is now Cuba’s chief supplier of food and fuel.</description>
+      <dc:creator>Jack Nicas</dc:creator>
+      <pubDate>Mon, 21 Dec 2026 21:01:43 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">internal-open-access-from-nl</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Cuba</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Havana (Cuba)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Embargoes and Sanctions</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Agriculture and Farming</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">United States International Relations</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Fuel Efficiency</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Energy and Power</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Alternative and Renewable Energy</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Valli, Frankie</category>
+      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/22/multimedia/22int-theworld-cuba-depend-01-fblg-promo/22int-theworld-cuba-depend-01-fblg-promo-mediumSquareAt3X.jpg" width="1800"></media:content>
+      <media:credit>Tomás Munita for The New York Times</media:credit>
+      <media:description>A privately owned shop in Havana, Cuba, in November.</media:description>
     </item>
     <item>
       <title>The Irreplaceable Eyewitness</title>
@@ -346,7 +386,7 @@
       <atom:link href="https://www.nytimes.com/2026/12/21/science/astrophysics-universe-mysteries.html" rel="standout"></atom:link>
       <description>The universe is brimming with unanswered questions. Trying to solve them could reveal profound truths about the nature of reality and our place in it.</description>
       <dc:creator>Kenneth Chang, Katrina Miller and K. R. Callaway</dc:creator>
-      <pubDate>Mon, 21 Dec 2026 10:00:21 +0000</pubDate>
+      <pubDate>Mon, 21 Dec 2026 10:00:22 +0000</pubDate>
       <category domain="http://www.nytimes.com/namespaces/keywords/des">Space and Astronomy</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/des">Physics</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/des">Planets</category>
@@ -360,6 +400,8 @@
       <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Loeb, Abraham (1962- )</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Newton, Isaac</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Rovelli, Carlo (1956- )</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Gravitation and Gravity</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Quantum Theory</category>
     </item>
     <item>
       <title>The Astronomer Stacy McGaugh Says Dark Matter Isn’t Real. Is He a Visionary?</title>
@@ -368,7 +410,7 @@
       <atom:link href="https://www.nytimes.com/2026/12/21/science/astronomy-dark-matter-gravity-mcgaugh.html" rel="standout"></atom:link>
       <description>Most scientists consider the existence of dark matter an established fact of the cosmos. Reluctantly, Stacy McGaugh has embraced a different idea.</description>
       <dc:creator>Katrina Miller</dc:creator>
-      <pubDate>Mon, 21 Dec 2026 18:23:44 +0000</pubDate>
+      <pubDate>Mon, 21 Dec 2026 23:49:53 +0000</pubDate>
       <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">McGaugh, Stacy (1964- )</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/des">Space and Astronomy</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/des">Stars and Galaxies</category>
@@ -384,27 +426,19 @@
       <media:credit>ESA/Euclid Consortium/NASA</media:credit>
     </item>
     <item>
-      <title>China Confirms 3 MERS Cases, Its First in More than a Decade</title>
+      <title>China on Alert After the Return of a Coronavirus Last Seen in 2015</title>
       <link>https://www.nytimes.com/2026/12/21/world/asia/china-mers-disease-virus-cases.html</link>
       <guid isPermaLink="true">https://www.nytimes.com/2026/12/21/world/asia/china-mers-disease-virus-cases.html</guid>
       <atom:link href="https://www.nytimes.com/2026/12/21/world/asia/china-mers-disease-virus-cases.html" rel="standout"></atom:link>
-      <description>Three people in the northwestern region of Xinjiang were infected, including a 79-year-old woman who died.</description>
+      <description>One patient has died and two other cases of Middle East Respiratory Syndrome, which can cause severe pneumonia, have been reported. Extensive contact tracing is underway.</description>
       <dc:creator>Tiffany May</dc:creator>
-      <pubDate>Mon, 21 Dec 2026 09:46:24 +0000</pubDate>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Camels</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Tests (Medical)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">MERS (Middle East Respiratory Syndrome)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Coronavirus (2019-nCoV)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Viruses</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Ecology (Journal)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">World Health Organization</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">China</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Kazakhstan</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Middle East</category>
+      <pubDate>Tue, 22 Dec 2026 02:28:12 +0000</pubDate>
       <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Urumqi (China)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Xinjiang (China)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">South Korea</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Saudi Arabia</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">MERS (Middle East Respiratory Syndrome)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Disease Rates</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">China</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Deaths (Fatalities)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">internal-eafs</category>
       <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/21/multimedia/21xp-china-mers-kwfv/21xp-china-mers-kwfv-mediumSquareAt3X.jpg" width="1800"></media:content>
       <media:credit>VCG via Getty Images</media:credit>
       <media:description>In Urumqi, the capital of the northwestern Chinese region of Xinjiang, in October.</media:description>
@@ -457,9 +491,30 @@
       <category domain="http://www.nytimes.com/namespaces/keywords/des">Foreign Intelligence Surveillance Act (FISA)</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/des">Classified Information and State Secrets</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/des">United States Politics and Government</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">internal-eafs</category>
       <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/20/multimedia/20dc-cong-surveillance-law-01-lhvm/20dc-cong-surveillance-law-01-lhvm-mediumSquareAt3X.jpg" width="1800"></media:content>
       <media:credit>Kenny Holston/The New York Times</media:credit>
       <media:description>Split outcomes on two national security and defense matters highlighted how Democrats were using their leverage in their final weeks as the minority party in Congress.</media:description>
+    </item>
+    <item>
+      <title>A Mine Blast That Killed Dozens, After Weeks of Warnings From Workers</title>
+      <link>https://www.nytimes.com/2026/12/20/world/asia/india-mine-explosion.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/12/20/world/asia/india-mine-explosion.html</guid>
+      <atom:link href="https://www.nytimes.com/2026/12/20/world/asia/india-mine-explosion.html" rel="standout"></atom:link>
+      <description>Many workers remain missing after what is already India’s deadliest mine explosion in decades. Miners told The New York Times they had warned their bosses about dangerous conditions.</description>
+      <dc:creator>Suhasini Raj and Pranav Baskar</dc:creator>
+      <pubDate>Tue, 22 Dec 2026 02:27:12 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Accidents and Safety</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Mines and Mining</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Coal</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Rescues</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Deaths (Fatalities)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Workplace Hazards and Violations</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">India</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">West Bengal (India)</category>
+      <media:content height="1801" medium="image" url="https://static01.nyt.com/images/2026/12/20/multimedia/20int-india-mine-disaster-ktjp/20int-india-mine-disaster-ktjp-mediumSquareAt3X.jpg" width="1800"></media:content>
+      <media:credit>Dibyangshu Sarkar/Agence France-Presse — Getty Images</media:credit>
+      <media:description>People mourning on Friday during search and rescue operations after an explosion at a coal mine in West Bengal, India.</media:description>
     </item>
     <item>
       <title>A Model Immigrant in South Africa or Evidence of Fraud in a Broken System?</title>
@@ -1188,91 +1243,6 @@
       <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/17/multimedia/17cli-newsletter-enforcement-01-mlvk/17cli-newsletter-enforcement-01-mlvk-mediumSquareAt3X.jpg" width="1800"></media:content>
       <media:credit>Maddie McGarvey for The New York Times</media:credit>
       <media:description>A storage tank owned by the trucking firm R+L Carriers leaked nearly 23,000 gallons of diesel into a creek in Wilmington, Ohio, in 2022. The Justice Department sued, but that litigation stalled under President Trump.</media:description>
-    </item>
-    <item>
-      <title>Nepal Seeks Answers After Israeli Strike Killed 4 Peacekeepers</title>
-      <link>https://www.nytimes.com/2026/12/17/world/asia/nepal-peacekeepers-killed-israel-syria.html</link>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/12/17/world/asia/nepal-peacekeepers-killed-israel-syria.html</guid>
-      <atom:link href="https://www.nytimes.com/2026/12/17/world/asia/nepal-peacekeepers-killed-israel-syria.html" rel="standout"></atom:link>
-      <description>Nepal’s foreign minister was planning a trip to Israel and then to Syria, where the Nepalis killed had been part of a United Nations peacekeeping force.</description>
-      <dc:creator>Binod Ghimire</dc:creator>
-      <pubDate>Thu, 17 Dec 2026 20:35:57 +0000</pubDate>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Nepal</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Khanal, Shishir</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Israel</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Defense and Military Forces</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">International Relations</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Syria</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">United Nations</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Deaths (Fatalities)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">War and Armed Conflicts</category>
-      <media:content height="1733" medium="image" url="https://static01.nyt.com/images/2026/12/17/multimedia/17int-nepal-1-fqch/17int-nepal-1-fqch-mediumSquareAt3X.jpg" width="1734"></media:content>
-      <media:credit>Prabin Ranabhat/Agence France-Presse — Getty Images</media:credit>
-      <media:description>A vigil in Kathmandu on Thursday for the Nepalis serving as United Nations peacekeepers who were killed in an Israeli military strike in southern Syria.</media:description>
-    </item>
-    <item>
-      <title>ICC Unseals Arrest Warrants for Two Top Venezuelan Security Officials</title>
-      <link>https://www.nytimes.com/2026/12/17/world/americas/icc-arrest-warrants-venezuela.html</link>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/12/17/world/americas/icc-arrest-warrants-venezuela.html</guid>
-      <atom:link href="https://www.nytimes.com/2026/12/17/world/americas/icc-arrest-warrants-venezuela.html" rel="standout"></atom:link>
-      <description>The International Criminal Court’s first public charges in Venezuela accuse two men of overseeing torture, rape and persecution. Both remain in government roles.</description>
-      <dc:creator>Genevieve Glatsky</dc:creator>
-      <pubDate>Thu, 17 Dec 2026 17:34:05 +0000</pubDate>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">International Criminal Court</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Venezuela</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Interrogations</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Torture</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Sex Crimes</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Human Rights and Human Rights Violations</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Acosta, Rafael (d 2019)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Guaido, Juan</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Maduro, Nicolas</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Rodriguez, Delcy (1969- )</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Ethics and Official Misconduct</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Hernandez Dala, Ivan Rafael</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Granko Arteaga, Alexander Enrique</category>
-      <media:content height="1799" medium="image" url="https://static01.nyt.com/images/2024/06/27/multimedia/17int-venezuela-icc/17int-venezuela-icc-mediumSquareAt3X.jpg" width="1800"></media:content>
-      <media:credit>Meridith Kohut for The New York Times</media:credit>
-      <media:description>Anti-government protesters celebrating in 2017, after seizing control of the main highway through Caracas.</media:description>
-    </item>
-    <item>
-      <title>Trump Keeps Siding With Russia. Zelensky Is Fed Up.</title>
-      <link>https://www.nytimes.com/2026/12/17/world/europe/zelensky-trump-peace-talks.html</link>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/12/17/world/europe/zelensky-trump-peace-talks.html</guid>
-      <atom:link href="https://www.nytimes.com/2026/12/17/world/europe/zelensky-trump-peace-talks.html" rel="standout"></atom:link>
-      <description>President Trump said Ukraine did not want to end the war. “Nonsense,” the Ukrainian president, Volodymyr Zelensky, replied.</description>
-      <dc:creator>Siobhán O’Grady</dc:creator>
-      <pubDate>Thu, 17 Dec 2026 17:33:46 +0000</pubDate>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Russian Invasion of Ukraine (2022)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Ukraine</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Zelensky, Volodymyr</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Russia</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Putin, Vladimir V</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Peace Process</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">United States International Relations</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Trump, Donald J</category>
-      <media:content height="1799" medium="image" url="https://static01.nyt.com/images/2026/12/17/multimedia/17ukraine-zelensky-01-chqb/17ukraine-zelensky-01-chqb-mediumSquareAt3X.jpg" width="1800"></media:content>
-      <media:credit>John Thys/Agence France-Presse — Getty Images</media:credit>
-      <media:description>President Volodymyr Zelensky of Ukraine at the European Union headquarters in Brussels on Thursday.</media:description>
-    </item>
-    <item>
-      <title>What Is the UK’s House of Lords and Why Does Burnham Want to Abolish It?</title>
-      <link>https://www.nytimes.com/2026/12/17/world/europe/what-is-house-lords-uk-burnham.html</link>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/12/17/world/europe/what-is-house-lords-uk-burnham.html</guid>
-      <atom:link href="https://www.nytimes.com/2026/12/17/world/europe/what-is-house-lords-uk-burnham.html" rel="standout"></atom:link>
-      <description>Prime Minister Andy Burnham’s plan to abolish the Lords and replace it with an elected British senate would represent a profound shift, likely to face robust opposition.</description>
-      <dc:creator>Stephen Castle</dc:creator>
-      <pubDate>Thu, 17 Dec 2026 20:57:09 +0000</pubDate>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Great Britain</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Politics and Government</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Legislatures and Parliaments</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">House of Lords (Great Britain)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Burnham, Andrew M (1970- )</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Labour Party (Great Britain)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">England</category>
-      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/17/multimedia/17UK-lords-explainer-wfhj/17UK-lords-explainer-wfhj-mediumSquareAt3X.jpg" width="1800"></media:content>
-      <media:credit>Pool photo by Kirsty Wigglesworth</media:credit>
-      <media:description>The chamber of the House of Lords, in Britain’s Parliament, in May. </media:description>
     </item>
   </channel>
 </rss>
