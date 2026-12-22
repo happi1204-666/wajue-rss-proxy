@@ -15,7 +15,7 @@ xmlns:rawvoice="https://blubrry.com/developer/rawvoice-rss/"
 	<atom:link href="https://warontherocks.com/feed/" rel="self" type="application/rss+xml" />
 	<link>https://warontherocks.com/</link>
 	<description></description>
-	<lastBuildDate>Mon, 21 Dec 2026 19:08:35 +0000</lastBuildDate>
+	<lastBuildDate>Tue, 22 Dec 2026 19:08:45 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -39,6 +39,26 @@ xmlns:rawvoice="https://blubrry.com/developer/rawvoice-rss/"
 	<podcast:podping usesPodping="true" />
 	<rawvoice:subscribe feed="https://warontherocks.com/feed/" itunes="https://itunes.apple.com/us/podcast/war-on-the-rocks/id682478916?mt=2#"></rawvoice:subscribe>
 	<item>
+		<title>Key Challenges for U.S. Defense and Security Policy in 2027</title>
+		<link>https://warontherocks.com/key-challenges-for-u-s-defense-and-security-policy-in-2027/</link>
+		
+		<dc:creator><![CDATA[Michael Horowitz]]></dc:creator>
+		<pubDate>Tue, 22 Dec 2026 19:08:45 +0000</pubDate>
+				<category><![CDATA[In Brief]]></category>
+		<category><![CDATA[Members]]></category>
+		<guid isPermaLink="false">https://warontherocks.com/?p=49207</guid>
+
+					<description><![CDATA[<p>As 2027 approaches, we asked four experts to identify a major risk to U.S. national security or foreign policy in the year ahead. Strikingly, none chose an external threat. All four pointed instead to problems at home &#8212; in U.S. strategy, investment, or politics &#8212; that shape how the United States approaches the world.&#160;&#160;Read more below.&#160;Michael Horowitz&#160; Director of Perry World House and Richard Perry Professor&#8239;at the University of Pennsylvania Senior Fellow for Technology and Innovation at the Council on Foreign Relations&#160; Contributing Editor at War on the Rocks&#160;A big U.S. national security challenge is whether the United States can</p>
+<p>The post <a href="https://warontherocks.com/key-challenges-for-u-s-defense-and-security-policy-in-2027/">Key Challenges for U.S. Defense and Security Policy in 2027</a> appeared first on <a href="https://warontherocks.com">War on the Rocks</a>.</p>
+]]></description>
+		
+		
+		
+		<dc:creator><![CDATA[Frank Hoffman]]></dc:creator>
+<dc:creator><![CDATA[Melanie Marlowe]]></dc:creator>
+<dc:creator><![CDATA[Christopher Preble]]></dc:creator>
+	</item>
+		<item>
 		<title>At Year&#8217;s End, How Much Ukrainian Endurance Is Left?</title>
 		<link>https://warontherocks.com/at-years-end-how-much-ukrainian-endurance-is-left/</link>
 		
@@ -1924,25 +1944,5 @@ xmlns:rawvoice="https://blubrry.com/developer/rawvoice-rss/"
 		<dc:creator><![CDATA[Erik Won]]></dc:creator>
 <dc:creator><![CDATA[Ryan Evans]]></dc:creator>
 	</item>
-		<item>
-		<title>The Endless Chip War</title>
-		<link>https://warontherocks.com/cogs-of-war/the-endless-chip-war/</link>
-		
-		<dc:creator><![CDATA[Rakesh Kumar]]></dc:creator>
-		<pubDate>Thu, 22 Oct 2026 08:00:46 +0000</pubDate>
-				<category><![CDATA[Cogs of War]]></category>
-		<category><![CDATA[China]]></category>
-		<category><![CDATA[Chips]]></category>
-		<category><![CDATA[Export Controls]]></category>
-		<category><![CDATA[Industrial Policy]]></category>
-		<guid isPermaLink="false">https://warontherocks.com/?p=48161</guid>
-
-					<description><![CDATA[<p>This exclusive Cogs of War interview is with Rakesh Kumar, the author of Chip Age: How Semiconductors Became the World&#8217;s Most Powerful Resource. Rakesh has worked as a co-founder, professor, researcher, and advisor in the chip industry for more than two decades. Chipmaking is an evergreen technology with ever-increasing geopolitical implications, and so we asked him to share his thoughts on his book and the field&#8217;s future. &#160;&#160;Sign Up for Our Newsletter&#160;You&#8217;ve worked with and around the chip industry for decades. If you could clear up one misconception about chips, what would it be?It is worth clarifying that chip wars,</p>
-<p>The post <a href="https://warontherocks.com/cogs-of-war/the-endless-chip-war/">The Endless Chip War</a> appeared first on <a href="https://warontherocks.com">War on the Rocks</a>.</p>
-]]></description>
-		
-		
-		
-			</item>
 	</channel>
 </rss>
