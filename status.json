@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T17:00:28Z",
+  "updated": "2026-12-23T22:01:32Z",
   "status": {
     "gl.nhk": {
       "ok": true,
@@ -490,11 +490,16 @@
     "gn.apnews": {
       "ok": true,
       "name": "Associated Press (Google News 聚合兜底)",
-      "src": "https://news.google.com/rss/search?q=site:apnews.com&hl=en-US&gl=US&ceid=US:en",
+      "src": "https://news.google.com/rss/search?q=Associated%20Press&hl=en-US&gl=US&ceid=US:en",
       "error": null,
       "tried": [
         {
           "url": "https://news.google.com/rss/search?q=site:apnews.com&hl=en-US&gl=US&ceid=US:en",
+          "ok": false,
+          "err": "HTTPError: HTTP Error 429: Too Many Requests"
+        },
+        {
+          "url": "https://news.google.com/rss/search?q=Associated%20Press&hl=en-US&gl=US&ceid=US:en",
           "ok": true,
           "err": null
         }
