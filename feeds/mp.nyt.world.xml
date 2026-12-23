@@ -7,8 +7,8 @@
     <description></description>
     <language>en-us</language>
     <copyright>Copyright 2026 The New York Times Company</copyright>
-    <lastBuildDate>Tue, 22 Dec 2026 22:14:45 +0000</lastBuildDate>
-    <pubDate>Tue, 22 Dec 2026 21:47:44 +0000</pubDate>
+    <lastBuildDate>Wed, 23 Dec 2026 02:39:46 +0000</lastBuildDate>
+    <pubDate>Wed, 23 Dec 2026 02:33:02 +0000</pubDate>
     <image>
       <title>NYT &gt; World News</title>
       <url>https://static01.nyt.com/images/misc/NYT_logo_rss_250x40.png</url>
@@ -21,7 +21,7 @@
       <atom:link href="https://www.nytimes.com/2026/12/22/world/middleeast/netanyahu-undermine-eisenkot-government.html" rel="standout"></atom:link>
       <description>The former prime minister took his campaign to the American airwaves shortly before his successor, Gadi Eisenkot, was set to meet President Trump.</description>
       <dc:creator>Neil MacFarquhar and Ephrat Livni</dc:creator>
-      <pubDate>Tue, 22 Dec 2026 21:23:33 +0000</pubDate>
+      <pubDate>Tue, 22 Dec 2026 23:21:32 +0000</pubDate>
       <category domain="http://www.nytimes.com/namespaces/keywords/des">US and Israeli Attack on Iran (2026)</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/des">Demonstrations, Protests and Riots</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Eisenkot, Gadi</category>
@@ -56,7 +56,7 @@
       <atom:link href="https://www.nytimes.com/2026/12/22/world/europe/serbia-explosions-russia-drones.html" rel="standout"></atom:link>
       <description>The Dec. 12 explosions near Belgrade killed at least 20 people and injured over 1,700. Western intelligence officials said they appeared to be part of Moscow’s sabotage campaign in Europe.</description>
       <dc:creator>Michael Schwirtz and Julian E. Barnes</dc:creator>
-      <pubDate>Tue, 22 Dec 2026 19:28:04 +0000</pubDate>
+      <pubDate>Tue, 22 Dec 2026 19:28:05 +0000</pubDate>
       <category domain="http://www.nytimes.com/namespaces/keywords/des">Russian Invasion of Ukraine (2022)</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/des">Bombs and Explosives</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/des">Drones (Pilotless Planes)</category>
@@ -98,7 +98,7 @@
       <atom:link href="https://www.nytimes.com/2026/12/22/world/europe/iceland-polar-bears.html" rel="standout"></atom:link>
       <description>Polar bears are not native to Iceland, and sightings are rare. A conservation group said this pair may have drifted south from Greenland on an ice floe.</description>
       <dc:creator>Lynsey Chutel and Egill Bjarnason</dc:creator>
-      <pubDate>Tue, 22 Dec 2026 16:46:22 +0000</pubDate>
+      <pubDate>Tue, 22 Dec 2026 16:46:23 +0000</pubDate>
       <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Iceland</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/des">Polar Bears</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Polar Bears International</category>
@@ -363,9 +363,9 @@
     </item>
     <item>
       <title>Franco Freda, Neo-Fascist Behind 1969 Milan Bank Bombing, Dies at 85</title>
-      <link>https://www.nytimes.com/2026/12/22/world/europe/franco-freda-neo-fascist-behind-1969-milan-bank-bombing-dies-at-85.html</link>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/12/22/world/europe/franco-freda-neo-fascist-behind-1969-milan-bank-bombing-dies-at-85.html</guid>
-      <atom:link href="https://www.nytimes.com/2026/12/22/world/europe/franco-freda-neo-fascist-behind-1969-milan-bank-bombing-dies-at-85.html" rel="standout"></atom:link>
+      <link>https://www.nytimes.com/2026/12/22/world/europe/franco-freda-dead.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/12/22/world/europe/franco-freda-dead.html</guid>
+      <atom:link href="https://www.nytimes.com/2026/12/22/world/europe/franco-freda-dead.html" rel="standout"></atom:link>
       <description>In a 30-year journey through the courts, he was convicted and acquitted several times in the attack, which killed 17 people and injured 88.</description>
       <dc:creator>Adam Nossiter</dc:creator>
       <pubDate>Tue, 22 Dec 2026 18:08:41 +0000</pubDate>
@@ -450,7 +450,7 @@
       <atom:link href="https://www.nytimes.com/video/world/asia/100000011295555/india-farmer-suicide-drought-el-nino.html" rel="standout"></atom:link>
       <description>A record-breaking El Niño and the war in Iran have devastated farmers in India’s agricultural hub of Maharashtra, driving many into deep debt and a mental health crisis.</description>
       <dc:creator>Nailah Morgan, Ahmer Khan and Caroline Kim</dc:creator>
-      <pubDate>Tue, 22 Dec 2026 12:04:39 +0000</pubDate>
+      <pubDate>Wed, 23 Dec 2026 02:33:02 +0000</pubDate>
       <category domain="http://www.nytimes.com/namespaces/keywords/des">Drought</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/des">Mental Health and Disorders</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/des">Agriculture and Farming</category>
@@ -1169,26 +1169,6 @@
       <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/19/multimedia/19int-france-budget-01-vlbz/19int-france-budget-01-vlbz-mediumSquareAt3X-v2.jpg" width="1800"></media:content>
       <media:credit>Lou Benoist/Agence France-Presse — Getty Images</media:credit>
       <media:description>Prime Minister Sébastien Lecornu answered questions on Wednesday in Paris in France’s Senate after right-wing lawmakers left the room to protest the government’s proposed budget.</media:description>
-    </item>
-    <item>
-      <title>U.K. Court Suspends Wife’s Power of Attorney Over British Explorer Ranulph Fiennes</title>
-      <link>https://www.nytimes.com/2026/12/18/world/europe/ranulph-fiennes-uk.html</link>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/12/18/world/europe/ranulph-fiennes-uk.html</guid>
-      <atom:link href="https://www.nytimes.com/2026/12/18/world/europe/ranulph-fiennes-uk.html" rel="standout"></atom:link>
-      <description>Friends and relatives of Sir Ranulph Fiennes, 82, a national figure diagnosed with Parkinson’s, had accused his wife of concealing his whereabouts.</description>
-      <dc:creator>Zane Irwin and Sarah Lyall</dc:creator>
-      <pubDate>Mon, 21 Dec 2026 10:02:34 +0000</pubDate>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Fiennes, Ranulph</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Great Britain</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Adult Guardianships and Conservatorships</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Decisions and Verdicts</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Millington-Cotes, Louise</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Exploration and Explorers</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Parkinson&#39;s Disease</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Dementia</category>
-      <media:content height="1516" medium="image" url="https://static01.nyt.com/images/2026/12/18/multimedia/18int-uk-ranulph-fiennes-court-1-wmqf/18int-uk-ranulph-fiennes-court-1-wmqf-mediumSquareAt3X.jpg" width="1516"></media:content>
-      <media:credit>Jon Furniss/WireImage, via Getty Images</media:credit>
-      <media:description>The British explorer Sir Ranulph Fiennes and Louise Millington-Cotes in 2012.</media:description>
     </item>
   </channel>
 </rss>
