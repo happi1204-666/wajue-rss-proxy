@@ -7,10 +7,13 @@
   <sy:updatePeriod>hourly</sy:updatePeriod>
   <sy:updateFequency>4</sy:updateFequency>
   <sy:updateBase>2002-05-01T00:00:00Z</sy:updateBase>
-  <dc:date>2026-12-24T02:50:20Z</dc:date>
+  <dc:date>2026-12-24T09:49:24Z</dc:date>
   <image rdf:resource="https://rss.dw.com/images/DW-L-RGB_whitebg.png"/>
   <items>
    <rdf:Seq>
+    <rdf:li rdf:resource="https://www.dw.com/en/india-news-dense-fog-descends-over-new-delhi/live-80290669?maca=en-rss-en-all-1573-rdf"/>
+    <rdf:li rdf:resource="https://www.dw.com/en/germany-news-women-shoulder-more-work-over-christmas-holiday/live-80290454?maca=en-rss-en-all-1573-rdf"/>
+    <rdf:li rdf:resource="https://www.dw.com/en/us-china-extend-trade-truce-by-six-months-amid-ai-chip-tensions/a-80290366?maca=en-rss-en-all-1573-rdf"/>
     <rdf:li rdf:resource="https://www.dw.com/en/catherine-pollard-sworn-in-as-un-s-first-female-interim-leader/a-80290283?maca=en-rss-en-all-1573-rdf"/>
     <rdf:li rdf:resource="https://www.dw.com/en/steinmeier-german-democracy-stronger-than-some-believe/a-80287059?maca=en-rss-en-all-1573-rdf"/>
     <rdf:li rdf:resource="https://www.dw.com/en/ukraine-christmas-holiday-ceasefire-goes-into-effect/live-80289926?maca=en-rss-en-all-1573-rdf"/>
@@ -28,9 +31,6 @@
     <rdf:li rdf:resource="https://www.dw.com/en/germany-afd-hires-ex-criminal-in-state-justice-ministry-reports/live-80283642?maca=en-rss-en-all-1573-rdf"/>
     <rdf:li rdf:resource="https://www.dw.com/en/spending-christmas-alone-how-loneliness-affects-us/a-80280976?maca=en-rss-en-all-1573-rdf"/>
     <rdf:li rdf:resource="https://www.dw.com/en/india-bangladesh-ties-turn-icy-as-​sheikh-hasina-plans-return/live-80283622?maca=en-rss-en-all-1573-rdf"/>
-    <rdf:li rdf:resource="https://www.dw.com/en/clint-eastwood-hollywood-star-and-director-dies-at-96/a-80283173?maca=en-rss-en-all-1573-rdf"/>
-    <rdf:li rdf:resource="https://www.dw.com/en/kenya-ebola-outbreak-over-says-health-ministry/a-80283318?maca=en-rss-en-all-1573-rdf"/>
-    <rdf:li rdf:resource="https://www.dw.com/en/ukraine-russia-strikes-kyiv-ahead-of-christmas-ceasefire/a-80282545?maca=en-rss-en-all-1573-rdf"/>
     <rdf:li rdf:resource="https://www.dw.com/en/christmas-comes-early-for-spain-s-el-gordo-lottery-winners/a-80281974?maca=en-rss-en-all-1573-rdf"/>
     <rdf:li rdf:resource="https://www.dw.com/en/football-in-magdeburg-fan-protests-afd-cuts-and-a-bundesliga-dream/a-80269994?maca=en-rss-en-all-1573-rdf"/>
     <rdf:li rdf:resource="https://www.dw.com/en/many-times-many-ways-how-berlin-says-merry-christmas/a-80271164?maca=en-rss-en-all-1573-rdf"/>
@@ -150,6 +150,33 @@
   <title>DW</title>
   <description>News, Analysis and Service from Germany and Europe - in 30 Languages</description>
  </image>
+ <item rdf:about="https://www.dw.com/en/india-news-dense-fog-descends-over-new-delhi/live-80290669?maca=en-rss-en-all-1573-rdf">
+  <title>India news: Dense fog descends over New Delhi</title>
+  <link>https://www.dw.com/en/india-news-dense-fog-descends-over-new-delhi/live-80290669?maca=en-rss-en-all-1573-rdf</link>
+  <description>Dense fog to blanket over other states like Uttar Pradesh, Bihar, Punjab and Haryana too. Plus, Sheikh Hasina has reportedly signaled that she is hoping to return to Bangladesh by December 26th night.</description>
+  <dc:date>2026-12-24T08:36:00Z</dc:date>
+  <dc:subject>News</dc:subject>
+  <dc:language>en</dc:language>
+  <dwsyn:contentID>80290669</dwsyn:contentID>
+ </item>
+ <item rdf:about="https://www.dw.com/en/germany-news-women-shoulder-more-work-over-christmas-holiday/live-80290454?maca=en-rss-en-all-1573-rdf">
+  <title>Germany news: Women shoulder more work over Christmas holiday</title>
+  <link>https://www.dw.com/en/germany-news-women-shoulder-more-work-over-christmas-holiday/live-80290454?maca=en-rss-en-all-1573-rdf</link>
+  <description>Christmas is a time of gathering for friends and family, but research shows that a disproportionate amount of responsibility falls on women during the festive period. It can be a lonely time for many others too.</description>
+  <dc:date>2026-12-24T08:19:00Z</dc:date>
+  <dc:subject>News</dc:subject>
+  <dc:language>en</dc:language>
+  <dwsyn:contentID>80290454</dwsyn:contentID>
+ </item>
+ <item rdf:about="https://www.dw.com/en/us-china-extend-trade-truce-by-six-months-amid-ai-chip-tensions/a-80290366?maca=en-rss-en-all-1573-rdf">
+  <title>US, China extend trade truce by six months amid AI chip tensions</title>
+  <link>https://www.dw.com/en/us-china-extend-trade-truce-by-six-months-amid-ai-chip-tensions/a-80290366?maca=en-rss-en-all-1573-rdf</link>
+  <description>Trump has welcomed the extension of a fragile US-China trade truce. But with Washington seeking to restrict Beijing&apos;s access to advanced AI chips, the reprieve hangs by a thin thread.</description>
+  <dc:date>2026-12-24T03:37:00Z</dc:date>
+  <dc:subject>News</dc:subject>
+  <dc:language>en</dc:language>
+  <dwsyn:contentID>80290366</dwsyn:contentID>
+ </item>
  <item rdf:about="https://www.dw.com/en/catherine-pollard-sworn-in-as-un-s-first-female-interim-leader/a-80290283?maca=en-rss-en-all-1573-rdf">
   <title>Catherine Pollard sworn in as UN&apos;s first female interim leader</title>
   <link>https://www.dw.com/en/catherine-pollard-sworn-in-as-un-s-first-female-interim-leader/a-80290283?maca=en-rss-en-all-1573-rdf</link>
@@ -302,33 +329,6 @@
   <dc:subject>News</dc:subject>
   <dc:language>en</dc:language>
   <dwsyn:contentID>80283622</dwsyn:contentID>
- </item>
- <item rdf:about="https://www.dw.com/en/clint-eastwood-hollywood-star-and-director-dies-at-96/a-80283173?maca=en-rss-en-all-1573-rdf">
-  <title>Clint Eastwood, Hollywood star and director, dies at 96</title>
-  <link>https://www.dw.com/en/clint-eastwood-hollywood-star-and-director-dies-at-96/a-80283173?maca=en-rss-en-all-1573-rdf</link>
-  <description>Eastwood rose to fame as a spaghetti western star. The Oscar-winning actor and filmmaker continued directing until 2024.</description>
-  <dc:date>2026-12-23T07:57:00Z</dc:date>
-  <dc:subject>World</dc:subject>
-  <dc:language>en</dc:language>
-  <dwsyn:contentID>80283173</dwsyn:contentID>
- </item>
- <item rdf:about="https://www.dw.com/en/kenya-ebola-outbreak-over-says-health-ministry/a-80283318?maca=en-rss-en-all-1573-rdf">
-  <title>Kenya: Ebola outbreak over, says Health Ministry</title>
-  <link>https://www.dw.com/en/kenya-ebola-outbreak-over-says-health-ministry/a-80283318?maca=en-rss-en-all-1573-rdf</link>
-  <description>The countdown to Ebola-free status began when the last patient was discharged from the hospital on November 11. But the outbreak continues in DR Congo.</description>
-  <dc:date>2026-12-23T06:32:00Z</dc:date>
-  <dc:subject>News</dc:subject>
-  <dc:language>en</dc:language>
-  <dwsyn:contentID>80283318</dwsyn:contentID>
- </item>
- <item rdf:about="https://www.dw.com/en/ukraine-russia-strikes-kyiv-ahead-of-christmas-ceasefire/a-80282545?maca=en-rss-en-all-1573-rdf">
-  <title>Ukraine: Russia strikes Kyiv ahead of Christmas ceasefire</title>
-  <link>https://www.dw.com/en/ukraine-russia-strikes-kyiv-ahead-of-christmas-ceasefire/a-80282545?maca=en-rss-en-all-1573-rdf</link>
-  <description>At least two people were killed in Kyiv, and Russian attacks on the southern Ukrainian city of Zaporizhzhia killed seven people and wounded nine others. Russia confirmed it carried out a &quot;massive strike.&quot;</description>
-  <dc:date>2026-12-23T06:21:00Z</dc:date>
-  <dc:subject>News</dc:subject>
-  <dc:language>en</dc:language>
-  <dwsyn:contentID>80282545</dwsyn:contentID>
  </item>
  <item rdf:about="https://www.dw.com/en/christmas-comes-early-for-spain-s-el-gordo-lottery-winners/a-80281974?maca=en-rss-en-all-1573-rdf">
   <title>Christmas comes early for Spain&apos;s El Gordo lottery winners</title>
