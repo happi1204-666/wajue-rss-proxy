@@ -6,8 +6,8 @@
   <language>en</language>
   <description>Latest news from Euronews</description>
   <copyright>Euronews 2026</copyright>
-  <lastBuildDate>Wed, 23 Dec 2026 22:43:40 +0100</lastBuildDate>
-  <pubDate>Wed, 23 Dec 2026 22:43:40 +0100</pubDate>
+  <lastBuildDate>Wed, 23 Dec 2026 23:54:43 +0100</lastBuildDate>
+  <pubDate>Wed, 23 Dec 2026 23:54:43 +0100</pubDate>
   <ttl>30</ttl>
   <atom:link href="https://www.euronews.com/rss" rel="self" type="application/rss+xml"/>
   <image>
@@ -15,6 +15,20 @@
    <title>Latest News From Euronews | Euronews RSS</title>
    <link>https://www.euronews.com</link>
   </image>
+  <item>
+   <title>Finland: Final Christmas preparations are underway at Santa's Arctic home</title>
+   <link>https://www.euronews.com/video/2026/12/23/finland-final-christmas-preparations-are-underway-at-santas-arctic-home</link>
+   <guid>https://www.euronews.com/video/2026/12/23/finland-final-christmas-preparations-are-underway-at-santas-arctic-home</guid>
+   <pubDate>Wed, 23 Dec 2026 23:40:38 +0100</pubDate>
+   <description>Santa Claus is making his final preparations for his traditional Christmas Eve journey around the world. In the snow-covered landscapes of Rovaniemi, in Finnish Lapland, Father Christmas is feeding his reindeer and taking sleigh rides ahead of the big night.</description>
+  </item>
+  <item>
+   <title>Ukraine: Firefighters battle blaze at ICRC offices in Kyiv after Russian attack</title>
+   <link>https://www.euronews.com/video/2026/12/23/ukraine-firefighters-battle-blaze-at-icrc-offices-in-kyiv-after-russian-attack</link>
+   <guid>https://www.euronews.com/video/2026/12/23/ukraine-firefighters-battle-blaze-at-icrc-offices-in-kyiv-after-russian-attack</guid>
+   <pubDate>Wed, 23 Dec 2026 23:23:27 +0100</pubDate>
+   <description>Russian strikes killed at least 17 people across Ukraine and left more than 330,000 without power in Kyiv on Wednesday, hours before a US-brokered Christmas ceasefire. A Russian drone also struck the Red Cross offices in the capital, sparking a fire and slightly injuring one employee.</description>
+  </item>
   <item>
    <title>UN appoints Catherine Pollard as interim secretary-general</title>
    <link>https://www.euronews.com/2026/12/23/un-appoints-catherine-pollard-as-interim-secretary-general</link>
@@ -350,20 +364,6 @@
    <guid>https://www.euronews.com/2026/12/23/reusable-rockets-the-key-to-a-more-sustainable-space-industry-euronews-tech-talks</guid>
    <pubDate>Wed, 23 Dec 2026 09:00:44 +0100</pubDate>
    <description>Several companies, including the Norwegian start-up Space Lab, are developing reusable rockets to make access to space cheaper and more sustainable. But are reusable rockets really better for the environment?</description>
-  </item>
-  <item>
-   <title>Working across borders: What is labour mobility worth to Europe’s economy? </title>
-   <link>https://www.euronews.com/2026/12/23/working-across-borders-what-is-labour-mobility-worth-to-europes-economy</link>
-   <guid>https://www.euronews.com/2026/12/23/working-across-borders-what-is-labour-mobility-worth-to-europes-economy</guid>
-   <pubDate>Wed, 23 Dec 2026 09:00:05 +0100</pubDate>
-   <description>Europe wants to boost cross-border mobility because cross-border labour mobility remains low. This is costing the bloc's economy, especially as Europe's working-age population is expected to shrink by 13% by 2060.</description>
-  </item>
-  <item>
-   <title>Footage shows Ukrainian drone strike on bridge in Russian-occupied Kherson</title>
-   <link>https://www.euronews.com/video/2026/12/23/footage-shows-ukrainian-drone-strike-on-bridge-in-russian-occupied-kherson</link>
-   <guid>https://www.euronews.com/video/2026/12/23/footage-shows-ukrainian-drone-strike-on-bridge-in-russian-occupied-kherson</guid>
-   <pubDate>Wed, 23 Dec 2026 08:50:34 +0100</pubDate>
-   <description>Ukraine's military intelligence has released footage it says shows drones striking a road bridge connecting Henichesk to the Arabat Spit in Russian-occupied Kherson region. The attack took place on 21 December and reportedly left the crossing inoperable, halting traffic.</description>
   </item>
  </channel>
 </rss>

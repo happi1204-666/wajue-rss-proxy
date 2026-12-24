@@ -7,8 +7,8 @@
     <description></description>
     <language>en-us</language>
     <copyright>Copyright 2026 The New York Times Company</copyright>
-    <lastBuildDate>Wed, 23 Dec 2026 21:58:09 +0000</lastBuildDate>
-    <pubDate>Wed, 23 Dec 2026 20:43:07 +0000</pubDate>
+    <lastBuildDate>Thu, 24 Dec 2026 02:47:27 +0000</lastBuildDate>
+    <pubDate>Thu, 24 Dec 2026 02:24:32 +0000</pubDate>
     <image>
       <title>NYT &gt; World News</title>
       <url>https://static01.nyt.com/images/misc/NYT_logo_rss_250x40.png</url>
@@ -100,7 +100,7 @@
       <atom:link href="https://www.nytimes.com/2026/12/23/world/middleeast/eisenkot-israel-trump-mar-a-lago.html" rel="standout"></atom:link>
       <description>Prime Minister Gadi Eisenkot’s first face-to-face talks with President Trump showcased a different approach from that of his predecessor, Benjamin Netanyahu.</description>
       <dc:creator>Aaron Boxerman</dc:creator>
-      <pubDate>Wed, 23 Dec 2026 19:17:55 +0000</pubDate>
+      <pubDate>Thu, 24 Dec 2026 02:24:32 +0000</pubDate>
       <category domain="http://www.nytimes.com/namespaces/keywords/des">United States International Relations</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/des">International Relations</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/des">US and Israeli Attack on Iran (2026)</category>
@@ -126,7 +126,7 @@
       <atom:link href="https://www.nytimes.com/2026/12/23/world/americas/cuba-trump-castro-heir-oscar-perez-oliva.html" rel="standout"></atom:link>
       <description>With the Trump administration squeezing Cuba, its deputy prime minister has taken a central role and has been pushed as a potential future leader.</description>
       <dc:creator>Frances Robles</dc:creator>
-      <pubDate>Wed, 23 Dec 2026 18:41:29 +0000</pubDate>
+      <pubDate>Thu, 24 Dec 2026 01:09:32 +0000</pubDate>
       <category domain="http://www.nytimes.com/namespaces/keywords/des">Embargoes and Sanctions</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Castro, Fidel</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Castro, Raul</category>
@@ -292,6 +292,26 @@
       <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/22/multimedia/22int-india-foreigners-gbzl/22int-india-foreigners-gbzl-mediumSquareAt3X.jpg" width="1800"></media:content>
       <media:credit>Ritesh Shukla/Getty Images</media:credit>
       <media:description>A protest march in New Delhi in October. The Indian government has previously used its broad authority over immigration to strip critics of visas.</media:description>
+    </item>
+    <item>
+      <title>Trump Administration Pulls the Visas of Several Guatemalan Politicians</title>
+      <link>https://www.nytimes.com/2026/12/23/world/americas/guatemalan-politicians-visas-us.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/12/23/world/americas/guatemalan-politicians-visas-us.html</guid>
+      <atom:link href="https://www.nytimes.com/2026/12/23/world/americas/guatemalan-politicians-visas-us.html" rel="standout"></atom:link>
+      <description>On Wednesday, the State Department announced the visa revocations of 20 politicians, including four hopefuls for the 2027 presidential elections.</description>
+      <dc:creator>James Wagner and Jody García</dc:creator>
+      <pubDate>Thu, 24 Dec 2026 01:19:47 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Guatemala</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">United States International Relations</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Visas</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Elections</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Torres, Sandra (1955- )</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Politics and Government</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">State Department</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Corruption (Institutional)</category>
+      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/23/multimedia/23int-guatemala-visas-btlc/23int-guatemala-visas-btlc-mediumSquareAt3X.jpg" width="1800"></media:content>
+      <media:credit>Daniele Volpe for The New York Times</media:credit>
+      <media:description>Sandra Torres, a former Guatemalan first lady, was the most prominent political figure denied a visa on Wednesday.</media:description>
     </item>
     <item>
       <title>10 Historic Days</title>
@@ -651,23 +671,23 @@
       <description>The Trump administration and the Republican-controlled Congress narrowed eligibility rules for Medicare and Medicaid, leaving longtime beneficiaries without access to care.</description>
       <dc:creator>Reed Abelson and Tara Siegel Bernard</dc:creator>
       <pubDate>Tue, 22 Dec 2026 19:28:12 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Trump, Donald J</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/des">Health Insurance and Managed Care</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Medicare</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/des">Medicaid</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Immigration and Emigration</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Asylum, Right of</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Refugees and Displaced Persons</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/des">United States Politics and Government</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/des">Elderly</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/des">Social Security (US)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Medicare</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/des">Disabilities</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/des">Law and Legislation</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Refugees and Displaced Persons</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Haitian-Americans</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Regulation and Deregulation of Industry</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Congressional Budget Office</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Democratic Party</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">KFF (Nonprofit)</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Social Security Administration</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Trump, Donald J</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Vance, J D</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Citizenship and Naturalization</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">One Big Beautiful Bill Act (2025)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Patient Protection and Affordable Care Act (2010)</category>
       <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/17/multimedia/00biz-immigration-qklc/00biz-immigration-qklc-mediumSquareAt3X.jpg" width="1800"></media:content>
       <media:credit>Mark Abramson for The New York Times</media:credit>
       <media:description>Alfonso, who has temporary protected status as an immigrant from El Salvador, was a welder who now has pulmonary fibrosis along with other conditions. He no longer qualifies for benefits under new eligibility rules. </media:description>
