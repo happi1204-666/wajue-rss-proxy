@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T22:05:50Z",
+  "updated": "2026-12-25T02:42:03Z",
   "status": {
     "gl.nhk": {
       "ok": true,
@@ -10,22 +10,22 @@
         {
           "url": "https://www3.nhk.or.jp/nhkworld/en/news/rss/news.xml",
           "ok": false,
-          "err": "HTTPError: HTTP Error 404: Not Found"
+          "err": "HTTPError: HTTP Error 403: Forbidden"
         },
         {
           "url": "https://www3.nhk.or.jp/nhkworld/en/news/rss/",
           "ok": false,
-          "err": "HTTPError: HTTP Error 404: Not Found"
+          "err": "HTTPError: HTTP Error 403: Forbidden"
         },
         {
           "url": "https://www3.nhk.or.jp/nhkworld/en/news/rss/top.xml",
           "ok": false,
-          "err": "HTTPError: HTTP Error 404: Not Found"
+          "err": "HTTPError: HTTP Error 403: Forbidden"
         },
         {
           "url": "https://www.nhk.or.jp/rss/english/news.rdf",
           "ok": false,
-          "err": "HTTPError: HTTP Error 404: Not Found"
+          "err": "HTTPError: HTTP Error 403: Forbidden"
         },
         {
           "url": "https://feeds.nhk.or.jp/nhkworld/en/news/rss",

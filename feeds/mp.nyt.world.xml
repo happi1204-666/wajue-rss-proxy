@@ -7,8 +7,8 @@
     <description></description>
     <language>en-us</language>
     <copyright>Copyright 2026 The New York Times Company</copyright>
-    <lastBuildDate>Thu, 24 Dec 2026 22:03:33 +0000</lastBuildDate>
-    <pubDate>Thu, 24 Dec 2026 21:34:41 +0000</pubDate>
+    <lastBuildDate>Fri, 25 Dec 2026 02:40:58 +0000</lastBuildDate>
+    <pubDate>Fri, 25 Dec 2026 02:39:19 +0000</pubDate>
     <image>
       <title>NYT &gt; World News</title>
       <url>https://static01.nyt.com/images/misc/NYT_logo_rss_250x40.png</url>
@@ -37,7 +37,7 @@
       <atom:link href="https://www.nytimes.com/2026/12/24/world/africa/un-deportations.html" rel="standout"></atom:link>
       <description>Immigrants deported from the United States say the United Nations migration agency pressured them to return to the very countries they had fled.</description>
       <dc:creator>Megha Rajagopalan, Edward Wong and Emiliano Rodríguez Mega</dc:creator>
-      <pubDate>Thu, 24 Dec 2026 10:00:51 +0000</pubDate>
+      <pubDate>Thu, 24 Dec 2026 23:06:11 +0000</pubDate>
       <category domain="http://www.nytimes.com/namespaces/keywords/des">Third-Country Deportation</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/des">Deportation</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/des">Illegal Immigration</category>
@@ -85,7 +85,7 @@
       <atom:link href="https://www.nytimes.com/2026/12/24/world/middleeast/wars-dual-use-targets-civilians.html" rel="standout"></atom:link>
       <description>Decades-old laws to protect civilian life are circumvented as belligerents widen the definition of “dual use” targets, which might also have a military role.</description>
       <dc:creator>Neil MacFarquhar</dc:creator>
-      <pubDate>Thu, 24 Dec 2026 14:43:45 +0000</pubDate>
+      <pubDate>Thu, 24 Dec 2026 22:27:55 +0000</pubDate>
       <category domain="http://www.nytimes.com/namespaces/keywords/des">War and Armed Conflicts</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/des">Civilian Casualties</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/des">Infrastructure (Public Works)</category>
@@ -328,6 +328,24 @@
       <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/23/multimedia/23int-cuba-castro-gtlz/23int-cuba-castro-gtlz-mediumSquareAt3X.jpg" width="1800"></media:content>
       <media:credit>Ramon Espinosa/Associated Press</media:credit>
       <media:description>Oscar Perez-Oliva Fraga, right, walks past an image of Fidel Castro in Havana earlier this year.</media:description>
+    </item>
+    <item>
+      <title>Pope Calls for Peace During Christmas Eve Mass</title>
+      <link>https://www.nytimes.com/2026/12/24/world/europe/pope-leo-christmas-eve-mass.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/12/24/world/europe/pope-leo-christmas-eve-mass.html</guid>
+      <atom:link href="https://www.nytimes.com/2026/12/24/world/europe/pope-leo-christmas-eve-mass.html" rel="standout"></atom:link>
+      <description>Pope Leo XIV addressed the faithful at St. Peter’s Basilica and expressed hope that the “peace of Christmas” could spread across the world.</description>
+      <dc:creator>Ishani Desai</dc:creator>
+      <pubDate>Fri, 25 Dec 2026 01:34:37 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Popes</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Christmas</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Roman Catholic Church</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Leo XIV</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Rome (Italy)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Vatican City</category>
+      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/24/multimedia/24xp-pope-speech-qbvl/24xp-pope-speech-qbvl-mediumSquareAt3X.jpg" width="1800"></media:content>
+      <media:credit>Alessandra Tarantino/Associated Press</media:credit>
+      <media:description>“On this holy night, it is so beautiful that we can all celebrate our faith together,” Pope Leo XIV said, in Italian, at the Christmas Eve Mass at the Vatican on Thursday.</media:description>
     </item>
     <item>
       <title>The Big Climate Stories You May Have Missed</title>
@@ -1009,7 +1027,7 @@
       <atom:link href="https://www.nytimes.com/2026/12/21/world/europe/sture-bergwall-dead.html" rel="standout"></atom:link>
       <description>He was said to be Sweden’s most notorious serial killer. But in 2008, he revealed an even more unsettling truth. He has died at 76.</description>
       <dc:creator>Clay Risen</dc:creator>
-      <pubDate>Tue, 22 Dec 2026 16:21:33 +0000</pubDate>
+      <pubDate>Tue, 22 Dec 2026 16:21:34 +0000</pubDate>
       <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Bergwall, Sture (1950-2026)</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/des">Deaths (Obituaries)</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/des">Mental Health and Disorders</category>
@@ -1082,25 +1100,6 @@
       <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/21/multimedia/21int-israel-protests-001-bzfk/21int-israel-protests-001-bzfk-mediumSquareAt3X.jpg" width="1800"></media:content>
       <media:credit>Pool photo by Ilia Yefimovich</media:credit>
       <media:description>Israel’s deputy prime minister and minister of public security, Yair Golan, arrives for a cabinet meeting at Prime Minister Gadi Eisenkot’s office in Jerusalem on Sunday.</media:description>
-    </item>
-    <item>
-      <title>Philip Young Sentenced to Life in Prison for Drugging and Raping Wife With Other Men</title>
-      <link>https://www.nytimes.com/2026/12/21/world/europe/uk-drug-rape-sentencing-joanne-young.html</link>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/12/21/world/europe/uk-drug-rape-sentencing-joanne-young.html</guid>
-      <atom:link href="https://www.nytimes.com/2026/12/21/world/europe/uk-drug-rape-sentencing-joanne-young.html" rel="standout"></atom:link>
-      <description>Philip Young, who invited men to sexually assault his unconscious wife, will serve at least 24 years, a judge ruled. The case echoed that of Gisèle Pelicot in France.</description>
-      <dc:creator>Michael D. Shear</dc:creator>
-      <pubDate>Tue, 22 Dec 2026 11:25:32 +0000</pubDate>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Sex Crimes</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Sentences (Criminal)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Great Britain</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Young, Joanne K L (1977- )</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Young, Philip J F (1976- )</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">England</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Domestic Violence</category>
-      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/21/multimedia/21int-uk-drug-rape-sentencing-04-hbvm/21int-uk-drug-rape-sentencing-04-hbvm-mediumSquareAt3X.jpg" width="1800"></media:content>
-      <media:credit>Leon Neal/Getty Images</media:credit>
-      <media:description>Joanne Young, who was drugged and raped by her former husband, speaking outside a court in Winchester, England, on Monday. Her former husband, who also invited men to sexually assault her, was sentenced to life in prison.</media:description>
     </item>
   </channel>
 </rss>
