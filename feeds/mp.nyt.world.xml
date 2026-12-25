@@ -7,13 +7,31 @@
     <description></description>
     <language>en-us</language>
     <copyright>Copyright 2026 The New York Times Company</copyright>
-    <lastBuildDate>Fri, 25 Dec 2026 17:01:45 +0000</lastBuildDate>
-    <pubDate>Fri, 25 Dec 2026 16:40:18 +0000</pubDate>
+    <lastBuildDate>Fri, 25 Dec 2026 21:58:48 +0000</lastBuildDate>
+    <pubDate>Fri, 25 Dec 2026 19:26:08 +0000</pubDate>
     <image>
       <title>NYT &gt; World News</title>
       <url>https://static01.nyt.com/images/misc/NYT_logo_rss_250x40.png</url>
       <link>https://www.nytimes.com/section/world</link>
     </image>
+    <item>
+      <title>King Charles Warns of A.I. Dangers in Christmas Address</title>
+      <link>https://www.nytimes.com/2026/12/25/world/europe/king-charles-christmas-message.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/12/25/world/europe/king-charles-christmas-message.html</guid>
+      <atom:link href="https://www.nytimes.com/2026/12/25/world/europe/king-charles-christmas-message.html" rel="standout"></atom:link>
+      <description>The British monarch, in an eight-minute speech, said that technology should never “eclipse the brightest flame of all, that light of humanity within us.”</description>
+      <dc:creator>Michael D. Shear</dc:creator>
+      <pubDate>Fri, 25 Dec 2026 19:26:08 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Charles III, King of the United Kingdom</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Great Britain</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Royal Families</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Artificial Intelligence</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Christmas</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Speeches and Statements</category>
+      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/25/multimedia/25int-uk-king-message-tlkh/25int-uk-king-message-tlkh-mediumSquareAt3X.jpg" width="1800"></media:content>
+      <media:credit>Pool photo by Aaron Chown</media:credit>
+      <media:description>King Charles III on Wednesday, when he recorded his Christmas message.</media:description>
+    </item>
     <item>
       <title>Finland Says Downed Object Was ‘Likely’ a Russian Cruise Missile</title>
       <link>https://www.nytimes.com/2026/12/25/world/europe/finland-russia-stubb-missile.html</link>
@@ -21,7 +39,7 @@
       <atom:link href="https://www.nytimes.com/2026/12/25/world/europe/finland-russia-stubb-missile.html" rel="standout"></atom:link>
       <description>President Alexander Stubb said this did not seem to be a deliberate attack. It was not the first time the Russia-Ukraine war has spilled over into other countries.</description>
       <dc:creator>Cassandra Vinograd</dc:creator>
-      <pubDate>Fri, 25 Dec 2026 16:17:26 +0000</pubDate>
+      <pubDate>Fri, 25 Dec 2026 17:47:16 +0000</pubDate>
       <category domain="http://www.nytimes.com/namespaces/keywords/des">Russian Invasion of Ukraine (2022)</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">European Union</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Europe</category>
@@ -31,7 +49,7 @@
       <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Ukraine</category>
       <media:content height="1667" medium="image" url="https://static01.nyt.com/images/2026/12/25/multimedia/25int-finland-missile-01-fbhc/25int-finland-missile-01-fbhc-mediumSquareAt3X.jpg" width="1667"></media:content>
       <media:credit>Jorma Karkkainen/Lehtikuva, Via Reuters</media:credit>
-      <media:description>Police near where the Finnish Air Force intercepted what President Alexander Stubb of Finland said on Friday was “likely” a Russian cruise missile.</media:description>
+      <media:description>The police near where the Finnish Air Force intercepted what President Alexander Stubb of Finland said on Friday was “likely” a Russian cruise missile.</media:description>
     </item>
     <item>
       <title>The Priest Who Became a D.J.</title>
@@ -87,9 +105,7 @@
       <category domain="http://www.nytimes.com/namespaces/keywords/des">Russian Invasion of Ukraine (2022)</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/des">Politics and Government</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/des">International Relations</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Elections</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/des">Defense and Military Forces</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Explosions (Accidental)</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/des">Deaths (Fatalities)</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">European Union</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Putin, Vladimir V</category>
@@ -99,6 +115,9 @@
       <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Transnistria (Moldova)</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Azerbaijan</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Nagorno-Karabakh</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Pashinyan, Nikol</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Bombs and Explosives</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Sabotage (Crime)</category>
       <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/25/multimedia/25in-russia-new-cpzh/25in-russia-new-cpzh-mediumSquareAt3X.jpg" width="1800"></media:content>
       <media:credit>Djordje Kostic/Agence France-Presse — Getty Images</media:credit>
       <media:description>The aftermath of the blasts at the Prva Iskra explosives factory in Baric, Serbia, on Dec. 13.</media:description>
@@ -303,33 +322,6 @@
       <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Chuquicamata (Chile)</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Atacama Desert</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Chile</category>
-    </item>
-    <item>
-      <title>How Trump Found a U.N. Partner for His Deportation Campaign</title>
-      <link>https://www.nytimes.com/2026/12/24/world/africa/un-deportations.html</link>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/12/24/world/africa/un-deportations.html</guid>
-      <atom:link href="https://www.nytimes.com/2026/12/24/world/africa/un-deportations.html" rel="standout"></atom:link>
-      <description>Immigrants deported from the United States say the United Nations migration agency pressured them to return to the very countries they had fled.</description>
-      <dc:creator>Megha Rajagopalan, Edward Wong and Emiliano Rodríguez Mega</dc:creator>
-      <pubDate>Thu, 24 Dec 2026 23:06:11 +0000</pubDate>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Third-Country Deportation</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Deportation</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Illegal Immigration</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">United States Politics and Government</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Refugees and Displaced Persons</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Asylum, Right of</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">International Organization for Migration</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Physicians for Human Rights</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Trump, Donald J</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">United Nations</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Central African Republic</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Cameroon</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Congo, Democratic Republic of (Congo-Kinshasa)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Panama</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Claver-Carone, Mauricio J</category>
-      <media:content height="1801" medium="image" url="https://static01.nyt.com/images/2026/12/14/multimedia/00int-deportations-01-pvtj/00int-deportations-01-pvtj-mediumSquareAt3X.jpg" width="1800"></media:content>
-      <media:credit>Dave Sanders for The New York Times</media:credit>
-      <media:description>President Trump at the United Nations General Assembly in September. Deportees told The New York Times that U.N. migration officials pressured them to return to their home countries.</media:description>
     </item>
     <item>
       <title>Photos: Christmas Celebrations Around the World</title>
@@ -539,6 +531,33 @@
       <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/23/multimedia/23xp-mosaic1/23xp-mosaic1-mediumSquareAt3X.jpg" width="1800"></media:content>
       <media:credit>Greek Ministry of Culture</media:credit>
       <media:description>A mosaic from the mid-fourth century B.C., made of thousands of tiny pebbles, was uncovered by archaeologists at Mieza in northern Greece.</media:description>
+    </item>
+    <item>
+      <title>How Trump Found a U.N. Partner for His Deportation Campaign</title>
+      <link>https://www.nytimes.com/2026/12/24/world/africa/un-deportations.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/12/24/world/africa/un-deportations.html</guid>
+      <atom:link href="https://www.nytimes.com/2026/12/24/world/africa/un-deportations.html" rel="standout"></atom:link>
+      <description>Immigrants deported from the United States say the United Nations migration agency pressured them to return to the very countries they had fled.</description>
+      <dc:creator>Megha Rajagopalan, Edward Wong and Emiliano Rodríguez Mega</dc:creator>
+      <pubDate>Thu, 24 Dec 2026 23:06:11 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Third-Country Deportation</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Deportation</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Illegal Immigration</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">United States Politics and Government</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Refugees and Displaced Persons</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Asylum, Right of</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">International Organization for Migration</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Physicians for Human Rights</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Trump, Donald J</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">United Nations</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Central African Republic</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Cameroon</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Congo, Democratic Republic of (Congo-Kinshasa)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Panama</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Claver-Carone, Mauricio J</category>
+      <media:content height="1801" medium="image" url="https://static01.nyt.com/images/2026/12/14/multimedia/00int-deportations-01-pvtj/00int-deportations-01-pvtj-mediumSquareAt3X.jpg" width="1800"></media:content>
+      <media:credit>Dave Sanders for The New York Times</media:credit>
+      <media:description>President Trump at the United Nations General Assembly in September. Deportees told The New York Times that U.N. migration officials pressured them to return to their home countries.</media:description>
     </item>
     <item>
       <title>The American Executive Behind Crave, Canada’s ‘Heated Rivalry’ Streamer</title>
@@ -1119,44 +1138,6 @@
       <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/22/world/22china-virus/22china-virus-mediumSquareAt3X.jpg" width="1800"></media:content>
       <media:credit>VCG, via Getty Images</media:credit>
       <media:description>Three cases of Middle East Respiratory Syndrome, known more commonly as MERS, were confirmed in Urumqi, the capital of Xinjiang, China, on Thursday.</media:description>
-    </item>
-    <item>
-      <title>Judge Issues Arrest Warrants Over 2020 Beirut Port Explosion</title>
-      <link>https://www.nytimes.com/2026/12/22/world/middleeast/lebanon-beirut-port-explosion-2020-arrest-warrants.html</link>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/12/22/world/middleeast/lebanon-beirut-port-explosion-2020-arrest-warrants.html</guid>
-      <atom:link href="https://www.nytimes.com/2026/12/22/world/middleeast/lebanon-beirut-port-explosion-2020-arrest-warrants.html" rel="standout"></atom:link>
-      <description>The decision, years after an explosion that killed over 200 people, came despite sustained political pressure that has threatened to delay the investigation.</description>
-      <dc:creator>Hwaida Saad and Abdi Latif Dahir</dc:creator>
-      <pubDate>Tue, 22 Dec 2026 13:26:38 +0000</pubDate>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Beirut, Lebanon, Explosions (2020)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Lebanon</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Salam, Nawaf</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Beirut (Lebanon)</category>
-      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/22/multimedia/22beirut-port-swap-wfhl/22beirut-port-swap-wfhl-mediumSquareAt3X.jpg" width="1800"></media:content>
-      <media:credit>Hussein Malla/Associated Press</media:credit>
-      <media:description>A deadly explosion at the port in Beirut, Lebanon, in August 2020 leveled buildings and scarred neighborhoods across the city. </media:description>
-    </item>
-    <item>
-      <title>For First Time Since 1940s, Steelworks in Ukrainian City Go Cold</title>
-      <link>https://www.nytimes.com/2026/12/22/world/europe/ukraine-steel-kryvyi-rih.html</link>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/12/22/world/europe/ukraine-steel-kryvyi-rih.html</guid>
-      <atom:link href="https://www.nytimes.com/2026/12/22/world/europe/ukraine-steel-kryvyi-rih.html" rel="standout"></atom:link>
-      <description>The hometown of President Volodymyr Zelensky is preparing for the potential loss of thousands of jobs at a plant that has become a target for Russia’s economic warfare.</description>
-      <dc:creator>Andrew E. Kramer and David Guttenfelder</dc:creator>
-      <pubDate>Tue, 22 Dec 2026 13:04:17 +0000</pubDate>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Russian Invasion of Ukraine (2022)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Steel and Iron</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Layoffs and Job Reductions</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Factories and Manufacturing</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Mines and Mining</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Labor and Jobs</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Economic Conditions and Trends</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">ArcelorMittal SA</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Metinvest Holding LLC</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Zelensky, Volodymyr</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Kryvyi Rih (Ukraine)</category>
-      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/22/multimedia/22ukraine-steel-01-jczq/22ukraine-steel-01-jczq-mediumSquareAt3X.jpg" width="1800"></media:content>
-      <media:description>Employees of Metinvest, an international steel and mining group, inside the company’s processing plant in Kryvyi Rih, Ukraine, last month. </media:description>
     </item>
   </channel>
 </rss>
