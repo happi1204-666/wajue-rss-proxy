@@ -7,8 +7,8 @@
     <description></description>
     <language>en-us</language>
     <copyright>Copyright 2026 The New York Times Company</copyright>
-    <lastBuildDate>Fri, 25 Dec 2026 21:58:48 +0000</lastBuildDate>
-    <pubDate>Fri, 25 Dec 2026 19:26:08 +0000</pubDate>
+    <lastBuildDate>Sat, 26 Dec 2026 02:25:00 +0000</lastBuildDate>
+    <pubDate>Sat, 26 Dec 2026 00:15:15 +0000</pubDate>
     <image>
       <title>NYT &gt; World News</title>
       <url>https://static01.nyt.com/images/misc/NYT_logo_rss_250x40.png</url>
@@ -47,8 +47,8 @@
       <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Moscow (Russia)</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Russia</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Ukraine</category>
-      <media:content height="1667" medium="image" url="https://static01.nyt.com/images/2026/12/25/multimedia/25int-finland-missile-01-fbhc/25int-finland-missile-01-fbhc-mediumSquareAt3X.jpg" width="1667"></media:content>
-      <media:credit>Jorma Karkkainen/Lehtikuva, Via Reuters</media:credit>
+      <media:content height="1364" medium="image" url="https://static01.nyt.com/images/2026/12/25/multimedia/25int-finland-missile-01-fbhc/25int-finland-missile-01-fbhc-mediumSquareAt3X-v2.jpg" width="1363"></media:content>
+      <media:credit>Jorma Karkkainen/Lehtikuva, via Reuters</media:credit>
       <media:description>The police near where the Finnish Air Force intercepted what President Alexander Stubb of Finland said on Friday was “likely” a Russian cruise missile.</media:description>
     </item>
     <item>
@@ -199,7 +199,7 @@
       <atom:link href="https://www.nytimes.com/2026/12/25/world/americas/mexico-narco-auction.html" rel="standout"></atom:link>
       <description>The Mexican government put nearly 1,800 vehicles and 50 properties up for sale just before the holidays. People came to buy everything from motorcycles to office buildings.</description>
       <dc:creator>James Wagner and Luis Antonio Rojas</dc:creator>
-      <pubDate>Fri, 25 Dec 2026 10:01:01 +0000</pubDate>
+      <pubDate>Fri, 25 Dec 2026 10:01:02 +0000</pubDate>
       <category domain="http://www.nytimes.com/namespaces/keywords/des">Auctions</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/des">Travel and Vacations</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Jalisco New Generation Cartel</category>
@@ -324,13 +324,34 @@
       <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Chile</category>
     </item>
     <item>
+      <title>At Least 19 Killed During Christmas Day Stampede in Nigeria</title>
+      <link>https://www.nytimes.com/2026/12/25/world/africa/nigeria-christmas-day-stampede.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/12/25/world/africa/nigeria-christmas-day-stampede.html</guid>
+      <atom:link href="https://www.nytimes.com/2026/12/25/world/africa/nigeria-christmas-day-stampede.html" rel="standout"></atom:link>
+      <description>The police said they were investigating what set off the stampede after a large crowd gathered in the city of Calabar expecting to receive food and Christmas Day packages.</description>
+      <dc:creator>Yonette Joseph</dc:creator>
+      <pubDate>Fri, 25 Dec 2026 23:55:27 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Nigeria</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Stampedes</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Deaths (Fatalities)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Food Insecurity</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Humanitarian Aid</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Shortages</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Tinubu, Bola Ahmed</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Amnesty International</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">City Boy Movement</category>
+      <media:content height="1024" medium="image" url="https://static01.nyt.com/images/2026/12/25/multimedia/25int-nigeria-1-pvfk/25int-nigeria-1-pvfk-mediumSquareAt3X.jpg" width="1024"></media:content>
+      <media:credit>Eitokpah A. Sunday, via Reuters</media:credit>
+      <media:description>A still image made from a video posted on social media showing people at the site of a deadly stampede where residents had gathered for an expected food drive in Calabar, Nigeria.</media:description>
+    </item>
+    <item>
       <title>Photos: Christmas Celebrations Around the World</title>
       <link>https://www.nytimes.com/2026/12/25/world/americas/christmas-2026-world-photos.html</link>
       <guid isPermaLink="true">https://www.nytimes.com/2026/12/25/world/americas/christmas-2026-world-photos.html</guid>
       <atom:link href="https://www.nytimes.com/2026/12/25/world/americas/christmas-2026-world-photos.html" rel="standout"></atom:link>
       <description>The holiday is celebrated with Masses and vigils, get-togethers and appearances from Santa.</description>
       <dc:creator>Keith Bedford</dc:creator>
-      <pubDate>Fri, 25 Dec 2026 15:09:59 +0000</pubDate>
+      <pubDate>Fri, 25 Dec 2026 22:14:02 +0000</pubDate>
       <category domain="http://www.nytimes.com/namespaces/keywords/des">Christmas</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">United States</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Africa</category>
@@ -349,9 +370,9 @@
       <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Potomac River</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Pakistan</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/des">internal-eafs</category>
-      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/25/multimedia/25xp-christmas-in-photos-hlqc/25xp-christmas-in-photos-hlqc-mediumSquareAt3X.jpg" width="1800"></media:content>
-      <media:credit>Hussein Malla/Associated Press</media:credit>
-      <media:description>Fireworks in Beirut, Lebanon, on Thursday were part of a ceremony for the relighting of a Christmas tree that was burned during Hezbollah protests.</media:description>
+      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/25/multimedia/25xp-christmas-in-photos-02-vltk/25xp-christmas-in-photos-02-vltk-mediumSquareAt3X.jpg" width="1800"></media:content>
+      <media:credit>Vladislav Nekrasov/Reuters</media:credit>
+      <media:description>Gathering for the lighting of the city’s main Christmas tree in Krasnoyarsk, Russia.</media:description>
     </item>
     <item>
       <title>What Nepal’s Flood Survivors Need to Rebuild</title>
@@ -433,7 +454,7 @@
       <atom:link href="https://www.nytimes.com/2026/12/24/world/middleeast/wars-dual-use-targets-civilians.html" rel="standout"></atom:link>
       <description>Decades-old laws to protect civilian life are circumvented as belligerents widen the definition of “dual use” targets, which might also have a military role.</description>
       <dc:creator>Neil MacFarquhar</dc:creator>
-      <pubDate>Thu, 24 Dec 2026 22:27:55 +0000</pubDate>
+      <pubDate>Fri, 25 Dec 2026 22:30:54 +0000</pubDate>
       <category domain="http://www.nytimes.com/namespaces/keywords/des">War and Armed Conflicts</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/des">Civilian Casualties</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/des">Infrastructure (Public Works)</category>
@@ -1043,7 +1064,7 @@
       <atom:link href="https://www.nytimes.com/2026/12/22/world/europe/franco-freda-dead.html" rel="standout"></atom:link>
       <description>In a 30-year journey through the courts, he was convicted and acquitted several times in the attack, which killed 17 people and injured 88.</description>
       <dc:creator>Adam Nossiter</dc:creator>
-      <pubDate>Tue, 22 Dec 2026 18:08:41 +0000</pubDate>
+      <pubDate>Sat, 26 Dec 2026 00:15:15 +0000</pubDate>
       <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Freda, Franco (1941-2026)</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/des">Terrorism</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/des">Demonstrations, Protests and Riots</category>
@@ -1119,25 +1140,6 @@
       <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/22/multimedia/22int-india-foreigners-gbzl/22int-india-foreigners-gbzl-mediumSquareAt3X.jpg" width="1800"></media:content>
       <media:credit>Ritesh Shukla/Getty Images</media:credit>
       <media:description>A protest march in New Delhi in October. The Indian government has previously used its broad authority over immigration to strip critics of visas.</media:description>
-    </item>
-    <item>
-      <title>What to Know About the Mysterious New MERS Cases in China</title>
-      <link>https://www.nytimes.com/2026/12/22/world/asia/mers-cases-china-symptoms-virus.html</link>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/12/22/world/asia/mers-cases-china-symptoms-virus.html</guid>
-      <atom:link href="https://www.nytimes.com/2026/12/22/world/asia/mers-cases-china-symptoms-virus.html" rel="standout"></atom:link>
-      <description>Officials are investigating how three cases of the Middle East Respiratory Syndrome emerged in the country’s northwest, killing one person and sickening two others.</description>
-      <dc:creator>Lily Kuo</dc:creator>
-      <pubDate>Wed, 23 Dec 2026 15:10:19 +0000</pubDate>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">China</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">MERS (Middle East Respiratory Syndrome)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Disease Rates</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Deaths (Fatalities)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Urumqi (China)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Xinjiang (China)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">World Health Organization</category>
-      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/22/world/22china-virus/22china-virus-mediumSquareAt3X.jpg" width="1800"></media:content>
-      <media:credit>VCG, via Getty Images</media:credit>
-      <media:description>Three cases of Middle East Respiratory Syndrome, known more commonly as MERS, were confirmed in Urumqi, the capital of Xinjiang, China, on Thursday.</media:description>
     </item>
   </channel>
 </rss>
