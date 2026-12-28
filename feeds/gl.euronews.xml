@@ -6,8 +6,8 @@
   <language>en</language>
   <description>Latest news from Euronews</description>
   <copyright>Euronews 2026</copyright>
-  <lastBuildDate>Sun, 27 Dec 2026 22:05:23 +0100</lastBuildDate>
-  <pubDate>Sun, 27 Dec 2026 22:05:23 +0100</pubDate>
+  <lastBuildDate>Sun, 27 Dec 2026 22:17:24 +0100</lastBuildDate>
+  <pubDate>Sun, 27 Dec 2026 22:17:24 +0100</pubDate>
   <ttl>30</ttl>
   <atom:link href="https://www.euronews.com/rss" rel="self" type="application/rss+xml"/>
   <image>
@@ -15,6 +15,13 @@
    <title>Latest News From Euronews | Euronews RSS</title>
    <link>https://www.euronews.com</link>
   </image>
+  <item>
+   <title>Trump plans to ban money transfers from US to Somalia over alleged links to terrorism</title>
+   <link>https://www.euronews.com/2026/12/27/trump-plans-to-ban-money-transfers-from-us-to-somalia-over-alleged-links-to-terrorism</link>
+   <guid>https://www.euronews.com/2026/12/27/trump-plans-to-ban-money-transfers-from-us-to-somalia-over-alleged-links-to-terrorism</guid>
+   <pubDate>Sun, 27 Dec 2026 22:17:24 +0100</pubDate>
+   <description>The US president claimed money sent home by Somali immigrants routinely reaches criminals and terrorist groups, announcing plans to block the transfers on national security grounds.</description>
+  </item>
   <item>
    <title>Serbia's student-backed Radomir Saičić claims decisive election victory</title>
    <link>https://www.euronews.com/2026/12/27/serbias-student-backed-radomir-saicic-claims-decisive-election-victory</link>
@@ -357,13 +364,6 @@
    <guid>https://www.euronews.com/2026/12/26/pro-reunification-parties-agree-to-form-new-government-in-northern-cyprus</guid>
    <pubDate>Sat, 26 Dec 2026 10:11:16 +0100</pubDate>
    <description>The centre-left coalition will replace the outgoing right-wing coalition led by Unal Ustel.</description>
-  </item>
-  <item>
-   <title>Avalanche warning triggers road closures, cuts off Alpine towns</title>
-   <link>https://www.euronews.com/2026/12/26/avalanche-warning-triggers-road-closures-cuts-off-alpine-towns</link>
-   <guid>https://www.euronews.com/2026/12/26/avalanche-warning-triggers-road-closures-cuts-off-alpine-towns</guid>
-   <pubDate>Sat, 26 Dec 2026 10:03:13 +0100</pubDate>
-   <description>More than a metre of fresh snow, severe gale-force winds and the second-highest avalanche warning level: dangerous conditions prevail across large parts of the Alps over Christmas. Roads have been closed, and even an improvement in the weather at the weekend will not mean the danger has passed.</description>
   </item>
  </channel>
 </rss>

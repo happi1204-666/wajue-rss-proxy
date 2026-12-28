@@ -7,8 +7,8 @@
     <description></description>
     <language>en-us</language>
     <copyright>Copyright 2026 The New York Times Company</copyright>
-    <lastBuildDate>Sun, 27 Dec 2026 21:12:24 +0000</lastBuildDate>
-    <pubDate>Sun, 27 Dec 2026 21:06:46 +0000</pubDate>
+    <lastBuildDate>Mon, 28 Dec 2026 01:24:39 +0000</lastBuildDate>
+    <pubDate>Sun, 27 Dec 2026 21:30:21 +0000</pubDate>
     <image>
       <title>NYT &gt; World News</title>
       <url>https://static01.nyt.com/images/misc/NYT_logo_rss_250x40.png</url>
@@ -138,9 +138,9 @@
       <link>https://www.nytimes.com/2026/12/27/world/europe/serbia-russia-explosives-factory.html</link>
       <guid isPermaLink="true">https://www.nytimes.com/2026/12/27/world/europe/serbia-russia-explosives-factory.html</guid>
       <atom:link href="https://www.nytimes.com/2026/12/27/world/europe/serbia-russia-explosives-factory.html" rel="standout"></atom:link>
-      <description>A Sunday election is likely to usher in Serbia’s new political order. Accusations that Moscow bombed a Serbian factory will pose one of its first challenges.</description>
+      <description>A Sunday election completed a tumultuous political transition, ushering in Serbia’s new political order. Accusations that Moscow bombed a Serbian factory will pose one of its first challenges.</description>
       <dc:creator>Andrew Higgins</dc:creator>
-      <pubDate>Sun, 27 Dec 2026 16:54:42 +0000</pubDate>
+      <pubDate>Sun, 27 Dec 2026 21:30:21 +0000</pubDate>
       <category domain="http://www.nytimes.com/namespaces/keywords/des">Politics and Government</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/des">Elections</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/des">International Relations</category>
@@ -158,8 +158,9 @@
       <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Vucic, Aleksandar</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Popovic, Nenad (1966- )</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Saicic, Radomir</category>
-      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/27/multimedia/27vid-serbia-election-kfcq/27vid-serbia-election-kfcq-mediumSquareAt3X-v2.jpg" width="1800"></media:content>
-      <media:credit>Andrej Isakovic/Agence France-Presse — Getty Images</media:credit>
+      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/27/multimedia/27int-serbia-blast-1-fjhc/27int-serbia-blast-1-fjhc-mediumSquareAt3X.jpg" width="1800"></media:content>
+      <media:credit>Marko Djurica/Reuters</media:credit>
+      <media:description>An aerial view of damage from the Dec. 12 explosions at a factory in Baric, Serbia, which killed at least 20 people. Western intelligence officials say Russia was responsible. </media:description>
     </item>
     <item>
       <title>Pope Leo Is Still Sometimes Just Bob Prevost</title>
@@ -1172,24 +1173,6 @@
       <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/23/multimedia/23int-cuba-castro-gtlz/23int-cuba-castro-gtlz-mediumSquareAt3X.jpg" width="1800"></media:content>
       <media:credit>Ramon Espinosa/Associated Press</media:credit>
       <media:description>Oscar Perez-Oliva Fraga, right, walks past an image of Fidel Castro in Havana earlier this year.</media:description>
-    </item>
-    <item>
-      <title>Prosecutors Drop Charges Against Author Whose Vampire Novel They Say Inspired a Murder</title>
-      <link>https://www.nytimes.com/2026/12/23/world/americas/mexico-novel-killing-author-released.html</link>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/12/23/world/americas/mexico-novel-killing-author-released.html</guid>
-      <atom:link href="https://www.nytimes.com/2026/12/23/world/americas/mexico-novel-killing-author-released.html" rel="standout"></atom:link>
-      <description>After a review of the case, Mexican state prosecutors decided to drop their pursuit of charges against the author, Sergio-Jesús Rodríguez.</description>
-      <dc:creator>Emiliano Rodríguez Mega</dc:creator>
-      <pubDate>Wed, 23 Dec 2026 19:05:02 +0000</pubDate>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Books and Literature</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Freedom of Speech and Expression</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Supreme Court of Mexico</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Rodriguez, Sergio-Jesus</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Mexico</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Jalisco (Mexico)</category>
-      <media:content height="1802" medium="image" url="https://static01.nyt.com/images/2026/12/23/world/23int-mexico-author/23int-mexico-author-mediumSquareAt3X.jpg" width="1800"></media:content>
-      <media:credit>Li Mengxin/Xinhua, via Getty Images</media:credit>
-      <media:description>Sergio-Jesús Rodríguez’s vampire tale is set in Guadalajara, capital of Jalisco state in Mexico. Jalisco prosecutors said the novel, “Expediente Is34:14,” inspired a killing in Guadalajara last year.</media:description>
     </item>
   </channel>
 </rss>
