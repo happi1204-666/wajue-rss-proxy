@@ -15,7 +15,7 @@ xmlns:rawvoice="https://blubrry.com/developer/rawvoice-rss/"
 	<atom:link href="https://warontherocks.com/feed/" rel="self" type="application/rss+xml" />
 	<link>https://warontherocks.com/</link>
 	<description></description>
-	<lastBuildDate>Wed, 23 Dec 2026 16:32:04 +0000</lastBuildDate>
+	<lastBuildDate>Wed, 23 Dec 2026 18:13:56 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -39,6 +39,22 @@ xmlns:rawvoice="https://blubrry.com/developer/rawvoice-rss/"
 	<podcast:podping usesPodping="true" />
 	<rawvoice:subscribe feed="https://warontherocks.com/feed/" itunes="https://itunes.apple.com/us/podcast/war-on-the-rocks/id682478916?mt=2#"></rawvoice:subscribe>
 	<item>
+		<title>Most Read Cogs of War Articles of 2026</title>
+		<link>https://warontherocks.com/cogs-of-war/most-read-cogs-of-war-articles-of-2026/</link>
+		
+		<dc:creator><![CDATA[Cogs of War Staff]]></dc:creator>
+		<pubDate>Tue, 29 Dec 2026 09:00:28 +0000</pubDate>
+				<category><![CDATA[Cogs of War]]></category>
+		<guid isPermaLink="false">https://warontherocks.com/?p=49170</guid>
+
+					<description><![CDATA[<p>2026 was billed as a proving-ground year for the defense tech industry. It was certainly a year in which underinvestment in emerging technologies and the industrial base became apparent.There were major milestones: The department finally began buying low-cost unmanned systems at scale, continued its streak of acquisition-focused policy reforms, and broadly coalesced support for rebuilding the industrial base for exquisite weapons and platforms.But there were also some rough patches: The Pentagon failed to secure significant budgetary support for AI infrastructure and autonomy and depleted its munitions stockpiles. American troops in the Middle East struggled to counter cheap mass. Skepticism about</p>
+<p>The post <a href="https://warontherocks.com/cogs-of-war/most-read-cogs-of-war-articles-of-2026/">Most Read Cogs of War Articles of 2026</a> appeared first on <a href="https://warontherocks.com">War on the Rocks</a>.</p>
+]]></description>
+		
+		
+		
+			</item>
+		<item>
 		<title>Ukraine’s Medics Are Innovating on the Battlefield While U.S. Military Medicine Is Missing in Action</title>
 		<link>https://warontherocks.com/ukraines-medics-are-innovating-on-the-battlefield-while-u-s-military-medicine-is-missing-in-action/</link>
 		
@@ -1922,26 +1938,6 @@ xmlns:rawvoice="https://blubrry.com/developer/rawvoice-rss/"
 		
 		
 		<dc:creator><![CDATA[Andrew Swick]]></dc:creator>
-	</item>
-		<item>
-		<title>The Machine Staff</title>
-		<link>https://warontherocks.com/cogs-of-war/the-machine-staff/</link>
-		
-		<dc:creator><![CDATA[Josh Richards]]></dc:creator>
-		<pubDate>Tue, 27 Oct 2026 08:00:35 +0000</pubDate>
-				<category><![CDATA[Cogs of War]]></category>
-		<category><![CDATA[Artificial Intelligence]]></category>
-		<category><![CDATA[Defense Policy]]></category>
-		<category><![CDATA[Future Warfare]]></category>
-		<guid isPermaLink="false">https://warontherocks.com/?p=48183</guid>
-
-					<description><![CDATA[<p>At Nellis Air Force Base last year, an AI system was tasked with building courses of action, a complex operational problem that military planners have spent generations learning to perform. The AI system took less than a minute to complete its task with solutions rated at 97 percent viable and tactically valid (essentially, whether the proposed plan could work given operational constraints such as fuel and force composition). By contrast, their human counterparts took roughly 19 minutes and only reached 48 percent viability.That comparison needs two qualifiers. First, the tool that hit 97 percent came from a single vendor that</p>
-<p>The post <a href="https://warontherocks.com/cogs-of-war/the-machine-staff/">The Machine Staff</a> appeared first on <a href="https://warontherocks.com">War on the Rocks</a>.</p>
-]]></description>
-		
-		
-		
-		<dc:creator><![CDATA[Gabe Arrington]]></dc:creator>
 	</item>
 	</channel>
 </rss>
