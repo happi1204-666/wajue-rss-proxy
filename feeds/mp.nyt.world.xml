@@ -7,8 +7,8 @@
     <description></description>
     <language>en-us</language>
     <copyright>Copyright 2026 The New York Times Company</copyright>
-    <lastBuildDate>Thu, 31 Dec 2026 01:11:56 +0000</lastBuildDate>
-    <pubDate>Thu, 31 Dec 2026 00:17:55 +0000</pubDate>
+    <lastBuildDate>Thu, 31 Dec 2026 08:17:09 +0000</lastBuildDate>
+    <pubDate>Thu, 31 Dec 2026 06:15:14 +0000</pubDate>
     <image>
       <title>NYT &gt; World News</title>
       <url>https://static01.nyt.com/images/misc/NYT_logo_rss_250x40.png</url>
@@ -57,7 +57,7 @@
       <atom:link href="https://www.nytimes.com/2026/12/30/world/europe/ukraine-russia-strikes-kyiv-cease-fire.html" rel="standout"></atom:link>
       <description>At least nine regions of Ukraine reported major power cuts as Russia tried to break the backs of cities by shutting off heat and electricity.</description>
       <dc:creator>Kim Barker and Oleksandra Mykolyshyn</dc:creator>
-      <pubDate>Wed, 30 Dec 2026 21:07:09 +0000</pubDate>
+      <pubDate>Wed, 30 Dec 2026 21:07:10 +0000</pubDate>
       <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Ukraine</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Kyiv (Ukraine)</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Kryvyi Rih (Ukraine)</category>
@@ -283,7 +283,109 @@
       <media:description>A defaced banner of Bashar al-Assad on a market building in Damascus in January 2025, a month after the fall of the Syrian regime.</media:description>
     </item>
     <item>
-      <title>Trump Blocks Somalis From Sending Money Home?</title>
+      <title>How Tehran’s Secret Plans, and a Critical Mistake, Reshaped the Iran War</title>
+      <link>https://www.nytimes.com/2026/12/31/world/middleeast/how-tehrans-secret-plans-and-a-critical-mistake-reshaped-the-iran-war.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/12/31/world/middleeast/how-tehrans-secret-plans-and-a-critical-mistake-reshaped-the-iran-war.html</guid>
+      <atom:link href="https://www.nytimes.com/2026/12/31/world/middleeast/how-tehrans-secret-plans-and-a-critical-mistake-reshaped-the-iran-war.html" rel="standout"></atom:link>
+      <description>An early salvo of the Israeli and American attack killed Ayatollah Ali Khamenei and top military officials. The regime turned to Plan 110.</description>
+      <dc:creator>Farnaz Fassihi</dc:creator>
+      <pubDate>Thu, 31 Dec 2026 06:15:14 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Araghchi, Abbas</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Ghalibaf, Mohammad Baqer</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Khamenei, Ali</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Shamkhani, Ali</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">US and Israeli Attack on Iran (2026)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">War and Armed Conflicts</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Assassinations and Attempted Assassinations</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Basij</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Islamic Revolutionary Guards Corps</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Supreme National Security Council (Iran)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Iran</category>
+      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/31/multimedia/31int-iran-militaryplanning-01-pmbl/31int-iran-militaryplanning-01-pmbl-mediumSquareAt3X.jpg" width="1800"></media:content>
+      <media:credit>Atta Kenare/Agence France-Presse — Getty Images</media:credit>
+      <media:description>A plume of smoke rises after a morning explosion in Tehran in the opening day of the war on Feb. 28.</media:description>
+    </item>
+    <item>
+      <title>Cuban Officials Say They Are Digging In for a Fight</title>
+      <link>https://www.nytimes.com/2026/12/31/world/americas/cuban-officials-say-they-are-digging-in-for-a-fight.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/12/31/world/americas/cuban-officials-say-they-are-digging-in-for-a-fight.html</guid>
+      <atom:link href="https://www.nytimes.com/2026/12/31/world/americas/cuban-officials-say-they-are-digging-in-for-a-fight.html" rel="standout"></atom:link>
+      <description>The Trump administration wants Cuba’s leaders to give up power. Those officials say over their dead bodies.</description>
+      <dc:creator>Jack Nicas</dc:creator>
+      <pubDate>Thu, 31 Dec 2026 05:01:19 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">US-Cuba Conflict (2026- )</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">US and Israeli Attack on Iran (2026)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Security Council (UN)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Castro, Fidel</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Castro, Raul</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Diaz-Canel Bermudez, Miguel</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Rubio, Marco</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Trump, Donald J</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Cuba</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Havana (Cuba)</category>
+      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/29/multimedia/31int-cuba-regime-01-mtcw/29int-cuba-military-01-mtcw-mediumSquareAt3X.jpg" width="1800"></media:content>
+      <media:credit>Yamil Lage/Agence France-Presse, via Pool/Afp Via Getty Images</media:credit>
+      <media:description>Cuban officials rallying Monday at the U.S. Embassy in Havana. From left in the front row, Foreign Minister Bruno Rodríguez, Prime Minister Manuel Marrero Cruz, President Miguel Díaz-Canel and his wife, Lis Cuesta.</media:description>
+    </item>
+    <item>
+      <title>‘The Quiet American’ Is Popular Again, Even if America Has Changed</title>
+      <link>https://www.nytimes.com/2026/12/31/world/asia/quiet-american-vietnam-changes.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/12/31/world/asia/quiet-american-vietnam-changes.html</guid>
+      <atom:link href="https://www.nytimes.com/2026/12/31/world/asia/quiet-american-vietnam-changes.html" rel="standout"></atom:link>
+      <description>Readers in Vietnam and beyond are finding new lessons in Graham Greene’s novel about American intervention abroad. This time for a less innocent America.</description>
+      <dc:creator>Damien Cave</dc:creator>
+      <pubDate>Thu, 31 Dec 2026 05:01:11 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Greene, Graham</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Books and Literature</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">International Relations</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">United States International Relations</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">United States Politics and Government</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">United States Defense and Military Forces</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Writing and Writers</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Vietnam</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">United States</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">England</category>
+      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/10/multimedia/00int-quiet-american-01-pvwc/00int-quiet-american-01-pvwc-mediumSquareAt3X.jpg" width="1800"></media:content>
+      <media:credit>Thanh Hue for The New York Times</media:credit>
+      <media:description>A copy of “The Quiet American” at the Old Compass cafe in Ho Chi Minh City, Vietnam, in October.</media:description>
+    </item>
+    <item>
+      <title>Wildfire Was Rare in Highland Scotland. Now It’s Charred, and Scared.</title>
+      <link>https://www.nytimes.com/2026/12/31/world/europe/wildfire-climate-change-scotland-cairngorms.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/12/31/world/europe/wildfire-climate-change-scotland-cairngorms.html</guid>
+      <atom:link href="https://www.nytimes.com/2026/12/31/world/europe/wildfire-climate-change-scotland-cairngorms.html" rel="standout"></atom:link>
+      <description>As climate change brings unfamiliar heat and drought to Britain, the carbon-rich peat that blankets parts of the Scottish Highlands is increasingly at risk.</description>
+      <dc:creator>Stephen Castle</dc:creator>
+      <pubDate>Thu, 31 Dec 2026 05:01:10 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Wildfires</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Fires and Firefighters</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Forests and Forestry</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Trees and Shrubs</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">National Parks, Monuments and Seashores</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Environment</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Endangered and Extinct Species</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Politics and Government</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Aberdeen (Scotland)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Great Britain</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Scotland</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Global Warming</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Oil (Petroleum) and Gasoline</category>
+      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/15/multimedia/15int-uk-scotland-wildfire-01-bckv/15int-uk-scotland-wildfire-01-bckv-mediumSquareAt3X.jpg" width="1800"></media:content>
+      <media:credit>Andrew Testa for The New York Times</media:credit>
+      <media:description>Eelco de Jong, a forester, walking damaged land in the Cairngorms, Scotland, in November. A five-week wildfire began in the national park in July.</media:description>
+    </item>
+    <item>
+      <title>Who’s in Charge in Cuba</title>
+      <link>https://www.nytimes.com/video/world/americas/100000011370979/whos-in-charge-in-cuba.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/video/world/americas/100000011370979/whos-in-charge-in-cuba.html</guid>
+      <atom:link href="https://www.nytimes.com/video/world/americas/100000011370979/whos-in-charge-in-cuba.html" rel="standout"></atom:link>
+      <description>Our correspondent Jack Nicas explains the potential complications of regime change in Cuba.</description>
+      <dc:creator>Jack Nicas, Leila Medina, Rebecca Suner, Joey Sendaydiego and Coleman Lowndes</dc:creator>
+      <pubDate>Thu, 31 Dec 2026 01:57:12 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Cuba</category>
+    </item>
+    <item>
+      <title>Trump Considers Blocking Somalis From Sending Money Home</title>
       <link>https://www.nytimes.com/2026/12/30/world/africa/somalia-trump-remittances-cash.html</link>
       <guid isPermaLink="true">https://www.nytimes.com/2026/12/30/world/africa/somalia-trump-remittances-cash.html</guid>
       <atom:link href="https://www.nytimes.com/2026/12/30/world/africa/somalia-trump-remittances-cash.html" rel="standout"></atom:link>
@@ -315,7 +417,7 @@
       <guid isPermaLink="true">https://www.nytimes.com/2026/12/30/world/notable-deaths-2026-cuba-north-korea.html</guid>
       <atom:link href="https://www.nytimes.com/2026/12/30/world/notable-deaths-2026-cuba-north-korea.html" rel="standout"></atom:link>
       <description>Remembering six people we lost in 2026 who changed how we see, hear and live.</description>
-      <pubDate>Wed, 30 Dec 2026 20:39:53 +0000</pubDate>
+      <pubDate>Thu, 31 Dec 2026 05:42:26 +0000</pubDate>
       <category domain="http://www.nytimes.com/namespaces/keywords/des">internal-open-access-from-nl</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Parton, Dolly</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Kusama, Yayoi</category>
@@ -338,7 +440,7 @@
       <atom:link href="https://www.nytimes.com/2026/12/30/world/europe/philomena-lee-dead-ireland-adoption.html" rel="standout"></atom:link>
       <description>Ms. Lee searched for decades for the son who was taken from her at a convent, one of many such homes where young unwed mothers were separated from their children. Her story inspired a film.</description>
       <dc:creator>Ali Watkins</dc:creator>
-      <pubDate>Wed, 30 Dec 2026 17:00:39 +0000</pubDate>
+      <pubDate>Wed, 30 Dec 2026 17:00:40 +0000</pubDate>
       <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Lee, Philomena</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/des">Deaths (Obituaries)</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Ireland</category>
@@ -346,7 +448,8 @@
       <category domain="http://www.nytimes.com/namespaces/keywords/des">Adoptions</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Roman Catholic Church</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Hess, Michael A (1952-95)</category>
-      <media:content height="1799" medium="image" url="https://static01.nyt.com/images/2026/12/30/multimedia/30xp-philomena-lbqt/30xp-philomena-lbqt-mediumSquareAt3X.jpg" width="1800"></media:content>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">internal-eafs</category>
+      <media:content height="1799" medium="image" url="https://static01.nyt.com/images/2027/01/01/multimedia/30xp-philomena-lbqt-print1/30xp-philomena-lbqt-mediumSquareAt3X.jpg" width="1800"></media:content>
       <media:credit>Andrew Testa for The New York Times</media:credit>
       <media:description>Philomena Lee in London in 2013.</media:description>
     </item>
@@ -1002,104 +1105,6 @@
       <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/28/world/28int-cuba-live-retaliation-0001/28int-cuba-live-retaliation-0001-mediumSquareAt3X.jpg" width="1800"></media:content>
       <media:credit>Norlys Perez/Reuters</media:credit>
       <media:description>Cuban soldiers at an event commemorating Fidel Castro, the former president, in Havana, last year.</media:description>
-    </item>
-    <item>
-      <title>Trump’s Remarks on Taiwan Hint at Major Policy Change</title>
-      <link>https://www.nytimes.com/2026/12/28/us/politics/trump-taiwan-china.html</link>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/12/28/us/politics/trump-taiwan-china.html</guid>
-      <atom:link href="https://www.nytimes.com/2026/12/28/us/politics/trump-taiwan-china.html" rel="standout"></atom:link>
-      <description>President Trump has said twice that Taiwan is a part of China. That goes against a half-century of U.S. policy and reinforces the Chinese Communist Party’s claims to the democratic island.</description>
-      <dc:creator>Edward Wong</dc:creator>
-      <pubDate>Mon, 28 Dec 2026 22:50:08 +0000</pubDate>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">United States Politics and Government</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">United States International Relations</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Trump, Donald J</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Xi Jinping</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">China</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Taiwan</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Territorial Disputes</category>
-      <media:content height="1366" medium="image" url="https://static01.nyt.com/images/2026/12/28/multimedia/28dc-trump-taiwan-tlqj/28dc-trump-taiwan-tlqj-mediumSquareAt3X.jpg" width="1366"></media:content>
-      <media:credit>Ann Wang/Reuters</media:credit>
-      <media:description>The Taipei skyline. President Trump’s comments on Taiwan and his actions this year track with the agenda sought by Xi Jinping, the autocratic leader of China.</media:description>
-    </item>
-    <item>
-      <title>Strikes on Cuba Highlight Latin America’s Split Over U.S. Policy</title>
-      <link>https://www.nytimes.com/2026/12/28/world/americas/cuba-us-attack-trump-latin-america.html</link>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/12/28/world/americas/cuba-us-attack-trump-latin-america.html</guid>
-      <atom:link href="https://www.nytimes.com/2026/12/28/world/americas/cuba-us-attack-trump-latin-america.html" rel="standout"></atom:link>
-      <description>On Monday, several right-wing American allies — joining left-wing critics — expressed concern over U.S. military action in Havana.</description>
-      <dc:creator>Annie Correal</dc:creator>
-      <pubDate>Tue, 29 Dec 2026 07:33:26 +0000</pubDate>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">International Relations</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">United States Defense and Military Forces</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">United States International Relations</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Sheinbaum, Claudia</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Milei, Javier</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Argentina</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Colombia</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Mexico</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Cuba</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Politics and Government</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">US-Cuba Conflict (2026- )</category>
-      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/28/multimedia/28int-cuba-live-latin-america-qbfv/28int-cuba-live-latin-america-qbfv-mediumSquareAt3X.jpg" width="1800"></media:content>
-      <media:credit>Tierney L. Cross/The New York Times</media:credit>
-      <media:description>President Trump in Miami in March along with members of the Shield of the Americas, a political alliance of leaders from the Western Hemisphere. </media:description>
-    </item>
-    <item>
-      <title>Cuban Drones Photos Posted by Trump Don’t Indicate Immediate Security Risk, Weapons Experts Say</title>
-      <link>https://www.nytimes.com/2026/12/28/world/americas/cuba-drone-photos-trump-us-strikes.html</link>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/12/28/world/americas/cuba-drone-photos-trump-us-strikes.html</guid>
-      <atom:link href="https://www.nytimes.com/2026/12/28/world/americas/cuba-drone-photos-trump-us-strikes.html" rel="standout"></atom:link>
-      <description>Weapons experts say the images posted by President Trump appeared to be of short- to medium-range systems that were unlikely to pose an immediate security risk to the mainland United States.</description>
-      <dc:creator>Gianluca Mezzofiore, Eric Schmitt, Malachy Browne, Cassandra Vinograd and Agnes Chang</dc:creator>
-      <pubDate>Tue, 29 Dec 2026 07:32:08 +0000</pubDate>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Cuba</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">United States Defense and Military Forces</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Drones (Pilotless Planes)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Missiles and Missile Defense Systems</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">United States Politics and Government</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">United States International Relations</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Politics and Government</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">US-Cuba Conflict (2026- )</category>
-      <media:content height="426" medium="image" url="https://static01.nyt.com/images/2026/12/29/multimedia/29int-cuba-live-drones-verified-pgzh/29int-cuba-live-drones-verified-pgzh-mediumSquareAt3X.jpg" width="426"></media:content>
-      <media:credit>White House, via Reuters</media:credit>
-      <media:description>A photo posted by President Trump on social media and verified by The New York Times shows parts of military drones inside a warehouse near Havana.</media:description>
-    </item>
-    <item>
-      <title>Unclear What Comes Next For Cuba’s Leaders</title>
-      <link>https://www.nytimes.com/2026/12/28/world/americas/cuba-venezuela-trump-attack.html</link>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/12/28/world/americas/cuba-venezuela-trump-attack.html</guid>
-      <atom:link href="https://www.nytimes.com/2026/12/28/world/americas/cuba-venezuela-trump-attack.html" rel="standout"></atom:link>
-      <description>After Nicolás Maduro was ousted as president of Venezuela in January, U.S. officials predicted that Cuba’s Communist leaders would soon follow. They are hanging on.</description>
-      <dc:creator>David C. Adams</dc:creator>
-      <pubDate>Mon, 28 Dec 2026 21:02:41 +0000</pubDate>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Cuba</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">International Relations</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Politics and Government</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">United States International Relations</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">United States Politics and Government</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Appointments and Executive Changes</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Communist Party of Cuba</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Castro, Fidel</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Castro, Raul</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Maduro, Nicolas</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Venezuela</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">US-Cuba Conflict (2026- )</category>
-      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/28/multimedia/28int-cuba-live-loyalty-vmbj/28int-cuba-live-loyalty-vmbj-mediumSquareAt3X.jpg" width="1800"></media:content>
-      <media:credit>Norlys Perez/Reuters</media:credit>
-      <media:description>President Miguel Díaz-Canel of Cuba in May. He took office after more than six decades of Castro family rule.</media:description>
-    </item>
-    <item>
-      <title>Cuba politics are personal for Rubio, and crucial for Florida Republicans.</title>
-      <link>https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military/us-strike-cuba-marco-rubio-florida</link>
-      <guid isPermaLink="true">https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military/us-strike-cuba-marco-rubio-florida</guid>
-      <atom:link href="https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military/us-strike-cuba-marco-rubio-florida" rel="standout"></atom:link>
-      <description>The military strikes on Cuba may not win over Americans who hoped President Trump would reject foreign entanglements. But they are popular in Florida.</description>
-      <dc:creator>Patricia Mazzei</dc:creator>
-      <pubDate>Mon, 28 Dec 2026 19:21:51 +0000</pubDate>
-      <media:content height="1367" medium="image" url="https://static01.nyt.com/images/2026/12/28/multimedia/28int-cuba-live-florida-politics-vgwp/28int-cuba-live-florida-politics-vgwp-mediumSquareAt3X.jpg" width="1366"></media:content>
-      <media:credit>Pete Marovich for The New York Times</media:credit>
-      <media:description>Secretary of State Marco Rubio, a Cuban American, is steeped in exile history.</media:description>
     </item>
   </channel>
 </rss>
