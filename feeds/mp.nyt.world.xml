@@ -7,8 +7,8 @@
     <description></description>
     <language>en-us</language>
     <copyright>Copyright 2026 The New York Times Company</copyright>
-    <lastBuildDate>Wed, 30 Dec 2026 19:57:27 +0000</lastBuildDate>
-    <pubDate>Wed, 30 Dec 2026 19:06:47 +0000</pubDate>
+    <lastBuildDate>Thu, 31 Dec 2026 01:11:56 +0000</lastBuildDate>
+    <pubDate>Thu, 31 Dec 2026 00:17:55 +0000</pubDate>
     <image>
       <title>NYT &gt; World News</title>
       <url>https://static01.nyt.com/images/misc/NYT_logo_rss_250x40.png</url>
@@ -57,7 +57,7 @@
       <atom:link href="https://www.nytimes.com/2026/12/30/world/europe/ukraine-russia-strikes-kyiv-cease-fire.html" rel="standout"></atom:link>
       <description>At least nine regions of Ukraine reported major power cuts as Russia tried to break the backs of cities by shutting off heat and electricity.</description>
       <dc:creator>Kim Barker and Oleksandra Mykolyshyn</dc:creator>
-      <pubDate>Wed, 30 Dec 2026 16:27:15 +0000</pubDate>
+      <pubDate>Wed, 30 Dec 2026 21:07:09 +0000</pubDate>
       <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Ukraine</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Kyiv (Ukraine)</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Kryvyi Rih (Ukraine)</category>
@@ -70,6 +70,46 @@
       <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/30/multimedia/30int-ukraine-strikes-01-khgb/30int-ukraine-strikes-01-khgb-mediumSquareAt3X.jpg" width="1800"></media:content>
       <media:credit>Reuters</media:credit>
       <media:description>Residents stood near a crater in front of an apartment building damaged by a missile strike in Kyiv, Ukraine, on Wednesday.</media:description>
+    </item>
+    <item>
+      <title>FlyDubai Pilot Faces Trial on Terrorism Charges for Attack in Flight to Tel Aviv</title>
+      <link>https://www.nytimes.com/2026/12/30/world/middleeast/flydubai-pilot-israel-terrorism-charges.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/12/30/world/middleeast/flydubai-pilot-israel-terrorism-charges.html</guid>
+      <atom:link href="https://www.nytimes.com/2026/12/30/world/middleeast/flydubai-pilot-israel-terrorism-charges.html" rel="standout"></atom:link>
+      <description>The co-pilot who attacked the captain in the cockpit was inspired by Al Qaeda to try to hijack the plane, the Emirati authorities say.</description>
+      <dc:creator>Ephrat Livni</dc:creator>
+      <pubDate>Wed, 30 Dec 2026 20:05:08 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Airlines and Airplanes</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Hijacking</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Aviation Accidents, Safety and Disasters</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Terrorism</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Flydubai</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">al-Hammami, Hamam</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Dubai (United Arab Emirates)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Tel Aviv (Israel)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">United Arab Emirates</category>
+      <media:content height="1700" medium="image" url="https://static01.nyt.com/images/2026/12/30/multimedia/30int-uae-flydubai-hlmf/30int-uae-flydubai-hlmf-mediumSquareAt3X.jpg" width="1701"></media:content>
+      <media:credit>Erik Marmor/Getty Images</media:credit>
+      <media:description>A plane carrying passengers from an earlier Flydubai flight that was diverted to Saudi Arabia arrives at Ben Gurion Airport in Tzafria, Israel, in September.</media:description>
+    </item>
+    <item>
+      <title>A Cyberattack on Ecuador Raises Fears of a Turbulent Future of Hacks</title>
+      <link>https://www.nytimes.com/2026/12/30/world/americas/ecuador-cyberattack.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/12/30/world/americas/ecuador-cyberattack.html</guid>
+      <atom:link href="https://www.nytimes.com/2026/12/30/world/americas/ecuador-cyberattack.html" rel="standout"></atom:link>
+      <description>Officials denied that any data was stolen in a cyberattack that halted Ecuador’s ID and passport services. But amid a surge in A.I.-driven hacks, lawmakers and security firms raised alarms.</description>
+      <dc:creator>Genevieve Glatsky and José María León Cabrera</dc:creator>
+      <pubDate>Wed, 30 Dec 2026 22:31:23 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Privacy</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Robberies and Thefts</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Banking and Financial Institutions</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Cyberattacks and Hackers</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Computer Security</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Identity Theft</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Ecuador</category>
+      <media:content height="1799" medium="image" url="https://static01.nyt.com/images/2026/12/28/world/28int-ecuador-cyberattack/28int-ecuador-cyberattack-mediumSquareAt3X.jpg" width="1800"></media:content>
+      <media:credit>Rodrigo Buendia/Agence France-Presse — Getty Images</media:credit>
+      <media:description>Ecuador’s central bank has temporarily suspended in-person electronic signatures and restricted online services because of concerns over identity theft. </media:description>
     </item>
     <item>
       <title>How a Far-Right President in France Would Deliver a New Kind of Shock to Europe</title>
@@ -96,13 +136,32 @@
       <media:description>The French far-right leader Marine Le Pen speaking during a political rally in Orleans in October. If she wins the presidential race next year, she is likely to try to limit the European Union from within.</media:description>
     </item>
     <item>
+      <title>Turkey, Seeking U.S. Stealth Jets, Says It Rid Itself of Russian Missiles</title>
+      <link>https://www.nytimes.com/2026/12/30/world/europe/turkey-russia-missiles-f-35.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/12/30/world/europe/turkey-russia-missiles-f-35.html</guid>
+      <atom:link href="https://www.nytimes.com/2026/12/30/world/europe/turkey-russia-missiles-f-35.html" rel="standout"></atom:link>
+      <description>The Turkish government has long coveted the American-made F-35 fighter, but was forbidden to acquire it while the Russian weapons were on its soil.</description>
+      <dc:creator>Safak Timur</dc:creator>
+      <pubDate>Wed, 30 Dec 2026 19:59:42 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Turkey</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">F-35 Airplane</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Russia</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Missiles and Missile Defense Systems</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">North Atlantic Treaty Organization</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">United States International Relations</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">United States</category>
+      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/30/multimedia/30int-turkey-s400-1-mzkv/30int-turkey-s400-1-mzkv-mediumSquareAt3X.jpg" width="1800"></media:content>
+      <media:credit>Alexander Zemlianichenko/Associated Press</media:credit>
+      <media:description>Russian S-400 antiaircraft missile system launchers at a Victory Day military parade in Moscow last year.</media:description>
+    </item>
+    <item>
       <title>After U.S. Strike on Cuba, Kim Jong-un Vows North Korea Will Deploy More Long-Range Missiles</title>
       <link>https://www.nytimes.com/2026/12/29/world/asia/north-korea-missiles-trump-cuba.html</link>
       <guid isPermaLink="true">https://www.nytimes.com/2026/12/29/world/asia/north-korea-missiles-trump-cuba.html</guid>
       <atom:link href="https://www.nytimes.com/2026/12/29/world/asia/north-korea-missiles-trump-cuba.html" rel="standout"></atom:link>
       <description>The North Korean leader said the American attack on Cuba provided his country with a fresh incentive to defend his country with a nuclear arsenal against U.S. “savagery.”</description>
       <dc:creator>Choe Sang-Hun</dc:creator>
-      <pubDate>Wed, 30 Dec 2026 03:59:06 +0000</pubDate>
+      <pubDate>Wed, 30 Dec 2026 21:25:28 +0000</pubDate>
       <category domain="http://www.nytimes.com/namespaces/keywords/des">US-Cuba Conflict (2026- )</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Cuba</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">North Korea</category>
@@ -224,67 +283,53 @@
       <media:description>A defaced banner of Bashar al-Assad on a market building in Damascus in January 2025, a month after the fall of the Syrian regime.</media:description>
     </item>
     <item>
-      <title>Dozens Killed in Saudi Strikes on Red Sea Port City in Yemen, Houthis Say</title>
-      <link>https://www.nytimes.com/2026/12/29/world/middleeast/saudi-strikes-mokha-yemen-houthis.html</link>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/12/29/world/middleeast/saudi-strikes-mokha-yemen-houthis.html</guid>
-      <atom:link href="https://www.nytimes.com/2026/12/29/world/middleeast/saudi-strikes-mokha-yemen-houthis.html" rel="standout"></atom:link>
-      <description>Saudi Arabia has not commented on the Iran-backed militia’s claims. The Yemeni government began an operation months ago to retake the city, Mokha, from the Houthis, with Saudi support.</description>
-      <dc:creator>Shuaib Almosawa, Abdi Latif Dahir and James McManagan</dc:creator>
-      <pubDate>Tue, 29 Dec 2026 16:47:43 +0000</pubDate>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Yemen</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Mokha (Yemen)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Saudi Arabia</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Houthis</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Iran</category>
-      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/29/multimedia/29int-yemen-mokha-1-wtcz/29int-yemen-mokha-1-wtcz-mediumSquareAt3X.jpg" width="1800"></media:content>
-      <media:credit>Associated Press</media:credit>
-      <media:description>Houthi fighters on their way from Mokha to the Yemeni capital, Sanaa, in September.</media:description>
-    </item>
-    <item>
-      <title>Putin Apologized For Missile Over Finland. Here’s What We Know</title>
-      <link>https://www.nytimes.com/2026/12/29/world/europe/finland-russia-missile-putin-apology.html</link>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/12/29/world/europe/finland-russia-missile-putin-apology.html</guid>
-      <atom:link href="https://www.nytimes.com/2026/12/29/world/europe/finland-russia-missile-putin-apology.html" rel="standout"></atom:link>
-      <description>A downed missile and a rare apology from President Vladimir V. Putin of Russia have unsettled Finland at a time when Europe is already on edge.</description>
-      <dc:creator>Ivan Nechepurenko, Polina Ivanova and Johanna Lemola</dc:creator>
-      <pubDate>Tue, 29 Dec 2026 19:39:46 +0000</pubDate>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Missiles and Missile Defense Systems</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">International Relations</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Defense and Military Forces</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Military Aircraft</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">North Atlantic Treaty Organization</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Putin, Vladimir V</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Stubb, Alexander (1968- )</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Europe</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Finland</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Russia</category>
-      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/29/multimedia/29int-findland-russia-01-gvtc/29int-findland-russia-01-gvtc-mediumSquareAt3X.jpg" width="1800"></media:content>
-      <media:credit>Timo Heikkala/Lehtikuva, via Associated Press</media:credit>
-      <media:description>Finnish officials manning a roadblock Saturday as they cordoned off an area where Finnish fighter jets had intercepted a Russian cruise missile. </media:description>
-    </item>
-    <item>
-      <title>Long Before Castro, Dictators Ruled Cuba</title>
-      <link>https://www.nytimes.com/2026/12/29/world/americas/castro-batista-dictator-cuba.html</link>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/12/29/world/americas/castro-batista-dictator-cuba.html</guid>
-      <atom:link href="https://www.nytimes.com/2026/12/29/world/americas/castro-batista-dictator-cuba.html" rel="standout"></atom:link>
-      <description>The U.S. strike on Cuba was celebrated by some Cuban Americans who recalled a time before the rise of the Communist government. Historians say those days were not great for many Cubans.</description>
-      <dc:creator>Ephrat Livni</dc:creator>
-      <pubDate>Wed, 30 Dec 2026 16:39:11 +0000</pubDate>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Cuba</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">US-Cuba Conflict (2026- )</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Castro, Fidel</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Batista, Fulgencio</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Coups D&#39;Etat and Attempted Coups D&#39;Etat</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Authoritarianism (Theory and Philosophy)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Communism (Theory and Philosophy)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Politics and Government</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">International Relations</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">United States International Relations</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">United States Politics and Government</category>
+      <title>Trump Blocks Somalis From Sending Money Home?</title>
+      <link>https://www.nytimes.com/2026/12/30/world/africa/somalia-trump-remittances-cash.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/12/30/world/africa/somalia-trump-remittances-cash.html</guid>
+      <atom:link href="https://www.nytimes.com/2026/12/30/world/africa/somalia-trump-remittances-cash.html" rel="standout"></atom:link>
+      <description>President Trump announced plans to ban U.S. cash transfers to Somalia, arguing without evidence that the money benefited terrorists.</description>
+      <dc:creator>Hussein Mohamed and Brian O. Otieno</dc:creator>
+      <pubDate>Wed, 30 Dec 2026 23:24:58 +0000</pubDate>
       <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Trump, Donald J</category>
-      <media:content height="1603" medium="image" url="https://static01.nyt.com/images/2026/12/29/world/29int-Cuba-History1/29int-Cuba-History1-mediumSquareAt3X.jpg" width="1603"></media:content>
-      <media:credit>Associated Press</media:credit>
-      <media:description>President Fulgencio Batista of Cuba, center, with his military leaders at the Camp Columbia army headquarters in February 1958 in Havana.</media:description>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Truth Social (Social Network)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Voice of America</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">World Food Program</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Foreign Aid</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">United States International Relations</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Deportation</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Trump Travel Bans</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Immigration and Emigration</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Remittances</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Somali-Americans</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Illegal Immigration</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Refugees and Displaced Persons</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Humanitarian Aid</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Developing Countries</category>
+      <media:content height="1799" medium="image" url="https://static01.nyt.com/images/2026/12/30/multimedia/30int-somalia-1-zckg/30int-somalia-1-zckg-mediumSquareAt3X.jpg" width="1800"></media:content>
+      <media:credit>Farah Abdi Warsameh/Associated Press</media:credit>
+      <media:description>A worker at a bank counts U.S. dollars in Mogadishu, Somalia, on Monday.</media:description>
+    </item>
+    <item>
+      <title>The Lives They Lived</title>
+      <link>https://www.nytimes.com/2026/12/30/world/notable-deaths-2026-cuba-north-korea.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/12/30/world/notable-deaths-2026-cuba-north-korea.html</guid>
+      <atom:link href="https://www.nytimes.com/2026/12/30/world/notable-deaths-2026-cuba-north-korea.html" rel="standout"></atom:link>
+      <description>Remembering six people we lost in 2026 who changed how we see, hear and live.</description>
+      <pubDate>Wed, 30 Dec 2026 20:39:53 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">internal-open-access-from-nl</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Parton, Dolly</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Kusama, Yayoi</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Caine, Michael</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Atkins, Juan (1962- )</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Steinem, Gloria</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Bhosle, Asha</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Deaths (Obituaries)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Cuba</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Latin America</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Iran</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Israel</category>
+      <media:content height="1080" medium="image" url="https://static01.nyt.com/images/2026/12/31/multimedia/31int-theworld-notable-promo/31int-theworld-notable-promo-mediumSquareAt3X.png" width="1080"></media:content>
+      <media:credit>Jack Manning/The New York Times; John Olson/Getty Images; Chester Higgins Jr./The New York Times; Alex Majoli/Magnum</media:credit>
     </item>
     <item>
       <title>Philomena Lee, Who Helped Drive a Reckoning Over Ireland’s Forced Adoptions, Dies at 93</title>
@@ -304,6 +349,30 @@
       <media:content height="1799" medium="image" url="https://static01.nyt.com/images/2026/12/30/multimedia/30xp-philomena-lbqt/30xp-philomena-lbqt-mediumSquareAt3X.jpg" width="1800"></media:content>
       <media:credit>Andrew Testa for The New York Times</media:credit>
       <media:description>Philomena Lee in London in 2013.</media:description>
+    </item>
+    <item>
+      <title>Long Before Castro, Dictators Ruled Cuba</title>
+      <link>https://www.nytimes.com/2026/12/29/world/americas/castro-batista-dictator-cuba.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/12/29/world/americas/castro-batista-dictator-cuba.html</guid>
+      <atom:link href="https://www.nytimes.com/2026/12/29/world/americas/castro-batista-dictator-cuba.html" rel="standout"></atom:link>
+      <description>The U.S. strike on Cuba was celebrated by some Cuban Americans who recalled a time before the rise of the Communist government. Historians say those days were not great for many Cubans.</description>
+      <dc:creator>Ephrat Livni</dc:creator>
+      <pubDate>Wed, 30 Dec 2026 20:43:14 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Cuba</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">US-Cuba Conflict (2026- )</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Castro, Fidel</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Batista, Fulgencio</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Coups D&#39;Etat and Attempted Coups D&#39;Etat</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Authoritarianism (Theory and Philosophy)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Communism (Theory and Philosophy)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Politics and Government</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">International Relations</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">United States International Relations</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">United States Politics and Government</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Trump, Donald J</category>
+      <media:content height="1603" medium="image" url="https://static01.nyt.com/images/2026/12/29/world/29int-Cuba-History1/29int-Cuba-History1-mediumSquareAt3X.jpg" width="1603"></media:content>
+      <media:credit>Associated Press</media:credit>
+      <media:description>President Fulgencio Batista of Cuba, center, with his military leaders at the Camp Columbia army headquarters in February 1958 in Havana.</media:description>
     </item>
     <item>
       <title>Trump Hosts Latin American Leaders in Florida a Day After Cuba Strike</title>
@@ -391,7 +460,7 @@
       <atom:link href="https://www.nytimes.com/video/world/americas/100000011368705/behind-trumps-western-hemisphere-power-play.html" rel="standout"></atom:link>
       <description>The Monroe Doctrine once aimed to keep European powers out of the Americas. David E. Sanger, our White House and national security correspondent, explains how President Trump’s “Donroe Doctrine” expands that rationale to justify U.S. military action in Cuba and elsewhere.</description>
       <dc:creator>David E. Sanger, Alexandra Ostasiewicz, Coleman Lowndes and Shawn Paik</dc:creator>
-      <pubDate>Wed, 30 Dec 2026 15:30:20 +0000</pubDate>
+      <pubDate>Wed, 30 Dec 2026 20:39:46 +0000</pubDate>
       <category domain="http://www.nytimes.com/namespaces/keywords/des">US-Cuba Conflict (2026- )</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/des">United States Politics and Government</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/des">Monroe Doctrine</category>
@@ -531,6 +600,28 @@
       <media:description>Manuel Cuesta Morúa, the president of the Council for a Democratic Transition in Cuba, was among those arrested.</media:description>
     </item>
     <item>
+      <title>Putin Apologized For Missile Over Finland. Here’s What We Know</title>
+      <link>https://www.nytimes.com/2026/12/29/world/europe/finland-russia-missile-putin-apology.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/12/29/world/europe/finland-russia-missile-putin-apology.html</guid>
+      <atom:link href="https://www.nytimes.com/2026/12/29/world/europe/finland-russia-missile-putin-apology.html" rel="standout"></atom:link>
+      <description>A downed missile and a rare apology from President Vladimir V. Putin of Russia have unsettled Finland at a time when Europe is already on edge.</description>
+      <dc:creator>Ivan Nechepurenko, Polina Ivanova and Johanna Lemola</dc:creator>
+      <pubDate>Tue, 29 Dec 2026 19:39:46 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Missiles and Missile Defense Systems</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">International Relations</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Defense and Military Forces</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Military Aircraft</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">North Atlantic Treaty Organization</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Putin, Vladimir V</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Stubb, Alexander (1968- )</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Europe</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Finland</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Russia</category>
+      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/29/multimedia/29int-findland-russia-01-gvtc/29int-findland-russia-01-gvtc-mediumSquareAt3X.jpg" width="1800"></media:content>
+      <media:credit>Timo Heikkala/Lehtikuva, via Associated Press</media:credit>
+      <media:description>Finnish officials manning a roadblock Saturday as they cordoned off an area where Finnish fighter jets had intercepted a Russian cruise missile. </media:description>
+    </item>
+    <item>
       <title>Cuba Strike Threatens Key U.S. Oil and Gas Shipping Route</title>
       <link>https://www.nytimes.com/2026/12/29/business/trump-cuba-strikes-us-oil-gas-shipping.html</link>
       <guid isPermaLink="true">https://www.nytimes.com/2026/12/29/business/trump-cuba-strikes-us-oil-gas-shipping.html</guid>
@@ -550,6 +641,23 @@
       <media:content height="1799" medium="image" url="https://static01.nyt.com/images/2026/12/11/multimedia/29int-cuba-live-shipping/11int-Cuba-WTK-thml-mediumSquareAt3X.jpg" width="1800"></media:content>
       <media:credit>Yamil Lage/Agence France-Presse — Getty Images</media:credit>
       <media:description>A cargo ship off the coast of Havana early this month.</media:description>
+    </item>
+    <item>
+      <title>Dozens Killed in Saudi Strikes on Red Sea Port City in Yemen, Houthis Say</title>
+      <link>https://www.nytimes.com/2026/12/29/world/middleeast/saudi-strikes-mokha-yemen-houthis.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/12/29/world/middleeast/saudi-strikes-mokha-yemen-houthis.html</guid>
+      <atom:link href="https://www.nytimes.com/2026/12/29/world/middleeast/saudi-strikes-mokha-yemen-houthis.html" rel="standout"></atom:link>
+      <description>Saudi Arabia has not commented on the Iran-backed militia’s claims. The Yemeni government began an operation months ago to retake the city, Mokha, from the Houthis, with Saudi support.</description>
+      <dc:creator>Shuaib Almosawa, Abdi Latif Dahir and James McManagan</dc:creator>
+      <pubDate>Tue, 29 Dec 2026 16:47:43 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Yemen</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Mokha (Yemen)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Saudi Arabia</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Houthis</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Iran</category>
+      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/29/multimedia/29int-yemen-mokha-1-wtcz/29int-yemen-mokha-1-wtcz-mediumSquareAt3X.jpg" width="1800"></media:content>
+      <media:credit>Associated Press</media:credit>
+      <media:description>Houthi fighters on their way from Mokha to the Yemeni capital, Sanaa, in September.</media:description>
     </item>
     <item>
       <title>How The New York Times Is Fact-Checking Trump on Cuba Strikes</title>
@@ -992,99 +1100,6 @@
       <media:content height="1367" medium="image" url="https://static01.nyt.com/images/2026/12/28/multimedia/28int-cuba-live-florida-politics-vgwp/28int-cuba-live-florida-politics-vgwp-mediumSquareAt3X.jpg" width="1366"></media:content>
       <media:credit>Pete Marovich for The New York Times</media:credit>
       <media:description>Secretary of State Marco Rubio, a Cuban American, is steeped in exile history.</media:description>
-    </item>
-    <item>
-      <title>Cuban Americans in Florida Respond With Jubilation to U.S. Strikes</title>
-      <link>https://www.nytimes.com/2026/12/28/world/americas/miami-cuba-strikes-reactions.html</link>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/12/28/world/americas/miami-cuba-strikes-reactions.html</guid>
-      <atom:link href="https://www.nytimes.com/2026/12/28/world/americas/miami-cuba-strikes-reactions.html" rel="standout"></atom:link>
-      <description>Hundreds of Cuban Americans gathered at historic celebration spots to demonstrate their support for military action to overthrow the island’s government.</description>
-      <dc:creator>David Ovalle</dc:creator>
-      <pubDate>Mon, 28 Dec 2026 18:11:06 +0000</pubDate>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Cuban-Americans</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">United States Politics and Government</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Politics and Government</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">International Relations</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Defense and Military Forces</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Cuba</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Florida</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Hialeah (Fla)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Little Havana (Miami, Fla)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Miami (Fla)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">US-Cuba Conflict (2026- )</category>
-      <media:content height="1799" medium="image" url="https://static01.nyt.com/images/2026/12/28/multimedia/28nat-cuba-miami-reax-01s-kfhq/28nat-cuba-miami-reax-01s-kfhq-mediumSquareAt3X.jpg" width="1800"></media:content>
-      <media:credit>Scott McIntyre for The New York Times</media:credit>
-      <media:description>The Little Havana neighborhood in Miami erupted in celebration on Monday after the United States carried out strikes on Cuba.</media:description>
-    </item>
-    <item>
-      <title>Cuba’s Foreign Minister Says Leaders Aim for Peace but Will Remain and Fight</title>
-      <link>https://www.nytimes.com/2026/12/28/world/americas/cubas-foreign-minister-diplomatic-relations.html</link>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/12/28/world/americas/cubas-foreign-minister-diplomatic-relations.html</guid>
-      <atom:link href="https://www.nytimes.com/2026/12/28/world/americas/cubas-foreign-minister-diplomatic-relations.html" rel="standout"></atom:link>
-      <description>The official, Bruno Rodríguez, said in the wake of U.S. strikes that the Cuban government had ordered American diplomats out of the country.</description>
-      <dc:creator>Frances Robles</dc:creator>
-      <pubDate>Mon, 28 Dec 2026 18:54:25 +0000</pubDate>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Military Bases and Installations</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Havana (Cuba)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Rodriguez, Bruno</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Diaz-Canel Bermudez, Miguel</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Castro, Raul</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">United Nations</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">International Relations</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Diplomatic Service, Embassies and Consulates</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">US-Cuba Conflict (2026- )</category>
-      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/28/multimedia/28int-cuba-live-foreign-ministry-response-jhkm/28int-cuba-live-foreign-ministry-response-jhkm-mediumSquareAt3X.jpg" width="1800"></media:content>
-      <media:credit>Adalberto Roque/Agence France-Presse — Getty Images</media:credit>
-      <media:description>Cuba’s foreign minister, Bruno Rodríguez, spoke to reporters in Havana, hours after the United States attacked a military installation in Cuba. </media:description>
-    </item>
-    <item>
-      <title>Cubans Report Strikes Targeted Industrial Site and Container Terminal</title>
-      <link>https://www.nytimes.com/2026/12/28/world/americas/cuba-strikes-targets-terminal.html</link>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/12/28/world/americas/cuba-strikes-targets-terminal.html</guid>
-      <atom:link href="https://www.nytimes.com/2026/12/28/world/americas/cuba-strikes-targets-terminal.html" rel="standout"></atom:link>
-      <description>At least one person was injured, residents and workers at the industrial complex said.</description>
-      <dc:creator>Dariel Pradas</dc:creator>
-      <pubDate>Mon, 28 Dec 2026 23:14:22 +0000</pubDate>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Havana (Cuba)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Military Bases and Installations</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Cuba</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">US-Cuba Conflict (2026- )</category>
-      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/28/multimedia/28int-cuba-live-havana-scene-01-fjlp/28int-cuba-live-havana-scene-01-fjlp-mediumSquareAt3X.jpg" width="1800"></media:content>
-      <media:credit>Ramon Espinosa/Associated Press</media:credit>
-      <media:description>People outside a naval shipyard near Havana following a U.S. strike on Monday.</media:description>
-    </item>
-    <item>
-      <title>Witness in Havana Recounts Moment U.S. Attacked</title>
-      <link>https://www.nytimes.com/video/world/americas/100000011368217/cuba-havana-us-attack-reaction.html</link>
-      <guid isPermaLink="true">https://www.nytimes.com/video/world/americas/100000011368217/cuba-havana-us-attack-reaction.html</guid>
-      <atom:link href="https://www.nytimes.com/video/world/americas/100000011368217/cuba-havana-us-attack-reaction.html" rel="standout"></atom:link>
-      <description>A music producer captured the sound of U.S. strikes targeting a naval shipyard in Havana from his balcony on Monday.</description>
-      <dc:creator>Jiawei Wang, Aritz Parra and James McManagan</dc:creator>
-      <pubDate>Tue, 29 Dec 2026 15:58:15 +0000</pubDate>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Havana (Cuba)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Trump, Donald J</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Cuba</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">US-Cuba Conflict (2026- )</category>
-    </item>
-    <item>
-      <title>Attacks on Arab Citizens by Israeli Protesters Create Climate of Fear</title>
-      <link>https://www.nytimes.com/2026/12/28/world/middleeast/arab-citizen-attacks-israeli-protesters.html</link>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/12/28/world/middleeast/arab-citizen-attacks-israeli-protesters.html</guid>
-      <atom:link href="https://www.nytimes.com/2026/12/28/world/middleeast/arab-citizen-attacks-israeli-protesters.html" rel="standout"></atom:link>
-      <description>A spate of violence, mostly during antigovernment protests encouraged by former Prime Minister Benjamin Netanyahu, has left some Arabs afraid for their lives.</description>
-      <dc:creator>Johnatan Reiss, Aaron Boxerman and Natan Odenheimer</dc:creator>
-      <pubDate>Mon, 28 Dec 2026 22:15:01 +0000</pubDate>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Demonstrations, Protests and Riots</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Arabs</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Politics and Government</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Assaults</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Tel Aviv (Israel)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Israel</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Eisenkot, Gadi</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Netanyahu, Benjamin</category>
-      <media:content height="1801" medium="image" url="https://static01.nyt.com/images/2026/12/28/multimedia/28int-israel-protests-arab-top-lwbq/28int-israel-protests-arab-top-lwbq-mediumSquareAt3X.jpg" width="1800"></media:content>
-      <media:credit>Shir Torem/Reuters</media:credit>
-      <media:description>Right-wing supporters of former Prime Minister Benjamin Netanyahu protesting in Tel Aviv on Saturday.</media:description>
     </item>
   </channel>
 </rss>
