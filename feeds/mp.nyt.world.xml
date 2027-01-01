@@ -6,9 +6,9 @@
     <atom:link href="https://rss.nytimes.com/services/xml/rss/nyt/World.xml" rel="self" type="application/rss+xml"></atom:link>
     <description></description>
     <language>en-us</language>
-    <copyright>Copyright 2026 The New York Times Company</copyright>
-    <lastBuildDate>Thu, 31 Dec 2026 22:27:39 +0000</lastBuildDate>
-    <pubDate>Thu, 31 Dec 2026 22:20:13 +0000</pubDate>
+    <copyright>Copyright 2027 The New York Times Company</copyright>
+    <lastBuildDate>Fri, 01 Jan 2027 02:59:43 +0000</lastBuildDate>
+    <pubDate>Fri, 01 Jan 2027 01:32:02 +0000</pubDate>
     <image>
       <title>NYT &gt; World News</title>
       <url>https://static01.nyt.com/images/misc/NYT_logo_rss_250x40.png</url>
@@ -285,13 +285,30 @@
       <media:description>The French far-right leader Marine Le Pen speaking during a political rally in Orleans in October. If she wins the presidential race next year, she is likely to try to limit the European Union from within.</media:description>
     </item>
     <item>
-      <title>Battered by U.S. Tariffs, Canada’s Auto Industry Faces a New Trade Threat</title>
+      <title>Panama’s Ricardo Martinelli Sentenced to Prison in Odebrecht Scandal</title>
+      <link>https://www.nytimes.com/2026/12/31/world/americas/panama-ex-president-ricardo-martinelli-convicted.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/12/31/world/americas/panama-ex-president-ricardo-martinelli-convicted.html</guid>
+      <atom:link href="https://www.nytimes.com/2026/12/31/world/americas/panama-ex-president-ricardo-martinelli-convicted.html" rel="standout"></atom:link>
+      <description>Ricardo Martinelli, who governed Panama from 2009 to 2014, was convicted in a case stemming from the Odebrecht corruption scandal.</description>
+      <dc:creator>Genevieve Glatsky</dc:creator>
+      <pubDate>Thu, 31 Dec 2026 23:33:45 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Martinelli, Ricardo</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Decisions and Verdicts</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Money Laundering</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Panama</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Bribery and Kickbacks</category>
+      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/31/multimedia/31int-panama-president-wtzf/31int-panama-president-wtzf-mediumSquareAt3X.jpg" width="1800"></media:content>
+      <media:credit>Roberto Cisneros/Agence France-Presse — Getty Images</media:credit>
+      <media:description>Ricardo Martinelli, a former president of Panama, at a news conference in Panama City in 2023.</media:description>
+    </item>
+    <item>
+      <title>Canadian Auto Industry, Battered by Trump Tariffs, Prepares for New Ones</title>
       <link>https://www.nytimes.com/2026/12/31/world/canada/canada-auto-us-tariffs.html</link>
       <guid isPermaLink="true">https://www.nytimes.com/2026/12/31/world/canada/canada-auto-us-tariffs.html</guid>
       <atom:link href="https://www.nytimes.com/2026/12/31/world/canada/canada-auto-us-tariffs.html" rel="standout"></atom:link>
-      <description>President Trump said he would double tariffs on Canadian-made cars and auto parts. If he carries through with the threat, some warn, it may stall industry on both sides of the border.</description>
+      <description>Even before President Trump acted, some Canadians said the mere threat of tariffs was hurting business. Some said new ones might end up stalling the auto industry on both sides of the border.</description>
       <dc:creator>Ian Austen</dc:creator>
-      <pubDate>Thu, 31 Dec 2026 21:49:58 +0000</pubDate>
+      <pubDate>Fri, 01 Jan 2027 00:21:33 +0000</pubDate>
       <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Canada</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/des">Customs (Tariff)</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/des">Automobiles</category>
@@ -332,11 +349,12 @@
       <atom:link href="https://www.nytimes.com/2026/12/31/world/new-years-2027-celebrations-photos.html" rel="standout"></atom:link>
       <description>See how people across the globe ushered in the new year.</description>
       <dc:creator>Victor Mather</dc:creator>
-      <pubDate>Thu, 31 Dec 2026 22:20:13 +0000</pubDate>
+      <pubDate>Fri, 01 Jan 2027 00:56:34 +0000</pubDate>
       <category domain="http://www.nytimes.com/namespaces/keywords/des">New Year</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/des">Two Thousand Twenty Seven</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/des">vis-photo</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/des">internal-open-access-from-nl</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">internal-eafs</category>
       <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/31/multimedia/31xp-new-years-eve-photos-singapore-00-qzml/31xp-new-years-eve-photos-singapore-00-qzml-mediumSquareAt3X.jpg" width="1800"></media:content>
       <media:credit>Edgar Su/Reuters</media:credit>
     </item>
@@ -395,6 +413,7 @@
       <category domain="http://www.nytimes.com/namespaces/keywords/des">Roads and Traffic</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/des">Rural Areas</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Northwest Territories (Canada)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">internal-eafs</category>
       <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/11/multimedia/00xp-nameless-streets/00xp-nameless-streets-mediumSquareAt3X.jpg" width="1800"></media:content>
       <media:credit>Christine Wenman</media:credit>
     </item>
@@ -418,6 +437,7 @@
       <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Wyoming</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/des">International Trade and World Market</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/des">United States International Relations</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">internal-eafs</category>
       <media:content height="1801" medium="image" url="https://static01.nyt.com/images/2026/12/30/multimedia/30xp-airlines/30xp-airlines-mediumSquareAt3X.jpg" width="1800"></media:content>
       <media:credit>Al Drago/Getty Images</media:credit>
       <media:description>The Embraer E175 is one of the most widely used regional jets in the United States.</media:description>
@@ -1089,28 +1109,6 @@
       <media:content height="1801" medium="image" url="https://static01.nyt.com/images/2026/12/29/climate/29cli-hope-new/29cli-hope-new-mediumSquareAt3X.jpg" width="1800"></media:content>
       <media:credit>Pascal Schmidt/Hans Lucas, via Agence France-Presse — Getty Images</media:credit>
       <media:description>Deforestation in the Brazilian Amazon dropped to a record low this year.</media:description>
-    </item>
-    <item>
-      <title>‘Sex Contracts’ Scandal Roils Colombia and Gustavo Petro</title>
-      <link>https://www.nytimes.com/2026/12/29/world/americas/colombia-sex-contracts-gustavo-petro.html</link>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/12/29/world/americas/colombia-sex-contracts-gustavo-petro.html</guid>
-      <atom:link href="https://www.nytimes.com/2026/12/29/world/americas/colombia-sex-contracts-gustavo-petro.html" rel="standout"></atom:link>
-      <description>Mr. Petro denied exchanging government jobs for sex. The accusations come as a new conservative government targets opposition figures and critical journalists.</description>
-      <dc:creator>Julie Turkewitz and Simón Posada</dc:creator>
-      <pubDate>Tue, 29 Dec 2026 16:06:49 +0000</pubDate>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Petro, Gustavo</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Colombia</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Jimenez, Deicy</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Ethics and Official Misconduct</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Sex</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">De La Espriella, Abelardo</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Government Contracts and Procurement</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Women and Girls</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Video Recordings, Downloads and Streaming</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Politics and Government</category>
-      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/28/multimedia/28int-colombia-sex-scandal-ghqj/28int-colombia-sex-scandal-ghqj-mediumSquareAt3X.jpg" width="1800"></media:content>
-      <media:credit>Nathalia Angarita for The New York Times</media:credit>
-      <media:description>Gustavo Petro, then president of Colombia, in 2025. He has said of the sex-for-contracts scandal: “I have never been corrupt.”</media:description>
     </item>
   </channel>
 </rss>
