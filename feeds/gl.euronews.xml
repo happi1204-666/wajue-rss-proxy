@@ -6,8 +6,8 @@
   <language>en</language>
   <description>Latest news from Euronews</description>
   <copyright>Euronews 2027</copyright>
-  <lastBuildDate>Fri, 01 Jan 2027 19:38:48 +0100</lastBuildDate>
-  <pubDate>Fri, 01 Jan 2027 19:38:48 +0100</pubDate>
+  <lastBuildDate>Sat, 02 Jan 2027 00:57:35 +0100</lastBuildDate>
+  <pubDate>Sat, 02 Jan 2027 00:57:35 +0100</pubDate>
   <ttl>30</ttl>
   <atom:link href="https://www.euronews.com/rss" rel="self" type="application/rss+xml"/>
   <image>
@@ -15,6 +15,13 @@
    <title>Latest News From Euronews | Euronews RSS</title>
    <link>https://www.euronews.com</link>
   </image>
+  <item>
+   <title>US and Israel launch massive strikes across Iran, Trump warns Tehran against retaliation</title>
+   <link>https://www.euronews.com/2027/01/02/us-and-israel-launch-massive-strikes-across-iran-trump-warns-tehran-against-retaliation</link>
+   <guid>https://www.euronews.com/2027/01/02/us-and-israel-launch-massive-strikes-across-iran-trump-warns-tehran-against-retaliation</guid>
+   <pubDate>Sat, 02 Jan 2027 00:43:42 +0100</pubDate>
+   <description>Iranian state media and eyewitnesses report massive explosions across the country.  Israel sounds sirens across country and warns of Iran firing missiles.</description>
+  </item>
   <item>
    <title>Israeli strikes across Gaza kill 18 Palestinians, including child, as attacks continue on New Year's Day</title>
    <link>https://www.euronews.com/2027/01/01/israeli-strikes-across-gaza-kill-18-palestinians-including-child-as-attacks-continue-on-ne</link>
@@ -289,6 +296,13 @@
    <description>Berlin, Paris and London rang in 2027 with huge street parties, dazzling fireworks and light displays, drawing locals and tourists in their thousands.</description>
   </item>
   <item>
+   <title>Chinese honour guards raise national flag to welcome 2027</title>
+   <link>https://www.euronews.com/video/2026/12/31/chinese-honour-guards-raise-national-flag-to-welcome-2027</link>
+   <guid>https://www.euronews.com/video/2026/12/31/chinese-honour-guards-raise-national-flag-to-welcome-2027</guid>
+   <pubDate>Thu, 31 Dec 2026 22:05:37 +0100</pubDate>
+   <description>China welcomed 2027 with a solemn flag-raising ceremony in Tiananmen Square, as honour guards and soldiers marked the New Year with a formal procession.</description>
+  </item>
+  <item>
    <title>Hong Kong rings in 2027 with its longest-ever fireworks show</title>
    <link>https://www.euronews.com/video/2026/12/31/hong-kong-welcomes-2027-with-its-largest-ever-fireworks-show</link>
    <guid>https://www.euronews.com/video/2026/12/31/hong-kong-welcomes-2027-with-its-largest-ever-fireworks-show</guid>
@@ -350,20 +364,6 @@
    <guid>https://www.euronews.com/2026/12/31/build-back-better-the-award-winning-designs-in-europe-redefining-architecture</guid>
    <pubDate>Thu, 31 Dec 2026 16:28:59 +0100</pubDate>
    <description>The World Architecture Festival 2026 recognised projects that rethink the relationship between buildings and the people who use them. The awards span a wide range of categories, from creative reuse to civic spaces, offices and transport. Discover the award-winning projects in Europe.</description>
-  </item>
-  <item>
-   <title>Ecuador celebrates New Year's Eve with traditional Widows' Race</title>
-   <link>https://www.euronews.com/video/2026/12/31/ecuador-celebrates-new-years-eve-with-traditional-widows-race</link>
-   <guid>https://www.euronews.com/video/2026/12/31/ecuador-celebrates-new-years-eve-with-traditional-widows-race</guid>
-   <pubDate>Thu, 31 Dec 2026 16:24:12 +0100</pubDate>
-   <description>Men in colourful wigs and heels race through Quito’s streets, as the Widows’ Race challenges gender stereotypes and unites families to farewell 2026.</description>
-  </item>
-  <item>
-   <title>Sydney rings in 2027 with biggest-ever New Year’s Eve fireworks show</title>
-   <link>https://www.euronews.com/video/2026/12/31/sydney-rings-in-2027-with-biggest-ever-new-years-eve-fireworks-show</link>
-   <guid>https://www.euronews.com/video/2026/12/31/sydney-rings-in-2027-with-biggest-ever-new-years-eve-fireworks-show</guid>
-   <pubDate>Thu, 31 Dec 2026 15:00:44 +0100</pubDate>
-   <description>Australia welcomes 2027 as Sydney lights up the Harbour Bridge and Opera House with a record nine-tonne fireworks show under heightened security.</description>
   </item>
  </channel>
 </rss>
